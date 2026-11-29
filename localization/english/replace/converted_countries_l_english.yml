@@ -9,6 +9,10 @@
  LUS_ADJ: "Lusitania"
  LUS_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
 
+ X78: "Administração Marroquina Autónoma"
+ X78_ADJ: "Marroquina Autónoman"
+ X78_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
+
  W92: "Conselho de Governança da asia Oriental"
  W92_ADJ: "Conselho de Governança da asia Oriental"
  W92_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
@@ -1984,9 +1988,6 @@
  X77: "Demetria"
  X77_ADJ: "Demetria"
  X77_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
- X78: "Morocco placeholder"
- X78_ADJ: "Morocco placeholder"
- X78_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
  X80: "Xisha Prefecture"
  X80_ADJ: "Xisha Prefecture"
  X80_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
