@@ -1,0 +1,77 @@
+﻿EGY = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.651 0.098 0.180 }
+	color2 = rgb { 0.902 0.902 0.902 }
+	color3 = rgb { 1.000 1.000 1.000 }
+
+	textured_emblem = {
+		texture = "ff_EGY_added_klzbh0atqxwl.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_EGY_custom_bsp0tp1voipu0.tga"
+		instance = { position = { 0.5 0.4583 } scale = { 1 0.6471 } }
+	}
+}
+
+EGY_absolute_monarchy = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.651 0.098 0.180 }
+	color2 = rgb { 1.000 1.000 1.000 }
+	color3 = rgb { 1.000 1.000 1.000 }
+
+	textured_emblem = {
+		texture = "ff_EGY_absolute_monarchy_added_1dqc8cu1jqqmv9.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_EGY_absolute_monarchy_custom_1f1r8mt1fwdtvh.tga"
+		instance = { position = { 0.5 0.4983 } scale = { 1 0.6471 } }
+	}
+}
+
+EGY_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.651 0.098 0.180 }
+	color2 = rgb { 1.000 1.000 1.000 }
+	color3 = rgb { 1.000 1.000 1.000 }
+
+	textured_emblem = {
+		texture = "ff_EGY_republic_added_1hvyne81od5gmn.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_EGY_republic_custom_13kcaq4hjbtj1.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.3017 0.64 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_EGY_republic_custom_shbym112sgwon.tga"
+		instance = { position = { 0.5 0.48 } scale = { 0.0555 0.1637 } }
+	}
+}
+
+EGY_council = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.651 0.098 0.180 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_EGY_council_added_1kk7iil1qh43wv.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_EGY_council_added_nn8unf1a0ms7m.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_EGY_council_added_cqnc6u1y94h86.tga"
+		instance = { position = { 0.5 0.48 } scale = { 0.46 0.46 } }
+	}
+}

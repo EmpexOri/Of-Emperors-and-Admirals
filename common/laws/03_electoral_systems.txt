@@ -46,7 +46,6 @@ law_unicameralism = {
 
 	ai_enact_weight_modifier = {
 		value = 0
-		add = 10
 	}
 }
 
@@ -246,7 +245,6 @@ law_pure_proportional = {
 
 	ai_enact_weight_modifier = {
 		value = 0
-		add = 10
 	}
 }
 

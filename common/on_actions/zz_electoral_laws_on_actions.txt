@@ -32,26 +32,30 @@ on_law_enactment_pass = {
 
 electoral_laws_after_law_enactment_pass = {
 	effect = {
-		if = {
-			limit = {
-				NOT = {
-					has_variable = electoral_laws_sync_suppressed
+		ROOT = {
+			if = {
+				limit = {
+					NOT = {
+						has_variable = electoral_laws_sync_suppressed
+					}
 				}
+				electoral_laws_synchronize = yes
 			}
-			electoral_laws_synchronize = yes
 		}
 	}
 }
 
 electoral_laws_after_law_activation = {
 	effect = {
-		if = {
-			limit = {
-				NOT = {
-					has_variable = electoral_laws_sync_suppressed
+		ROOT = {
+			if = {
+				limit = {
+					NOT = {
+						has_variable = electoral_laws_sync_suppressed
+					}
 				}
+				electoral_laws_synchronize = yes
 			}
-			electoral_laws_synchronize = yes
 		}
 	}
 }
