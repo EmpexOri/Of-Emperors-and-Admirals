@@ -1,0 +1,18 @@
+RME = {
+	dynamic_country_name = {
+		name = oea_roman_republic
+		adjective = RME_ADJ
+		priority = 30000
+		is_main_tag_only = yes
+		trigger = {
+			exists = scope:actor
+			scope:actor ?= {
+				OR = {
+					has_law = law_type:law_presidential_republic
+					has_law = law_type:law_parliamentary_republic
+					has_law = law_type:law_council_republic
+				}
+			}
+		}
+	}
+}

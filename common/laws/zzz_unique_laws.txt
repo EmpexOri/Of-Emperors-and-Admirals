@@ -350,7 +350,10 @@ law_taixue = {
 				}
 			}
 			AND = {
-				is_subject_of = c:X40
+				OR = {
+					is_subject_of = c:X40
+					is_subject_of = c:TNL
+				}
 				NOT = { c:KOR ?= this }
 			}
 		}
@@ -365,7 +368,10 @@ law_taixue = {
 				}
 			}
 			AND = {
-				is_subject_of = c:X40
+				OR = {
+					is_subject_of = c:X40
+					is_subject_of = c:TNL
+				}
 				NOT = { c:KOR ?= this }
 			}
 		}
@@ -411,11 +417,17 @@ law_tianlan_system = {
 	}
 
 	is_visible = {
-		c:X40 ?= this
+		OR = {
+			c:X40 ?= this
+			c:TNL ?= this
+		}
 	}
 
 	can_enact = {
-		c:X40 ?= this
+		OR = {
+			c:X40 ?= this
+			c:TNL ?= this
+		}
 	}
 
 	can_impose = {
@@ -456,7 +468,10 @@ law_banner_system = {
 				has_discrimination_trait = heritage_han
 			}
 			AND = {
-				is_subject_of = c:X40
+				OR = {
+					is_subject_of = c:X40
+					is_subject_of = c:TNL
+				}
 				NOT = { c:KOR ?= this }
 			}
 		}
@@ -468,7 +483,10 @@ law_banner_system = {
 				has_discrimination_trait = heritage_han
 			}
 			AND = {
-				is_subject_of = c:X40
+				OR = {
+					is_subject_of = c:X40
+					is_subject_of = c:TNL
+				}
 				NOT = { c:KOR ?= this }
 			}
 		}

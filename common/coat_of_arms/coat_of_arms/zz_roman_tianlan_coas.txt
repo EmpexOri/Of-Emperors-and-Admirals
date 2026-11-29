@@ -1,0 +1,12 @@
+RME = {
+	textured_emblem = { texture = "EU4toVic2/k_IR_ROM_REVOLT.tga" }
+}
+
+RME_republic = {
+	textured_emblem = { texture = "EU4toVic2/k_IR_ROM_REVOLT_republic.tga" }
+}
+
+TNL = {
+	textured_emblem = { texture = "gfx/coat_of_arms/coat_of_arms/X40.tga" }
+}
+

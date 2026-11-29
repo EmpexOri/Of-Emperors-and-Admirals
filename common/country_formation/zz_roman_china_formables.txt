@@ -1,0 +1,178 @@
+REPLACE_OR_CREATE:CHI ?= {
+	use_culture_states = yes
+	required_states_fraction = 0.6
+	ai_will_do = { always = yes }
+	possible = {
+		has_technology_researched = pan-nationalism
+	}
+}
+
+RME = {
+	# Coastal state regions, including the Aegean and Sea of Marmara.
+	states = {
+		STATE_PROVENCE
+		STATE_LANGUEDOC
+		STATE_PIEDMONT
+		STATE_SARDINIA
+		STATE_MALTA
+		STATE_UMBRIA
+		STATE_CORSICA
+		STATE_CAMPANIA
+		STATE_CALABRIA
+		STATE_APULIA
+		STATE_ABRUZZO
+		STATE_EMILIA
+		STATE_TUSCANY
+		STATE_ROMAGNA
+		STATE_LAZIO
+		STATE_VENETIA
+		STATE_SICILY
+		STATE_CATALONIA
+		STATE_BALEARIC_ISLANDS
+		STATE_UPPER_ANDALUSIA
+		STATE_LOWER_ANDALUSIA
+		STATE_VALENCIA
+		STATE_MURCIA
+		STATE_ALBANIA
+		STATE_DALMATIA
+		STATE_CROATIA
+		STATE_ISTRIA
+		STATE_MONTENEGRO
+		STATE_CRETE
+		STATE_WEST_AEGEAN_ISLANDS
+		STATE_EAST_AEGEAN_ISLANDS
+		STATE_ATTICA
+		STATE_THESSALIA
+		STATE_MACEDONIA
+		STATE_WESTERN_THRACE
+		STATE_IONIAN_ISLANDS
+		STATE_PELOPONNESE
+		STATE_EASTERN_THRACE
+		STATE_HUDAVENDIGAR
+		STATE_AYDIN
+		STATE_LOWER_EGYPT
+		STATE_MATRUH
+		STATE_AL_RIF
+		STATE_ALGIERS
+		STATE_CONSTANTINE
+		STATE_ORAN
+		STATE_TUNISIA
+		STATE_TRIPOLI
+		STATE_LIBYA
+		STATE_CYPRUS
+		STATE_PALESTINE
+		STATE_LEBANON
+		STATE_ALEPPO
+		STATE_KONYA
+		STATE_ADANA
+	}
+	required_states_fraction = 0.5
+	ai_will_do = { always = yes }
+	potential = {
+		OR = {
+			country_has_primary_culture = cu:north_italian
+			country_has_primary_culture = cu:south_italian
+		}
+	}
+	possible = {
+		OR = {
+			country_has_primary_culture = cu:north_italian
+			country_has_primary_culture = cu:south_italian
+		}
+		has_technology_researched = pan-nationalism
+	}
+}
+
+
+TNL = {
+	# Union territory plus X40's own core. Split states are counted but not individually required.
+	states = {
+		STATE_ALXA
+		STATE_ASSAM
+		STATE_BEIJING
+		STATE_BURYATIA
+		STATE_CHIANG_MAI
+		STATE_CHONGQING
+		STATE_DZUNGARIA
+		STATE_EASTERN_HIMALAYAS
+		STATE_EASTERN_HUBEI
+		STATE_GANSU
+		STATE_GUANGDONG
+		STATE_GUANGXI
+		STATE_GUIZHOU
+		STATE_HENAN
+		STATE_HINGGAN
+		STATE_HUNAN
+		STATE_IRKUTSK
+		STATE_JETISY
+		STATE_KACHIN
+		STATE_LAOS
+		STATE_LHASA
+		STATE_NGARI
+		STATE_NINGXIA
+		STATE_QINGHAI
+		STATE_SEMIRECHE
+		STATE_SHANDONG
+		STATE_SHANXI
+		STATE_SHAN_STATES
+		STATE_SHENGJING
+		STATE_SICHUAN
+		STATE_TIANSHAN
+		STATE_TONKIN
+		STATE_TRANS_BAIKAL
+		STATE_TUVA
+		STATE_ULIASTAI
+		STATE_URGA
+		STATE_WESTERN_HUBEI
+		STATE_XIAN
+		STATE_YUNNAN
+		STATE_ZHILI
+		STATE_FORMOSA
+		STATE_FUJIAN
+		STATE_JIANGSU
+		STATE_JIANGXI
+		STATE_NANJING
+		STATE_NORTHERN_ANHUI
+		STATE_SHAOZHOU
+		STATE_SOUTHERN_ANHUI
+		STATE_SUZHOU
+		STATE_ZHEJIANG
+	}
+	required_states_fraction = 0.7
+	ai_will_do = { always = yes }
+
+	potential = {
+		c:X40 ?= this
+	}
+
+	possible = {
+		c:X40 ?= this
+		owns_entire_state_region = STATE_ALXA
+		owns_entire_state_region = STATE_BEIJING
+		owns_entire_state_region = STATE_BURYATIA
+		owns_entire_state_region = STATE_CHONGQING
+		owns_entire_state_region = STATE_DZUNGARIA
+		owns_entire_state_region = STATE_EASTERN_HUBEI
+		owns_entire_state_region = STATE_GANSU
+		owns_entire_state_region = STATE_GUANGXI
+		owns_entire_state_region = STATE_GUIZHOU
+		owns_entire_state_region = STATE_HENAN
+		owns_entire_state_region = STATE_HINGGAN
+		owns_entire_state_region = STATE_HUNAN
+		owns_entire_state_region = STATE_NINGXIA
+		owns_entire_state_region = STATE_QINGHAI
+		owns_entire_state_region = STATE_SHANDONG
+		owns_entire_state_region = STATE_SHANXI
+		owns_entire_state_region = STATE_SHENGJING
+		owns_entire_state_region = STATE_SICHUAN
+		owns_entire_state_region = STATE_TONKIN
+		owns_entire_state_region = STATE_TRANS_BAIKAL
+		owns_entire_state_region = STATE_TUVA
+		owns_entire_state_region = STATE_ULIASTAI
+		owns_entire_state_region = STATE_URGA
+		owns_entire_state_region = STATE_WESTERN_HUBEI
+		owns_entire_state_region = STATE_XIAN
+		owns_entire_state_region = STATE_YUNNAN
+		owns_entire_state_region = STATE_ZHILI
+	}
+}

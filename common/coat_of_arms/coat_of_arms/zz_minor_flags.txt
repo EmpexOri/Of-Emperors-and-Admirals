@@ -123,3 +123,25 @@ V23_republic = {
 		instance = { position = { 0.5 0.5 } scale = { 0.4201 0.638 } }
 	}
 }
+
+X40 = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.094 0.035 0.027 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_X40_added_tko91vdq0rii.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_X40_added_jl4keb1hqistm.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_X40_added_olwglw1bafy18.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.3 0.3 } }
+	}
+}

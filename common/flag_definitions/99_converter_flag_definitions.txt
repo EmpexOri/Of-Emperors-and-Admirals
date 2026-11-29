@@ -7447,14 +7447,6 @@ W79 = {
 		trigger = { coa_def_communist_flag_trigger = yes }
 	}
 }
-KOA = {
-	flag_definition = {
-		coa = KOA
-		allow_overlord_canton = yes
-		subject_canton = KOA
-		priority = 1
-	}
-}
 W81 = {
 	flag_definition = {
 		coa = legacy_TYO

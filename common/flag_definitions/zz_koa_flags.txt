@@ -1,0 +1,113 @@
+KOA = {
+	flag_definition = {
+		coa = KOA
+		allow_overlord_canton = yes
+		subject_canton = KOA
+		priority = 1
+	}
+
+	flag_definition = {
+		coa = KOA
+		subject_canton = KOA
+		priority = 25000
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					has_law = law_type:law_monarchy
+					has_law = law_type:law_social_monarchy
+				}
+				NOT = {
+					OR = {
+						has_law = law_type:law_autocracy
+						has_law = law_type:law_neo_absolutism
+					}
+				}
+			}
+		}
+	}
+
+	flag_definition = {
+		coa = KOA_absolute
+		subject_canton = KOA_absolute
+		priority = 30000
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					AND = {
+						OR = {
+							has_law = law_type:law_monarchy
+							has_law = law_type:law_social_monarchy
+						}
+						OR = {
+							has_law = law_type:law_autocracy
+							has_law = law_type:law_neo_absolutism
+						}
+					}
+					has_law = law_type:law_theocracy
+				}
+			}
+		}
+	}
+
+	flag_definition = {
+		coa = KOA_republic
+		subject_canton = KOA_republic
+		priority = 50000
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					has_law = law_type:law_presidential_republic
+					has_law = law_type:law_parliamentary_republic
+				}
+			}
+		}
+	}
+
+	flag_definition = {
+		coa = KOA_council
+		subject_canton = KOA_council
+		priority = 50000
+		trigger = {
+			scope:actor ?= {
+				has_law = law_type:law_council_republic
+			}
+		}
+	}
+
+	flag_definition = {
+		coa = KOA_nationalist
+		subject_canton = KOA_nationalist
+		priority = 60000
+		trigger = {
+			scope:actor ?= {
+				AND = {
+					OR = {
+						has_law = law_type:law_autocracy
+						has_law = law_type:law_oligarchy
+						has_law = law_type:law_single_party_state
+					}
+					OR = {
+						has_law = law_type:law_presidential_republic
+						has_law = law_type:law_parliamentary_republic
+					}
+				}
+			}
+		}
+	}
+
+	flag_definition = {
+		coa = KOA_fascist
+		subject_canton = KOA_fascist
+		priority = 70000
+		trigger = {
+			scope:actor ?= {
+				has_law = law_type:law_corporate_state
+				OR = {
+					has_law = law_type:law_autocracy
+					has_law = law_type:law_oligarchy
+					has_law = law_type:law_single_party_state
+				}
+			}
+		}
+	}
+}

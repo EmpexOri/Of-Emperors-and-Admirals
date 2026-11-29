@@ -1,0 +1,17 @@
+REPLACE:je_risorgimento = {
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+	group = je_group_historical_content
+
+	is_shown_in_lobby = { always = no }
+	is_shown_when_inactive = { always = no }
+	possible = { always = no }
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { always = yes }
+		effect = { je_risorgimento_cleanup = yes }
+	}
+}

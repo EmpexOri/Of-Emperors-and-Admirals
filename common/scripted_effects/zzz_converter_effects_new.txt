@@ -2013,9 +2013,14 @@ converter_ig_ideologies_effect = {		##Not ideal but probably better than ig_ideo
 	}
 	## End Universal
 
-	# Apply X40's names after the generic cultural and religious names.
+	# Apply Tianlan's names after the generic cultural and religious names.
 	if = {
-		limit = { c:X40 ?= this }
+		limit = {
+			OR = {
+				c:X40 ?= this
+				c:TNL ?= this
+			}
+		}
 		ig:ig_armed_forces = {
 			set_interest_group_name = ig_x40_armed_forces
 		}

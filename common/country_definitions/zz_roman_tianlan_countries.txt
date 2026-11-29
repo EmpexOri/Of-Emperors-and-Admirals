@@ -1,0 +1,16 @@
+RME = {
+	color = { 135 25 35 }
+	country_type = recognized
+	tier = empire
+	cultures = { north_italian south_italian }
+	capital = STATE_LAZIO
+}
+
+TNL = {
+	color = { 255 195 0 }
+	country_type = unrecognized
+	tier = hegemony
+	cultures = { han }
+	religion = daoshenic
+	capital = STATE_ZHILI
+}
