@@ -126,11 +126,6 @@ X77_republic = { textured_emblem = { texture = "custom_export/X77_republic.tga" 
 X77_monarchy = { textured_emblem = { texture = "custom_export/X77_monarchy.tga" } }
 X77_fascist = { textured_emblem = { texture = "custom_export/X77_fascist.tga" } }
 X77_communist = { textured_emblem = { texture = "custom_export/X77_communist.tga" } }
-X78 = { textured_emblem = { texture = "custom_export/X78.tga" } }
-X78_republic = { textured_emblem = { texture = "custom_export/X78_republic.tga" } }
-X78_monarchy = { textured_emblem = { texture = "custom_export/X78_monarchy.tga" } }
-X78_fascist = { textured_emblem = { texture = "custom_export/X78_fascist.tga" } }
-X78_communist = { textured_emblem = { texture = "custom_export/X78_communist.tga" } }
 X79 = { textured_emblem = { texture = "custom_export/X79.tga" } }
 X79_republic = { textured_emblem = { texture = "custom_export/X79_republic.tga" } }
 X79_monarchy = { textured_emblem = { texture = "custom_export/X79_monarchy.tga" } }

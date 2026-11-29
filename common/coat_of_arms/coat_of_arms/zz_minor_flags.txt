@@ -145,3 +145,32 @@ X40 = {
 		instance = { position = { 0.5 0.5 } scale = { 0.3 0.3 } }
 	}
 }
+
+X78 = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.804 0.129 0.165 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_X78_added_1yejvu71qe9g02.tga"
+		instance = { position = { 0 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_X78_added_1lx58361etoaa2.tga"
+		instance = { position = { 0.15 0.5 } scale = { 0.5 0.5 } }
+	}
+}
+
+X78_subject = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.804 0.129 0.165 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_X78_added_1yejvu71qe9g02.tga"
+		instance = { position = { 0 0.5 } scale = { 1 1 } }
+	}
+}

@@ -81,9 +81,77 @@ RME = {
 
 TNL = {
 	flag_definition = {
-		coa = X40
+		coa = TNL
 		allow_overlord_canton = yes
-		subject_canton = X40
+		subject_canton = TNL
 		priority = 1
+	}
+
+	flag_definition = {
+		coa = TNL_absolute
+		subject_canton = TNL_absolute
+		priority = 30000
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					AND = {
+						OR = {
+							has_law = law_type:law_monarchy
+							has_law = law_type:law_social_monarchy
+						}
+						OR = {
+							has_law = law_type:law_autocracy
+							has_law = law_type:law_neo_absolutism
+						}
+					}
+					has_law = law_type:law_theocracy
+				}
+			}
+		}
+	}
+
+	flag_definition = {
+		coa = TNL_republic
+		subject_canton = TNL_republic
+		priority = 50000
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					has_law = law_type:law_presidential_republic
+					has_law = law_type:law_parliamentary_republic
+				}
+			}
+		}
+	}
+
+	flag_definition = {
+		coa = TNL_dictatorship
+		subject_canton = TNL_dictatorship
+		priority = 60000
+		trigger = {
+			scope:actor ?= {
+				OR = {
+					has_law = law_type:law_presidential_republic
+					has_law = law_type:law_parliamentary_republic
+					has_law = law_type:law_corporate_state
+				}
+				OR = {
+					has_law = law_type:law_autocracy
+					has_law = law_type:law_oligarchy
+					has_law = law_type:law_single_party_state
+				}
+			}
+		}
+	}
+
+	flag_definition = {
+		coa = TNL_council
+		subject_canton = TNL_council
+		priority = 70000
+		trigger = {
+			scope:actor ?= {
+				has_law = law_type:law_council_republic
+			}
+		}
 	}
 }

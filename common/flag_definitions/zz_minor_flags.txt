@@ -101,3 +101,24 @@ V23 = { # V23
 		}
 	}
 }
+
+X78 = { # X78
+	flag_definition = {
+		coa = X78
+		allow_overlord_canton = no
+		subject_canton = X78
+		priority = 1
+	}
+
+	flag_definition = {
+		coa = X78_subject
+		allow_overlord_canton = yes
+		subject_canton = X78_subject
+		priority = 500000
+		trigger = {
+			scope:actor ?= {
+				overlord = { c:LUS ?= this }
+			}
+		}
+	}
+}
