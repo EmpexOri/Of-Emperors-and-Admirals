@@ -1,4 +1,4 @@
-STATES = {
+﻿STATES = {
 	s:STATE_ABRUZZO = {
 		create_state = {
 			country = c:KOA
@@ -2796,12 +2796,7 @@ STATES = {
 	s:STATE_FRENCH_LOW_COUNTRIES = {
 		create_state = {
 			country = c:BOH
-			owned_provinces = { x106000 xA0A080 xD0854D xE0A0C0 }
-			state_type = incorporated
-		}
-		create_state = {
-			country = c:X41
-			owned_provinces = { x5362AC x70C020 }
+			owned_provinces = { x106000 xA0A080 xD0854D xE0A0C0 x5362AC x70C020 }
 			state_type = incorporated
 		}
 		add_homeland = cu:flemish
@@ -2991,7 +2986,7 @@ STATES = {
 	}
 	s:STATE_GREATER_POLAND = {
 		create_state = {
-			country = c:DZG
+			country = c:POL
 			owned_provinces = { x1CB894 x24BBED x2F0D92 x471A61 x738072 xC02B8C xC0E0A0 xDE06BA }
 			state_type = incorporated
 		}
@@ -3724,18 +3719,8 @@ STATES = {
 			state_type = incorporated
 		}
 		create_state = {
-			country = c:MAZ
-			owned_provinces = { x4030E0 x68FFB7 x70C503 xD710D1 }
-			state_type = incorporated
-		}
-		create_state = {
 			country = c:PER
-			owned_provinces = { x077C30 x3701A3 x3DB0B9 x41B060 x588437 x6AB1CB x71249D x8F1825 x9DC400 xA37A77 xB0AA8F xC0F0A0 xDA35F1 xE131D0 xE7E218 xE92D8F }
-			state_type = incorporated
-		}
-		create_state = {
-			country = c:X79
-			owned_provinces = { x141ABA x2AAA44 x2E8EE8 x793216 xC0B060 }
+			owned_provinces = { x077C30 x3701A3 x3DB0B9 x41B060 x588437 x6AB1CB x71249D x8F1825 x9DC400 xA37A77 xB0AA8F xC0F0A0 xDA35F1 xE131D0 xE7E218 xE92D8F x4030E0 x68FFB7 x70C503 xD710D1 x141ABA x2AAA44 x2E8EE8 x793216 xC0B060 }
 			state_type = incorporated
 		}
 		add_homeland = cu:kurdish
@@ -3776,18 +3761,13 @@ STATES = {
 		}
 		create_state = {
 			country = c:PER
-			owned_provinces = { x124E8C x24A57B x31DF75 x362C14 x4C1CD8 x527229 x616406 x6C648A x7AE349 x7CCE94 x803160 x89719E x8D9CEC x8DDEC3 xB75FFC xC07020 xC5AECF xD35B7E xE9B06D xED39D0 xF17A7A }
+			owned_provinces = { x124E8C x24A57B x31DF75 x362C14 x4C1CD8 x527229 x616406 x6C648A x7AE349 x7CCE94 x803160 x89719E x8D9CEC x8DDEC3 xB75FFC xC07020 xC5AECF xD35B7E xE9B06D xED39D0 xF17A7A x2657C9 x37295A x672217 x6F0F7C }
 			state_type = incorporated
 		}
 		create_state = {
 			country = c:X44
 			owned_provinces = { x077437 x2A39A6 x5FE0AF x95A3F5 xB1591C xF29735 }
 			state_type = incorporated
-		}
-		create_state = {
-			country = c:X79
-			owned_provinces = { x2657C9 x37295A x672217 x6F0F7C }
-			state_type = unincorporated
 		}
 		add_homeland = cu:kurdish
 		add_homeland = cu:luri
@@ -4209,13 +4189,8 @@ STATES = {
 	}
 	s:STATE_KERMAN = {
 		create_state = {
-			country = c:MAK
-			owned_provinces = { x1E9374 x48E7B8 xB55662 }
-			state_type = incorporated
-		}
-		create_state = {
 			country = c:PER
-			owned_provinces = { x0D4D86 x124E6F x159AB3 x177599 x2E09CE x2E57B1 x5293C9 x5D2CF2 x5E1734 x648853 x6796CE x6DDC3B x7FB23D x80F020 x83424B x8D0125 x901598 x9869E8 x99F186 xAFF45C xB0513F xCBE9C4 xCCDD76 xD73959 xE862E9 xE9C86A xEADB0F xEB9357 xF24BDE xF4E18B xF6D834 xF8EBE8 xFF73DA }
+			owned_provinces = { x1E9374 x48E7B8 xB55662 x0D4D86 x124E6F x159AB3 x177599 x2E09CE x2E57B1 x5293C9 x5D2CF2 x5E1734 x648853 x6796CE x6DDC3B x7FB23D x80F020 x83424B x8D0125 x901598 x9869E8 x99F186 xAFF45C xB0513F xCBE9C4 xCCDD76 xD73959 xE862E9 xE9C86A xEADB0F xEB9357 xF24BDE xF4E18B xF6D834 xF8EBE8 xFF73DA }
 			state_type = incorporated
 		}
 		create_state = {
@@ -6085,13 +6060,8 @@ STATES = {
 			state_type = incorporated
 		}
 		create_state = {
-			country = c:POL
-			owned_provinces = { x486F6A x834B66 }
-			state_type = incorporated
-		}
-		create_state = {
 			country = c:W03
-			owned_provinces = { x518021 x8001E0 x9F4072 }
+			owned_provinces = { x518021 x8001E0 x9F4072 x486F6A x834B66 }
 			state_type = incorporated
 		}
 		add_homeland = cu:north_german
@@ -6689,8 +6659,7 @@ STATES = {
 		create_state = {
 			country = c:DZG
 			owned_provinces = { x567452 }
-			state_type = treaty_port
-			state_type = unincorporated
+			state_type = incorporated
 		}
 		create_state = {
 			country = c:W75
@@ -6716,12 +6685,12 @@ STATES = {
 			state_type = unincorporated
 		}
 		create_state = {
-			country = c:DZG
+			country = c:POL
 			owned_provinces = { x085962 x1FA1E1 x2E6001 x41E0A0 x635336 x999CEE xC02121 xF962B2 xFCC7B7 }
 			state_type = incorporated
 		}
 		add_homeland = cu:polish
-		add_claim = c:DZG
+		add_claim = c:POL
 	}
 	s:STATE_POTOSI = {
 		create_state = {
@@ -7090,13 +7059,8 @@ STATES = {
 	s:STATE_RYUKYU_ISLANDS = {
 		create_state = {
 			country = c:JAP
-			owned_provinces = { xF0D080 xF0F061 }
+			owned_provinces = { xF0D080 xF0F061 xBB27F6 }
 			state_type = incorporated
-		}
-		create_state = {
-			country = c:X40
-			owned_provinces = { xBB27F6 }
-			state_type = unincorporated
 		}
 		add_homeland = cu:japanese
 		add_claim = c:JAP
@@ -7365,13 +7329,8 @@ STATES = {
 	}
 	s:STATE_SEMNAN = {
 		create_state = {
-			country = c:MAZ
-			owned_provinces = { x053EBF x553125 x69D9F4 x7257FA x807020 x81B71E x8A452E xAD9186 xC070A0 xCD35CC }
-			state_type = incorporated
-		}
-		create_state = {
 			country = c:PER
-			owned_provinces = { x1F687B x346B17 x356EFD x466F62 x46E4AC x5E4062 x5E50D5 x64A12B x662658 x6FEED1 x7A9D34 x8EC8D6 x991C41 x9DE783 x9DF482 xD58A3C xE47095 xEB4F2E }
+			owned_provinces = { x1F687B x346B17 x356EFD x466F62 x46E4AC x5E4062 x5E50D5 x64A12B x662658 x6FEED1 x7A9D34 x8EC8D6 x991C41 x9DE783 x9DF482 xD58A3C xE47095 xEB4F2E x053EBF x553125 x69D9F4 x7257FA x807020 x81B71E x8A452E xAD9186 xC070A0 xCD35CC }
 			state_type = incorporated
 		}
 		add_homeland = cu:mazanderani

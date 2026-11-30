@@ -101,4 +101,34 @@ TREATIES = {
 			}
 		}
 	}
+
+	# Lusitanian treaty port in Tianlan
+	create_treaty = {
+		name = treaty_name_luso_chinese_agreement
+		first_country = c:LUS
+		second_country = c:X40
+
+		is_draft = no
+		entered_into_force_on = 1654.1.1 # Establishment of Portugese Macau
+		binding_period = { years = 251 } # 49 year binding period after start of game
+
+		articles_to_create = {
+			{
+				article = treaty_port
+				source_country = c:X40
+				target_country = c:LUS
+				inputs = {
+					{ state = s:STATE_GUANGDONG.region_state:X40 }
+				}
+			}
+			{
+				article = money_transfer
+				source_country = c:LUS
+				target_country = c:X40
+				inputs = {
+					{ quantity = 150 } # The rent of Macau was 500 taels, about 700 spanish dollars or 145 pounds in 1840 (based on silver prices)
+				}
+			}
+		}
+	}
 }

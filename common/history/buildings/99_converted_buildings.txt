@@ -2318,7 +2318,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 		}
 		region_state:WES = {
@@ -2443,7 +2443,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_tools" }
 			}
 			create_building = {
 				building = "building_livestock_ranch"
@@ -5124,7 +5124,7 @@
 				activate_production_methods = { "pm_samurai_training" }
 			}
 			create_building = {
-				building = "building_vineyard"
+				building = "building_wheat_farm"
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -5140,19 +5140,6 @@
 		region_state:PER = {
 			create_building = {
 				building = "building_opium_plantation"
-				add_ownership = {
-					building = {
-						type = building_manor_house
-						country = c:PER
-						levels = 1
-						region = STATE_BALKH
-					}
-				}
-				reserves = 1
-				activate_production_methods = { }
-			}
-			create_building = {
-				building = "building_vineyard"
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -6894,11 +6881,24 @@
 				activate_production_methods={ "pm_iron_frame_buildings" }
 			}
 			create_building={
+				building="building_chemical_plant"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:BOH"
+						levels=4
+						region="STATE_BOHEMIA"
+					}
+				}
+				reserves=2
+				activate_production_methods={ "pm_artificial_fertilizers"  }
+			}
+			create_building={
 				building="building_railway"
 				add_ownership={
 					country={
 						country="c:BOH"
-						levels=1
+						levels=2
 					}
 				}
 				reserves=1
@@ -7059,7 +7059,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_university"
@@ -7670,6 +7670,19 @@
 				}
 				reserves = 1
 				activate_production_methods = { "pm_lathe" "pm_no_luxuries" }
+			}
+			create_building={
+				building="building_chemical_plant"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:BOH"
+						levels=4
+						region="STATE_BRANDENBURG"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_artificial_fertilizers"  }
 			}
 			create_building = {
 				building = "building_arms_industry"
@@ -8623,6 +8636,19 @@
 				}
 				reserves = 1
 				activate_production_methods = { "pm_simple_forestry" }
+			}
+			create_building = {
+				building = "building_furniture_manufactory"
+				add_ownership = {
+					building = {
+						type = building_furniture_manufactory
+						country = c:KOR
+						levels = 3
+						region = STATE_SEOUL
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_lathe"  "pm_automation_disabled" "pm_luxury_furniture" }
 			}
 			create_building = {
 				building = "building_livestock_ranch"
@@ -9752,19 +9778,6 @@
 						type = building_manor_house
 						country = c:PER
 						levels = 3
-						region = STATE_CENTRAL_HIGHLANDS
-					}
-				}
-				reserves = 1
-				activate_production_methods = { }
-			}
-			create_building = {
-				building = "building_vineyard"
-				add_ownership = {
-					building = {
-						type = building_manor_house
-						country = c:PER
-						levels = 2
 						region = STATE_CENTRAL_HIGHLANDS
 					}
 				}
@@ -15627,7 +15640,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_livestock_ranch"
@@ -16318,8 +16331,8 @@
 						region = STATE_FRENCH_LOW_COUNTRIES
 					}
 				}
-				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				reserves = 2
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_port"
@@ -16331,41 +16344,6 @@
 				}
 				reserves = 1
 				activate_production_methods = { "pm_basic_port" }
-			}
-		}
-		region_state:X41 = {
-			
-			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:X41
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_general_training" }
-			}
-			create_building = {
-				building = "building_logging_camp"
-				add_ownership = {
-					building = {
-						type = building_financial_district
-						country = c:X41
-						levels = 1
-						region = STATE_FRENCH_LOW_COUNTRIES
-					}
-				}
-				add_ownership = {
-					building = {
-						type = building_logging_camp
-						country = c:X41
-						levels = 1
-						region = STATE_FRENCH_LOW_COUNTRIES
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_saw_mills" }
 			}
 			create_building = {
 				building = "building_livestock_ranch"
@@ -16436,7 +16414,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_shipyard"
@@ -17513,12 +17491,12 @@
 		}
 	}
 	s:STATE_GREATER_POLAND = {
-		region_state:DZG = {
+		region_state:POL = {
 			create_building = {
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:DZG
+						country = c:POL
 						levels = 2
 					}
 				}
@@ -17530,7 +17508,7 @@
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:DZG
+						country = c:POL
 						levels = 9
 						region = STATE_GREATER_POLAND
 					}
@@ -17543,7 +17521,7 @@
 				add_ownership = {
 					building = {
 						type = building_furniture_manufactory
-						country = c:DZG
+						country = c:POL
 						levels = 1
 						region = STATE_GREATER_POLAND
 					}
@@ -17556,7 +17534,7 @@
 				add_ownership = {
 					building = {
 						type = building_financial_district
-						country = c:DZG
+						country = c:POL
 						levels = 1
 						region = STATE_GREATER_POLAND
 					}
@@ -17568,7 +17546,7 @@
 				building = "building_government_administration"
 				add_ownership = {
 					country = {
-						country = c:DZG
+						country = c:POL
 						levels = 7
 					}
 				}
@@ -17713,18 +17691,16 @@
 				reserves = 1
 				activate_production_methods = { }
 			}
-			create_building = {
-				building = "building_dye_plantation"
-				add_ownership = {
-					building = {
-						type = building_manor_house
-						country = c:LUS
-						levels = 3
-						region = STATE_GUANGDONG
+			create_building={
+				building="building_trade_center"
+				activate_production_methods={ "pm_trade_center_trade_quantity_normal" }
+				add_ownership={
+					country={
+						country="c:LUS"
+						levels=7
 					}
 				}
-				reserves = 1
-				activate_production_methods = { }
+				reserves=1
 			}
 			create_building = {
 				building = "building_port"
@@ -18861,6 +18837,34 @@
 				}
 				reserves = 1
 				activate_production_methods = { "pm_samurai_training" }
+			}
+		}
+	}
+	s:STATE_HAWAIIAN_ISLANDS = {
+		region_state:HAW = {
+			create_building = {
+				building = "building_sugar_plantation"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:JAP
+						levels = 1
+						region = STATE_KANTO
+					}
+				}
+				reserves = 1
+				activate_production_methods = {  }
+			}
+			create_building = {
+				building = "building_port"
+				add_ownership = {
+					country = {
+						country = c:HAW
+						levels = 1
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_basic_port" }
 			}
 		}
 	}
@@ -20545,7 +20549,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_port"
@@ -21849,13 +21853,48 @@
 	}
 	s:STATE_IRAKAJEMI = {
 		region_state:LUR = {
-			
+			create_building = {
+				building = "building_trade_center"
+				add_ownership = {
+					country = {
+						country = c:X79
+						levels = 1
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
+			}
 			create_building = {
 				building = "building_barrack"
 				add_ownership = {
 					country = {
 						country = c:LUR
 						levels = 1
+					}
+				}		
+				reserves = 1
+				activate_production_methods = { "pm_samurai_training" }
+			}
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = {
+					country = {
+						country = c:LUR
+						levels = 3
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
+			}
+		}
+		region_state:PER = {
+			
+			create_building = {
+				building = "building_barrack"
+				add_ownership = {
+					country = {
+						country = c:PER
+						levels = 5
 					}
 				}
 				reserves = 1
@@ -21866,7 +21905,7 @@
 				add_ownership = {
 					building = {
 						type = building_coal_mine
-						country = c:LUR
+						country = c:PER
 						levels = 1
 						region = STATE_IRAKAJEMI
 					}
@@ -21875,67 +21914,25 @@
 				activate_production_methods = { "pm_picks_and_shovels_building_coal_mine" }
 			}
 			create_building = {
-				building = "building_government_administration"
-				add_ownership = {
-					country = {
-						country = c:LUR
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
-			}
-		}
-		region_state:MAZ = {
-			
-			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:MAZ
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
-			}
-			create_building = {
-				building = "building_vineyard"
+				building = "building_livestock_ranch"
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:MAZ
-						levels = 1
+						country = c:PER
+						levels = 2
 						region = STATE_IRAKAJEMI
 					}
 				}
 				reserves = 1
 				activate_production_methods = { }
 			}
-		}
-		region_state:PER = {
-			
 			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:PER
-						levels = 3
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
-			}
-		}
-		region_state:X79 = {
-			
-			create_building = {
-				building = "building_livestock_ranch"
+				building = "building_wheat_farm"
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:X79
-						levels = 1
+						country = c:PER
+						levels = 5
 						region = STATE_IRAKAJEMI
 					}
 				}
@@ -22029,20 +22026,7 @@
 	s:STATE_ISFAHAN = {
 		region_state:LUR = {
 			create_building = {
-				building = "building_coal_mine"
-				add_ownership = {
-					building = {
-						type = building_coal_mine
-						country = c:LUR
-						levels = 1
-						region = STATE_ISFAHAN
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_picks_and_shovels_building_coal_mine" }
-			}
-			create_building = {
-				building = "building_vineyard"
+				building = "building_wheat_farm"
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -22092,6 +22076,19 @@
 				reserves = 1
 				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
 			}
+			create_building = {
+				building = "building_wheat_farm"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:PER
+						levels = 2
+						region = STATE_ISFAHAN
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
+			}
 		}
 		region_state:X44 = {
 			create_building = {
@@ -22118,20 +22115,6 @@
 				reserves = 1
 				activate_production_methods = { }
 			}
-		}
-		region_state:X79 = {
-			create_building = {
-				building = "building_trade_center"
-				add_ownership = {
-					country = {
-						country = c:X79
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { }
-			}
-			
 		}
 	}
 	s:STATE_ISTRIA = {
@@ -23818,7 +23801,7 @@
 				activate_production_methods = { }
 			}
 			create_building = {
-				building = "building_vineyard"
+				building = "building_rice_farm"
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -24200,47 +24183,6 @@
 		}
 	}
 	s:STATE_KERMAN = {
-		region_state:MAK = {
-			create_building = {
-				building = "building_coal_mine"
-				add_ownership = {
-					building = {
-						type = building_coal_mine
-						country = c:MAK
-						levels = 1
-						region = STATE_KERMAN
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_picks_and_shovels_building_coal_mine" }
-			}
-			create_building = {
-				building = "building_iron_mine"
-				add_ownership = {
-					building = {
-						type = building_iron_mine
-						country = c:MAK
-						levels = 1
-						region = STATE_KERMAN
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_picks_and_shovels_building_iron_mine" }
-			}
-			create_building = {
-				building = "building_vineyard"
-				add_ownership = {
-					building = {
-						type = building_manor_house
-						country = c:MAK
-						levels = 1
-						region = STATE_KERMAN
-					}
-				}
-				reserves = 1
-				activate_production_methods = { }
-			}
-		}
 		region_state:PER = {
 			
 			create_building = {
@@ -24257,17 +24199,43 @@
 				activate_production_methods = { }
 			}
 			create_building = {
-				building = "building_glassworks"
+				building = "building_textile_mill"
 				add_ownership = {
 					building = {
-						type = building_glassworks
+						type = building_textile_mill
 						country = c:PER
 						levels = 1
 						region = STATE_KERMAN
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_forest_glass" }
+				activate_production_methods = { }
+			}
+			create_building = {
+				building = "building_tobacco_plantation"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:PER
+						levels = 1
+						region = STATE_KHORASAN
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
+			}
+			create_building = {
+				building = "building_wheat_farm"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:PER
+						levels = 2
+						region = STATE_KHORASAN
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
 			}
 		}
 		region_state:X44 = {
@@ -24368,7 +24336,7 @@
 					building = {
 						type = building_manor_house
 						country = c:W46
-						levels = 1
+						levels = 3
 						region = STATE_KHIVA
 					}
 				}
@@ -24446,6 +24414,19 @@
 			}
 			create_building = {
 				building = "building_vineyard"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:PER
+						levels = 1
+						region = STATE_KHORASAN
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
+			}
+			create_building = {
+				building = "building_wheat_farm"
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -26022,19 +26003,6 @@
 				activate_production_methods = { "pm_no_secondary" }
 			}
 			create_building = {
-				building = "building_vineyard"
-				add_ownership = {
-					building = {
-						type = building_manor_house
-						country = c:PER
-						levels = 2
-						region = STATE_LARISTAN
-					}
-				}
-				reserves = 1
-				activate_production_methods = { }
-			}
-			create_building = {
 				building = "building_opium_plantation"
 				add_ownership = {
 					building = {
@@ -27594,6 +27562,19 @@
 				}
 				reserves = 1
 				activate_production_methods = { "pm_blister_steel_process" }
+			}
+			create_building = {
+				building = "building_textile_mill"
+				add_ownership = {
+					building = {
+						type = building_textile_mill
+						country = c:BOH
+						levels = 4
+						region = STATE_LOWER_SILESIA
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
 			}
 			
 			create_building = {
@@ -29792,6 +29773,19 @@
 				reserves = 1
 				activate_production_methods = { "pm_basic_port" }
 			}
+			create_building = {
+				building = "building_rye_farm"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:DZG
+						levels = 3
+						region = STATE_MECKLENBURG
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
+			}
 		}
 		region_state:MEC = {
 			
@@ -31241,7 +31235,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_livestock_ranch"
@@ -33223,7 +33217,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_university"
@@ -34526,14 +34520,14 @@
 				activate_production_methods = { }
 			}
 		}
-		region_state:POL = {
+		region_state:W03 = {
 			
 			create_building = {
 				building = "building_furniture_manufactory"
 				add_ownership = {
 					building = {
 						type = building_furniture_manufactory
-						country = c:POL
+						country = c:W03
 						levels = 1
 						region = STATE_NORTH_RHINE
 					}
@@ -34546,7 +34540,7 @@
 				add_ownership = {
 					building = {
 						type = building_financial_district
-						country = c:POL
+						country = c:W03
 						levels = 1
 						region = STATE_NORTH_RHINE
 					}
@@ -34554,7 +34548,7 @@
 				add_ownership = {
 					building = {
 						type = building_logging_camp
-						country = c:POL
+						country = c:W03
 						levels = 1
 						region = STATE_NORTH_RHINE
 					}
@@ -34563,22 +34557,11 @@
 				activate_production_methods = { "pm_saw_mills" }
 			}
 			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:POL
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
-			}
-			create_building = {
 				building = "building_paper_mill"
 				add_ownership = {
 					building = {
 						type = building_financial_district
-						country = c:POL
+						country = c:W03
 						levels = 1
 						region = STATE_NORTH_RHINE
 					}
@@ -34591,7 +34574,7 @@
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:POL
+						country = c:W03
 						levels = 2
 						region = STATE_NORTH_RHINE
 					}
@@ -34604,7 +34587,7 @@
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:POL
+						country = c:W03
 						levels = 1
 						region = STATE_NORTH_RHINE
 					}
@@ -34616,15 +34599,14 @@
 				building = "building_government_administration"
 				add_ownership = {
 					country = {
-						country = c:POL
+						country = c:W03
 						levels = 1
 					}
 				}
 				reserves = 1
 				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
 			}
-		}
-		region_state:W03 = {
+		
 			create_building = {
 				building = "building_university"
 				add_ownership = {
@@ -34641,7 +34623,7 @@
 				add_ownership = {
 					country = {
 						country = c:W03
-						levels = 4
+						levels = 5
 					}
 				}
 				reserves = 1
@@ -37318,7 +37300,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_port"
@@ -37648,7 +37630,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_paper_mill"
@@ -37838,7 +37820,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_tools" }
 			}
 			create_building = {
 				building = "building_university"
@@ -37903,13 +37885,13 @@
 				activate_production_methods = { "pm_saw_mills" }
 			}
 		}
-		region_state:DZG = {
+		region_state:POL = {
 			
 			create_building = {
 				building = "building_university"
 				add_ownership = {
 					country = {
-						country = c:DZG
+						country = c:POL
 						levels = 2
 					}
 				}
@@ -37921,7 +37903,7 @@
 				add_ownership = {
 					building = {
 						type = building_financial_district
-						country = c:DZG
+						country = c:POL
 						levels = 1
 						region = STATE_POSEN
 					}
@@ -37929,7 +37911,7 @@
 				add_ownership = {
 					building = {
 						type = building_logging_camp
-						country = c:DZG
+						country = c:POL
 						levels = 1
 						region = STATE_POSEN
 					}
@@ -37941,7 +37923,7 @@
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:DZG
+						country = c:POL
 						levels = 6
 					}
 				}
@@ -37953,7 +37935,7 @@
 				add_ownership = {
 					building = {
 						type = building_iron_mine
-						country = c:DZG
+						country = c:POL
 						levels = 1
 						region = STATE_POSEN
 					}
@@ -37966,7 +37948,7 @@
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:DZG
+						country = c:POL
 						levels = 2
 						region = STATE_POSEN
 					}
@@ -37979,7 +37961,7 @@
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:DZG
+						country = c:POL
 						levels = 5
 						region = STATE_POSEN
 					}
@@ -37992,7 +37974,7 @@
 				add_ownership = {
 					building = {
 						type = building_financial_district
-						country = c:DZG
+						country = c:POL
 						levels = 1
 						region = STATE_POSEN
 					}
@@ -38005,7 +37987,7 @@
 				add_ownership = {
 					building = {
 						type = building_financial_district
-						country = c:DZG
+						country = c:POL
 						levels = 1
 						region = STATE_POSEN
 					}
@@ -38013,7 +37995,7 @@
 				add_ownership = {
 					building = {
 						type = building_furniture_manufactory
-						country = c:DZG
+						country = c:POL
 						levels = 1
 						region = STATE_POSEN
 					}
@@ -38401,6 +38383,56 @@
 				}
 				reserves = 1
 				activate_production_methods = { }
+			}
+			create_building = {
+				building = "building_tooling_workshop"
+				add_ownership = {
+					building = {
+						type = building_tooling_workshop
+						country = c:KOR
+						levels = 2
+						region = STATE_PYONGYANG
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_steel" "pm_automation_disabled" }
+			}
+			create_building={
+				building="building_gold_mine"
+				add_ownership={
+					country={
+						country="c:KOR"
+						levels=5
+					}
+				}
+				reserves=1
+				activate_production_methods={ }
+			}
+			create_building = {
+				building = "building_coal_mine"
+				add_ownership = {
+					building = {
+						type = building_coal_mine
+						country = c:KOR
+						levels = 3
+						region = STATE_PYONGYANG
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_coal_mine" }
+			}
+			create_building = {
+				building = "building_iron_mine"
+				add_ownership = {
+					building = {
+						type = building_iron_mine
+						country = c:KOR
+						levels = 3
+						region = STATE_PYONGYANG
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_picks_and_shovels_building_iron_mine" }
 			}
 			create_building = {
 				building = "building_barrack"
@@ -38974,7 +39006,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_citrus_orchards" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_tools" "pm_citrus_orchards" }
 			}
 			create_building = {
 				building = "building_livestock_ranch"
@@ -40754,7 +40786,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 			create_building = {
 				building = "building_railway"
@@ -41172,23 +41204,22 @@
 		}
 	}
 	s:STATE_SEMNAN = {
-		region_state:MAZ = {
-			
-			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:MAZ
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
-			}
-		}
 		region_state:PER = {
 			create_building = {
 				building = "building_opium_plantation"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:PER
+						levels = 1
+						region = STATE_SEMNAN
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
+			}
+			create_building = {
+				building = "building_wheat_farm"
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -41340,6 +41371,17 @@
 	s:STATE_SEOUL = {
 		region_state:KOR = {
 			
+			create_building={
+				building="building_construction_sector"
+				add_ownership={
+					country={
+						country="c:KOR"
+						levels=8
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_iron_frame_buildings" }
+			}
 			create_building = {
 				building = "building_government_administration"
 				add_ownership = {
@@ -41350,6 +41392,19 @@
 				}
 				reserves = 1
 				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
+			}
+			create_building={
+				building="building_steel_mill"
+				add_ownership={
+					building={
+						type="building_financial_district"
+						country="c:KOR"
+						levels=2
+						region="STATE_SEOUL"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_blister_steel_process" "pm_automation_disabled"  }
 			}
 			create_building = {
 				building = "building_logging_camp"
@@ -41391,12 +41446,12 @@
 					building = {
 						type = building_furniture_manufactory
 						country = c:KOR
-						levels = 4
+						levels = 3
 						region = STATE_SEOUL
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_handcrafted_furniture" "pm_no_luxuries" }
+				activate_production_methods = { "pm_lathe"  "pm_automation_disabled" "pm_luxury_furniture" }
 			}
 			create_building = {
 				building = "building_paper_mill"
@@ -41417,12 +41472,12 @@
 					building = {
 						type = building_textile_mill
 						country = c:KOR
-						levels = 4
+						levels = 3
 						region = STATE_SEOUL
 					}
 				}
 				reserves = 1
-				activate_production_methods = { }
+				activate_production_methods = { "pm_dye_workshops"  "pm_traditional_looms" "pm_craftsman_sewing" }
 			}
 			create_building = {
 				building = "building_shipyard"
@@ -41461,7 +41516,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { }
+				activate_production_methods={ "pm_steel" "pm_automation_disabled"  }
 			}
 
 			create_building = {
@@ -48351,7 +48406,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_no_secondary" }
+				activate_production_methods = { "pm_soil_enriching_farming" "pm_no_secondary" "pm_tools" }
 			}
 		}
 	}
@@ -52428,6 +52483,19 @@
 				activate_production_methods = { "pm_simple_forestry" }
 			}
 			create_building = {
+				building = "building_textile_mill"
+				add_ownership = {
+					building = {
+						type = building_textile_mill
+						country = c:KOR
+						levels = 3
+						region = STATE_YANGHO
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_dye_workshops"  "pm_traditional_looms" "pm_craftsman_sewing" }
+			}
+			create_building = {
 				building = "building_cotton_plantation"
 				add_ownership = {
 					building = {
@@ -52480,7 +52548,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_crude_tools" }
+				activate_production_methods = { "pm_steel" "pm_automation_disabled"  }
 			}
 			create_building = {
 				building = "building_paper_mill"

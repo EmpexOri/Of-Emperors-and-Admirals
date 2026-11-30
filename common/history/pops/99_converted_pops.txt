@@ -15724,8 +15724,6 @@
 				religion = jewish
 				size = 177
 			}
-		}
-		region_state:X41 = {
 			create_pop = {
 				culture = french
 				religion = catholic
@@ -16985,7 +16983,7 @@
 		}
 	}
 	s:STATE_GREATER_POLAND = {
-		region_state:DZG = {
+		region_state:POL = {
 			create_pop = {
 				culture = polish
 				religion = catholic
@@ -20841,7 +20839,7 @@
 				size = 2499
 			}
 		}
-		region_state:MAZ = {
+		region_state:PER = {
 			create_pop = {
 				culture = mazanderani
 				religion = sunni
@@ -20857,8 +20855,6 @@
 				religion = jewish
 				size = 2295
 			}
-		}
-		region_state:PER = {
 			create_pop = {
 				culture = persian
 				religion = sunni
@@ -20909,8 +20905,6 @@
 				religion = jewish
 				size = 459
 			}
-		}
-		region_state:X79 = {
 			create_pop = {
 				culture = kurdish
 				religion = sunni
@@ -21145,6 +21139,16 @@
 				religion = jewish
 				size = 395
 			}
+			create_pop = {
+				culture = turko_iranian
+				religion = sunni
+				size = 96187
+			}
+			create_pop = {
+				culture = sephardic
+				religion = jewish
+				size = 2501
+			}
 		}
 		region_state:X44 = {
 			create_pop = {
@@ -21166,18 +21170,6 @@
 				culture = sephardic
 				religion = jewish
 				size = 461
-			}
-		}
-		region_state:X79 = {
-			create_pop = {
-				culture = turko_iranian
-				religion = sunni
-				size = 96187
-			}
-			create_pop = {
-				culture = sephardic
-				religion = jewish
-				size = 2501
 			}
 		}
 	}
@@ -23422,7 +23414,7 @@
 		}
 	}
 	s:STATE_KERMAN = {
-		region_state:MAK = {
+		region_state:PER = {
 			create_pop = {
 				culture = baluchi
 				religion = sunni
@@ -23433,8 +23425,6 @@
 				religion = jewish
 				size = 208
 			}
-		}
-		region_state:PER = {
 			create_pop = {
 				culture = persian
 				religion = sunni
@@ -35343,7 +35333,7 @@
 				size = 149
 			}
 		}
-		region_state:POL = {
+		region_state:W03 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -35369,8 +35359,6 @@
 				religion = jewish
 				size = 434
 			}
-		}
-		region_state:W03 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -39662,7 +39650,7 @@
 				size = 1424
 			}
 		}
-		region_state:DZG = {
+		region_state:POL = {
 			create_pop = {
 				culture = polish
 				religion = catholic
@@ -43674,23 +43662,6 @@
 		}
 	}
 	s:STATE_SEMNAN = {
-		region_state:MAZ = {
-			create_pop = {
-				culture = mazanderani
-				religion = sunni
-				size = 8979
-			}
-			create_pop = {
-				culture = mazanderani
-				religion = shiite
-				size = 8243
-			}
-			create_pop = {
-				culture = persian
-				religion = sunni
-				size = 10243
-			}
-		}
 		region_state:PER = {
 			create_pop = {
 				culture = persian
@@ -43706,6 +43677,21 @@
 				culture = persian
 				religion = sunni
 				size = 11906
+			}
+			create_pop = {
+				culture = mazanderani
+				religion = sunni
+				size = 8979
+			}
+			create_pop = {
+				culture = mazanderani
+				religion = shiite
+				size = 8243
+			}
+			create_pop = {
+				culture = persian
+				religion = sunni
+				size = 10243
 			}
 		}
 	}
