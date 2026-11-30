@@ -1,0 +1,62 @@
+﻿BOH_absolute_monarchy = {
+	pattern = "pattern_border_of_2.dds"
+	color1 = rgb { 0.145 0.145 0.145 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_BOH_absolute_monarchy_original_1_te_crown_dds.tga"
+		instance = { position = { 0.5 0.3 } scale = { 0.5 0.5 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_BOH_absolute_monarchy_custom_2epf54tea2vd.tga"
+		instance = { position = { 0.5 0.6021 } scale = { 0.2466 0.4252 } }
+	}
+}
+
+BOH = {
+	pattern = "pattern_border_of_2_double.dds"
+	color1 = rgb { 0.949 0.949 0.949 }
+	color2 = rgb { 0.106 0.106 0.106 }
+	color3 = rgb { 0.463 0.004 0.004 }
+
+	textured_emblem = {
+		texture = "ff_BOH_added_14d8f1xrcz91e.tga"
+		instance = { position = { 0.2 0.3 } scale = { 0.5 0.5 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_BOH_custom_1xdbpkjju6fgh.tga"
+		instance = { position = { 0.2 0.6021 } scale = { 0.2466 0.4252 } }
+	}
+}
+
+BOH_republic = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.510 0.067 0.067 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_BOH_republic_added_1dwvgq7ckvojx.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+}
+
+BOH_dictatorship = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.922 0.922 0.922 }
+	color2 = rgb { 0.922 0.922 0.922 }
+	color3 = rgb { 0.463 0.004 0.004 }
+
+	textured_emblem = {
+		texture = "ff_BOH_dictatorship_added_7txx2i7kqomi.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_BOH_dictatorship_added_1q83lqt13fb4ku.tga"
+		instance = { position = { 0.335 0.5 } scale = { 0.45 0.5 } }
+	}
+}
