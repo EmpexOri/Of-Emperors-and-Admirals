@@ -55,7 +55,6 @@
 
     c:FRA ?= { join_power_bloc = c:LUS }
     c:X77 ?= { join_power_bloc = c:LUS }
-    c:X41 ?= { join_power_bloc = c:LUS }
 
 	c:BOH ?= {
 		create_power_bloc = {
@@ -71,6 +70,9 @@
 		if = {
 			limit = {
 				has_dlc_feature = power_bloc_features
+			}
+			power_bloc = {
+				add_principle = principle_market_unification_2
 			}
 		}
 	}
@@ -99,6 +101,9 @@
 	c:POL ?= { join_power_bloc = c:BOH }
 	c:LUX ?= { join_power_bloc = c:BOH }
 	c:W75 ?= { join_power_bloc = c:BOH }
+	c:V36 ?= { join_power_bloc = c:BOH }
+	c:V22 ?= { join_power_bloc = c:BOH }
+	c:AUS ?= { join_power_bloc = c:BOH }
 
 	c:JAP ?= {
 		create_power_bloc = {

@@ -2348,6 +2348,8 @@
 		add_technology_researched = tech_bureaucracy
 		add_technology_researched = urban_planning
 		add_technology_researched = urbanization
+		add_technology_researched = lathe
+		add_technology_researched = mechanical_tools
 		activate_law = law_type:law_autocracy
 		activate_law = law_type:law_closed_borders
 		activate_law = law_type:law_national_supremacy
