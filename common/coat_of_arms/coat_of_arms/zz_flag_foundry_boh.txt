@@ -60,3 +60,52 @@ BOH_dictatorship = {
 		instance = { position = { 0.335 0.5 } scale = { 0.45 0.5 } }
 	}
 }
+
+BOH_theocracy = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.949 0.949 0.949 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_BOH_theocracy_added_1iiz55817l8lk9.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_BOH_theocracy_added_1v6r4k1hnq1z0.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_BOH_theocracy_added_fnr8m21lcmwsz.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.75 0.75 } }
+	}
+}
+
+BOH_council = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.510 0.067 0.067 }
+	color2 = rgb { 1.000 1.000 1.000 }
+	color3 = rgb { 1.000 1.000 1.000 }
+
+	textured_emblem = {
+		texture = "ff_GER_ddr_added_1vzsfdp1n45k9f.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_GER_ddr_original_1_ce_frame_circle_dds.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.7 0.7 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_GER_ddr_original_2_ce_hammer_compass_ddr_dds.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.45 0.45 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_GER_ddr_original_3_ce_coa_frame_ddr_dds.tga"
+		instance = { position = { 0.5 0.505 } scale = { 0.71 0.71 } }
+	}
+}

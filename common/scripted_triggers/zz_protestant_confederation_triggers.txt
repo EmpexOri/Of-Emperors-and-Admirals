@@ -1,0 +1,22 @@
+protestant_confederation_starting_member = {
+	OR = {
+		c:WES ?= this
+		c:HOL ?= this
+		c:MEC ?= this
+		c:HAN ?= this
+		c:W59 ?= this
+		c:X55 ?= this
+		c:V29 ?= this
+		c:X14 ?= this
+		c:W82 ?= this
+		c:W03 ?= this
+		c:FRM ?= this
+		c:X19 ?= this
+		c:X16 ?= this
+		c:X10 ?= this
+		c:POL ?= this
+		c:LUX ?= this
+		c:V36 ?= this
+		c:V22 ?= this
+	}
+}

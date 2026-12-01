@@ -68,7 +68,22 @@ W26 = { textured_emblem = { texture = "custom_export/W26.tga" } }
 W32 = { textured_emblem = { texture = "custom_export/W32.tga" } }
 W39 = { textured_emblem = { texture = "custom_export/W39.tga" } }
 W40 = { textured_emblem = { texture = "custom_export/W40.tga" } }
-W42 = { textured_emblem = { texture = "custom_export/W42.tga" } }
+W42 = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.510 0.067 0.067 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_W42_custom_xupdyh1qgcz9r.tga"
+		instance = { position = { 0.5 0.5053 } scale = { 0.5379 0.7822 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_W42_custom_1ysfrqdqa6wvq.tga"
+		instance = { position = { 0.5003 0.5005 } scale = { 0.2493 0.5296 } }
+	}
+}
 W45 = { textured_emblem = { texture = "custom_export/W45.tga" } }
 W48 = { textured_emblem = { texture = "custom_export/W48.tga" } }
 W51 = { textured_emblem = { texture = "custom_export/W51.tga" } }

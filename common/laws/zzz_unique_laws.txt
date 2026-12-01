@@ -351,8 +351,14 @@ law_taixue = {
 			}
 			AND = {
 				OR = {
-					is_subject_of = c:X40
-					is_subject_of = c:TNL
+					AND = {
+						exists = c:X40
+						is_subject_of = c:X40
+					}
+					AND = {
+						exists = c:TNL
+						is_subject_of = c:TNL
+					}
 				}
 				NOT = { c:KOR ?= this }
 			}
@@ -369,8 +375,14 @@ law_taixue = {
 			}
 			AND = {
 				OR = {
-					is_subject_of = c:X40
-					is_subject_of = c:TNL
+					AND = {
+						exists = c:X40
+						is_subject_of = c:X40
+					}
+					AND = {
+						exists = c:TNL
+						is_subject_of = c:TNL
+					}
 				}
 				NOT = { c:KOR ?= this }
 			}
@@ -469,8 +481,14 @@ law_banner_system = {
 			}
 			AND = {
 				OR = {
-					is_subject_of = c:X40
-					is_subject_of = c:TNL
+					AND = {
+						exists = c:X40
+						is_subject_of = c:X40
+					}
+					AND = {
+						exists = c:TNL
+						is_subject_of = c:TNL
+					}
 				}
 				NOT = { c:KOR ?= this }
 			}
@@ -484,8 +502,14 @@ law_banner_system = {
 			}
 			AND = {
 				OR = {
-					is_subject_of = c:X40
-					is_subject_of = c:TNL
+					AND = {
+						exists = c:X40
+						is_subject_of = c:X40
+					}
+					AND = {
+						exists = c:TNL
+						is_subject_of = c:TNL
+					}
 				}
 				NOT = { c:KOR ?= this }
 			}
@@ -526,6 +550,88 @@ law_banner_system = {
 
 	ai_enact_weight_modifier = {
 		value = 0
+		if = {
+			limit = { ai_has_enact_weight_modifier_journal_entries = yes }
+			add = 750
+		}
+	}
+}
+
+law_papocaesarism = {
+	group = lawgroup_church_and_state
+	parent = law_state_religion
+	
+	icon = "gfx/interface/icons/law_icons/state_religion.dds"
+	
+	progressiveness = -75  # More regressive than State Religion (-50)
+	
+	is_visible = {
+		# Only visible to Catholic German states
+		country_has_state_religion = rel:catholic
+		is_culture_group = culture_group:german
+		NOT = {
+			has_law_or_variant = law_type:law_theocracy
+		}
+	}
+	
+	on_enact = {
+		if = {
+			limit = {
+				country_has_state_religion = rel:atheist
+			}
+			set_state_religion = root.country_definition.religion
+		}
+		if = {
+			limit = {
+				has_modifier = antireligious_policies
+			}
+			remove_modifier = antireligious_policies
+		}
+		recalculate_pop_ig_support = yes
+	}
+	
+	modifier = {
+		interest_group_ig_devout_pol_str_mult = 0.4  # Up from 0.3 
+		state_yearly_forced_conversion_add = 0.01  # Up from 0.005 
+		country_authority_add = 200  # Papal backing legitimizes the ruler
+		country_state_religion_wages_mult = 0.05  # Down from 0.1 
+		country_non_state_religion_wages_mult = -0.2  # Down from -0.1 
+		
+		country_acceptance_state_religion_add = 20
+		country_acceptance_shared_religious_trait_add = -30  # Down from -20
+		country_acceptance_shared_religious_trait_group_add = -30  # Down from -20
+		country_acceptance_no_shared_religious_trait_add = -30  # Down from -20
+
+		country_allow_conversion_violent_hostility_bool = yes
+		country_allow_conversion_cultural_erasure_bool = yes
+		country_allow_conversion_open_prejudice_bool = yes
+		country_allow_conversion_second_rate_citizen_bool = yes
+		country_allow_conversion_full_acceptance_bool = yes
+	}
+	
+	can_impose = {
+		OR = {
+			AND = {
+				is_in_same_power_bloc = scope:target_country
+				AND = {
+					modifier:country_can_impose_same_lawgroup_church_and_state_in_power_bloc_bool = yes
+					has_law = scope:law
+				}
+			}
+			can_impose_law_default = yes
+		}
+	}
+	
+	ai_will_do = {
+		exists = ruler
+		ruler = {
+			has_ideology = ideology:ideology_theocrat
+		}
+	}
+	
+	ai_enact_weight_modifier = { #Petitions
+		value = 0
+		
 		if = {
 			limit = { ai_has_enact_weight_modifier_journal_entries = yes }
 			add = 750

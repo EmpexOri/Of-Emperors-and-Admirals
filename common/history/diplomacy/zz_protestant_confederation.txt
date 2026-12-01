@@ -1,0 +1,47 @@
+DIPLOMACY = {
+	c:WES ?= {
+		if = {
+			limit = { exists = c:HAN }
+			create_diplomatic_pact = { country = c:HAN type = protectorate }
+		}
+		if = {
+			limit = { exists = c:HOL }
+			create_diplomatic_pact = { country = c:HOL type = protectorate }
+		}
+		if = {
+			limit = { exists = c:MEC }
+			create_diplomatic_pact = { country = c:MEC type = protectorate }
+		}
+		if = {
+			limit = { exists = c:V29 }
+			create_diplomatic_pact = { country = c:V29 type = protectorate }
+		}
+	}
+
+	every_country = {
+		limit = { protestant_confederation_starting_member = yes }
+		save_temporary_scope_as = protestant_confederation_first
+		every_country = {
+			limit = {
+				protestant_confederation_starting_member = yes
+				NOT = { this = scope:protestant_confederation_first }
+			}
+			if = {
+				limit = {
+					has_diplomatic_pact = {
+						who = scope:protestant_confederation_first
+						type = rivalry
+					}
+				}
+				remove_diplomatic_pact = {
+					country = scope:protestant_confederation_first
+					type = rivalry
+				}
+			}
+			if = {
+				limit = { relations:prev < 50 }
+				set_relations = { country = scope:protestant_confederation_first value = 50 }
+			}
+		}
+	}
+}

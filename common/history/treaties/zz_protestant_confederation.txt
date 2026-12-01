@@ -1,0 +1,26 @@
+TREATIES = {
+	# Non-autonomous subjects cannot maintain treaty articles; their overlords protect them.
+	every_country = {
+		limit = {
+			protestant_confederation_starting_member = yes
+			aggressive_diplomatic_plays_permitted = yes
+		}
+		save_temporary_scope_as = protestant_confederation_first
+		every_country = {
+			limit = {
+				protestant_confederation_starting_member = yes
+				aggressive_diplomatic_plays_permitted = yes
+				NOT = { this = scope:protestant_confederation_first }
+				NOT = { has_variable = protestant_confederation_treaties_processed }
+				NOT = { has_subject_relation_with = scope:protestant_confederation_first }
+			}
+			save_temporary_scope_as = protestant_confederation_second
+			create_protestant_confederation_treaty = yes
+		}
+		set_variable = protestant_confederation_treaties_processed
+	}
+	every_country = {
+		limit = { has_variable = protestant_confederation_treaties_processed }
+		remove_variable = protestant_confederation_treaties_processed
+	}
+}
