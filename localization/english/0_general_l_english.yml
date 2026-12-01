@@ -66,6 +66,9 @@
     ig_x40_trade_unions_desc:0 "The associations of industrial workers and organized labor give a collective voice to those who work in the realm's workshops, factories and mines. They demand fair wages, safer conditions and a greater share in the prosperity they create."
 
     HOLY_ROMAN_CONFEDERATION:0 "Holy Roman Confederation"
+    treaty_name_protestant_confederation:0 "Protestant Confederation"
+    law_papocaesarism:0 "Papo-Caesarism"
+    law_papocaesarism_desc:0 "A law that strengthens the ruler's authority with papal backing, intertwining religious and secular power."
 
     ALBAN_EMPIRE:0 "Albanic Concordat"
 
