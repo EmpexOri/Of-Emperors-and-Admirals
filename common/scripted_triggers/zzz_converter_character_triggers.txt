@@ -285,10 +285,10 @@ uses_afro_braz_characters = {
 uses_fra_characters = {
 	trigger_if = {
 		limit = {
-			exists = c:FRA
-			c:FRA = { any_primary_culture = { is_target_in_global_variable_list = { name = global_french_cultures target = this } } }
+			exists = c:PFK
+			c:PFK = { any_primary_culture = { is_target_in_global_variable_list = { name = global_french_cultures target = this } } }
 		}
-		this = c:FRA
+		this = c:PFK
 	}
 	trigger_else = {
 		any_primary_culture = { is_target_in_global_variable_list = { name = global_french_cultures target = this } }

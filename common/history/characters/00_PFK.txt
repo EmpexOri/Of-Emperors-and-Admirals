@@ -1,5 +1,5 @@
 ﻿CHARACTERS = {
-	c:FRA = {
+	c:PFK = {
 		create_character = {
 			first_name = "Clovis_de_Villeneuve"
 			is_general = yes

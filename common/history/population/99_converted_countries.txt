@@ -235,7 +235,7 @@
 		effect_starting_pop_literacy_baseline = yes
 		effect_starting_pop_wealth_low = yes
 	}
-	c:FRA ?= {
+	c:PFK ?= {
 		effect_starting_pop_literacy_middling = yes
 		effect_starting_pop_wealth_high = yes
 	}

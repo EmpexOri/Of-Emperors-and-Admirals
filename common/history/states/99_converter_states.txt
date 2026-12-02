@@ -687,7 +687,7 @@
 	}
 	s:STATE_AUVERGNE_LIMOUSIN = {
 		create_state = {
-			country = c:FRA
+			country = c:PFK
 			owned_provinces = { x01FD5F x07BCC1 x368F00 x3FE149 x50A0C0 x61609A x70C060 xA27EFD xA8AE71 xABE045 xBED0F4 xDF5770 xF080E0 }
 			state_type = unincorporated
 		}
@@ -1396,7 +1396,7 @@
 	}
 	s:STATE_BURGUNDY = {
 		create_state = {
-			country = c:FRA
+			country = c:PFK
 			owned_provinces = { x09BB96 x10DF00 x380D42 x6D7896 x7000E0 x79B85C x8329EC x8C3297 x999D4B xC69235 xF08060 x708060 }
 			state_type = incorporated
 		}
@@ -2795,7 +2795,7 @@
 	}
 	s:STATE_FRENCH_LOW_COUNTRIES = {
 		create_state = {
-			country = c:BOH
+			country = c:X90
 			owned_provinces = { x106000 xA0A080 xD0854D xE0A0C0 x5362AC x70C020 }
 			state_type = incorporated
 		}
@@ -3186,7 +3186,7 @@
 	}
 	s:STATE_GUYENNE = {
 		create_state = {
-			country = c:FRA
+			country = c:PFK
 			owned_provinces = { x061121 x106080 x306000 x30E000 x5020C0 x7BCDC4 xAF89BC xB06000 xC8CD2F xF3D359 }
 			state_type = unincorporated
 		}
@@ -4433,7 +4433,7 @@
 	}
 	s:STATE_LANGUEDOC = {
 		create_state = {
-			country = c:FRA
+			country = c:PFK
 			owned_provinces = { xBBB6AD xF0C060 }
 			state_type = incorporated
 		}
@@ -4836,7 +4836,7 @@
 	}
 	s:STATE_MAINE_ANJOU = {
 		create_state = {
-			country = c:FRA
+			country = c:PFK
 			owned_provinces = { x093DF5 x6B5474 xD02040 xF6A48C }
 			state_type = incorporated
 		}
@@ -6291,7 +6291,7 @@
 	}
 	s:STATE_ORLEANS = {
 		create_state = {
-			country = c:FRA
+			country = c:PFK
 			owned_provinces = { x14F855 x47B641 x50CE72 x6E4717 x886277 x90A0C0 x90E000 xD8BA95 xE13BC2 xE3E249 xE7B296 xF0E39E xF522D9 }
 			state_type = incorporated
 		}
@@ -6619,7 +6619,7 @@
 	}
 	s:STATE_PICARDY = {
 		create_state = {
-			country = c:BOH
+			country = c:X90
 			owned_provinces = { x075199 x10A0C0 x7040A0 xC4C61A xCF1F6D xE0A624 }
 			state_type = incorporated
 		}
@@ -6642,7 +6642,7 @@
 	}
 	s:STATE_POITOU = {
 		create_state = {
-			country = c:FRA
+			country = c:PFK
 			owned_provinces = { x19234B x3F74AF x50A040 x9401C7 xD020C0 xDD4DD0 xD0A040 xE269A3 }
 			state_type = incorporated
 		}
@@ -6889,7 +6889,7 @@
 	}
 	s:STATE_RHONE = {
 		create_state = {
-			country = c:FRA
+			country = c:PFK
 			owned_provinces = { x3369C6 x704060 x71A804 xB04060 xEF4060 }
 			state_type = unincorporated
 		}

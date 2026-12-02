@@ -819,7 +819,7 @@ paris_commune_pulse_events.9 = {
 			}
 			save_scope_as = france_feminist_ig_scope
 		}
-		c:FRA ?= {
+		c:PFK ?= {
 			save_scope_as = france_scope
 		}
 	}

@@ -3825,7 +3825,7 @@
 		}
 	}
 	s:STATE_AUVERGNE_LIMOUSIN = {
-		region_state:FRA = {
+		region_state:PFK = {
 			create_pop = {
 				culture = occitan
 				religion = catholic
@@ -7832,7 +7832,7 @@
 		}
 	}
 	s:STATE_BURGUNDY = {
-		region_state:FRA = {
+		region_state:PFK = {
 			create_pop = {
 				culture = french
 				religion = catholic
@@ -15683,7 +15683,7 @@
 		}
 	}
 	s:STATE_FRENCH_LOW_COUNTRIES = {
-		region_state:BOH = {
+		region_state:X90 = {
 			create_pop = {
 				culture = dutch
 				religion = catholic
@@ -15726,7 +15726,7 @@
 			}
 			create_pop = {
 				culture = french
-				religion = catholic
+				religion = protestant
 				size = 279790
 			}
 			create_pop = {
@@ -17802,7 +17802,7 @@
 		}
 	}
 	s:STATE_GUYENNE = {
-		region_state:FRA = {
+		region_state:PFK = {
 			create_pop = {
 				culture = occitan
 				religion = catholic
@@ -24625,7 +24625,7 @@
 		}
 	}
 	s:STATE_LANGUEDOC = {
-		region_state:FRA = {
+		region_state:PFK = {
 			create_pop = {
 				culture = occitan
 				religion = catholic
@@ -27203,7 +27203,7 @@
 		}
 	}
 	s:STATE_MAINE_ANJOU = {
-		region_state:FRA = {
+		region_state:PFK = {
 			create_pop = {
 				culture = dynamic-cosmopolitan_french-portugese-culture-num1
 				religion = catholic
@@ -37160,7 +37160,7 @@
 		}
 	}
 	s:STATE_ORLEANS = {
-		region_state:FRA = {
+		region_state:PFK = {
 			create_pop = {
 				culture = dynamic-cosmopolitan_french-portugese-culture-num1
 				religion = catholic
@@ -39194,7 +39194,7 @@
 		}
 	}
 	s:STATE_PICARDY = {
-		region_state:BOH = {
+		region_state:X90 = {
 			create_pop = {
 				culture = wallonian
 				religion = catholic
@@ -39218,7 +39218,12 @@
 			create_pop = {
 				culture = french
 				religion = catholic
-				size = 588334
+				size = 288334
+			}
+			create_pop = {
+				culture = french
+				religion = protestant
+				size = 298334
 			}
 			create_pop = {
 				culture = north_german
@@ -39354,7 +39359,7 @@
 		}
 	}
 	s:STATE_POITOU = {
-		region_state:FRA = {
+		region_state:PFK = {
 			create_pop = {
 				culture = occitan
 				religion = catholic
@@ -41274,7 +41279,7 @@
 		}
 	}
 	s:STATE_RHONE = {
-		region_state:FRA = {
+		region_state:PFK = {
 			create_pop = {
 				culture = french
 				religion = catholic

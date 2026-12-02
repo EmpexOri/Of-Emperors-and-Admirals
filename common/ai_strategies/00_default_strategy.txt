@@ -3643,7 +3643,7 @@ ai_strategy_default = {
 		# France will want to invade Spain if they enthrone a Hohenzollern
 		if = {
 			limit = {
-				c:FRA ?= this
+				c:PFK ?= this
 				scope:target_country = {
 					c:SPA ?= this
 					ruler = {
@@ -6007,8 +6007,8 @@ ai_strategy_default = {
 
 				if = {
 					limit = {
-						exists = c:FRA
-						c:FRA = this
+						exists = c:PFK
+						c:PFK = this
 						ruler = {
 							has_variable = legitimist_leader
 						}
@@ -6404,8 +6404,8 @@ ai_strategy_default = {
 
 				if = {
 					limit = {
-						exists = c:FRA
-						c:FRA = this
+						exists = c:PFK
+						c:PFK = this
 						ruler = {
 							OR = {
 								has_variable = legitimist_leader
@@ -7948,7 +7948,7 @@ ai_strategy_default = {
 			# France will want to regime change Spain if they enthrone a Hohenzollern
 			if = {
 				limit = {
-					c:FRA ?= this
+					c:PFK ?= this
 					scope:target_country = {
 						c:SPA ?= this
 						ruler = {

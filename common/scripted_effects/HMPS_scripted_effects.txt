@@ -1152,21 +1152,21 @@ REPLACE:on_wargoal_enforced_effects = {
 		limit = {
 			c:PRC ?= root
 			NOT = {
-				exists = c:FRA
+				exists = c:PFK
 			}
 		}
 		on_wargoal_enforced_paris_commune_victory_effect = yes
 	}
 	if = { # Paris Commune - France victory event
 		limit = {
-			c:FRA ?= root
+			c:PFK ?= root
 			NOT = {
 				exists = c:PRC
 			}
 		}
 		if = {
 			limit = {
-				c:FRA ?= {
+				c:PFK ?= {
 					is_immune_to_revolutions = yes
 				}
 			}

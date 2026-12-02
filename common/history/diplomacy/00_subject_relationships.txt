@@ -140,7 +140,7 @@
 	c:W76 ?= {
 		add_liberty_desire = -50
 	}
-	c:FRA ?= {
+	c:PFK ?= {
 		create_diplomatic_pact = {
 			country = c:X26
 			type = chartered_company

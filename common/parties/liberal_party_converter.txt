@@ -1035,7 +1035,7 @@ REPLACE:liberal_party = {
 		if = {
 			limit = {
 				owner = {
-					c:FRA ?= this
+					c:PFK ?= this
 					has_law_or_variant = law_type:law_monarchy
 				}
 				OR = {

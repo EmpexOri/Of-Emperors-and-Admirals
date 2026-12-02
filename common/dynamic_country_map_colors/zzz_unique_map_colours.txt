@@ -219,8 +219,8 @@ porto_frankia = {
 	color = { 50 50 120 }
 
 	possible = {
-		exists = c:FRA
-		c:FRA ?= THIS
+		exists = c:PFK
+		c:PFK ?= THIS
 	}
 }
 
@@ -425,8 +425,8 @@ republican_france = {
 	color = "revolutionary_blue"
 
 	possible = {
-		exists = c:FRA
-		c:FRA ?= THIS
+		exists = c:PFK
+		c:PFK ?= THIS
 		NOT = { has_law_or_variant = law_type:law_autocracy }
 		OR = {
 			has_law_or_variant = law_type:law_parliamentary_republic
@@ -439,8 +439,8 @@ commune_france = {
 	color = "communist_france_red"
 
 	possible = {
-		exists = c:FRA
-		c:FRA ?= THIS
+		exists = c:PFK
+		c:PFK ?= THIS
 		has_law_or_variant = law_type:law_council_republic
 	}
 }
@@ -452,7 +452,7 @@ empire_france = {
 		country_has_monarchy_law = yes
 		OR = {
 			AND = {
-				c:FRA ?= THIS
+				c:PFK ?= THIS
 				has_variable = bonapartist_restoration_var
 				has_variable = one_true_french_dynasty
 			}
@@ -474,7 +474,7 @@ legitimist_france = {
 		country_has_monarchy_law = yes
 		OR = {
 			AND = {
-				c:FRA ?= THIS
+				c:PFK ?= THIS
 				has_variable = legitimist_restoration_var
 				has_variable = one_true_french_dynasty
 			}

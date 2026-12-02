@@ -2909,7 +2909,7 @@ REPLACE_OR_CREATE:FNG ?= {
 	capital = STATE_GABON
 }
 
-REPLACE_OR_CREATE:FRA ?= {
+REPLACE_OR_CREATE:PFK ?= {
 	color = { 20 50 210 }
 	country_type = recognized
 	tier = kingdom

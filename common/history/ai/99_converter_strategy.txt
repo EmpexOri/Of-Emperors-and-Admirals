@@ -272,7 +272,7 @@
 			25 = { set_strategy = ai_strategy_progressive_agenda }
 		}
 	}
-	c:FRA = {
+	c:PFK = {
 		set_strategy = ai_strategy_placate_population
 		random_list = {
 			25 = { set_strategy = ai_strategy_armed_isolationism }

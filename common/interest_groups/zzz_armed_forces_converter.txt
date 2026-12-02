@@ -42,7 +42,7 @@
 		#		limit = {
 		#			owner = {
 		#				OR = {
-		#					c:FRA ?= this
+		#					c:PFK ?= this
 		#					country_has_primary_culture = cu:french
 		#				}
 		#			}

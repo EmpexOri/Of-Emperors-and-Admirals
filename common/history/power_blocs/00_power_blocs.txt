@@ -53,7 +53,7 @@
 		}
 	}
 
-    c:FRA ?= { join_power_bloc = c:LUS }
+    c:PFK ?= { join_power_bloc = c:LUS }
     c:X77 ?= { join_power_bloc = c:LUS }
 
 	c:BOH ?= {

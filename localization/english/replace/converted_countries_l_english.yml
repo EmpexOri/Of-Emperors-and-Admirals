@@ -182,10 +182,10 @@
  X91_ADJ: "Malorossiya"
  X91_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
 
- FRA: "Francia"
+ PFK: "Porto-Frankia"
  dyn_c_porto_frankia: "Porto-Frankian Kingdom"
  dyn_c_porto_frankia_republic: "Porto-Frankia Republic"
- FRA_ADJ: "French"
+ PFK_ADJ: "Porto-Frankian"
  FRA_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
 
  ABA: "Alba"

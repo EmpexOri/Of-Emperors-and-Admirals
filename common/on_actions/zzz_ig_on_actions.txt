@@ -115,6 +115,7 @@ on_country_formed = {
 converter_country_formed_on_actions = {
 	effect = {
 		converter_primary_cultures_effect = yes
+		incorporate_formed_required_states = yes
 	}
 }
 

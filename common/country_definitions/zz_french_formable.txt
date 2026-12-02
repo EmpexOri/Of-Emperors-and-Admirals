@@ -1,0 +1,8 @@
+REPLACE_OR_CREATE:FRA ?= {
+	color = { 0 85 164 }
+	country_type = recognized
+	tier = empire
+	cultures = { french }
+	religion = catholic
+	capital = STATE_ILE_DE_FRANCE
+}

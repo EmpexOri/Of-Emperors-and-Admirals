@@ -36,11 +36,11 @@
 	}
 }
 
-FRA = {
+PFK = {
 	# Porto-Frankia
 	dynamic_country_name = {
 		name = dyn_c_porto_frankia
-		adjective = FRA_ADJ
+		adjective = PFK_ADJ
 		is_main_tag_only = yes
 		priority = 10000
 
@@ -57,7 +57,7 @@ FRA = {
 	# Porto-Frankia
 	dynamic_country_name = {
 		name = dyn_c_porto_frankia_republic
-		adjective = FRA_ADJ
+		adjective = PFK_ADJ
 		is_main_tag_only = yes
 		priority = 60000
 

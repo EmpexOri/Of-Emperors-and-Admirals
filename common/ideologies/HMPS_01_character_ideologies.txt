@@ -921,8 +921,8 @@ REPLACE:ideology_jingoist_leader = { # Average Progressiveness - 12.5 #HMPS: REP
 		if = {
 			limit = {
 				owner ?= {
-					exists = c:FRA
-					c:FRA ?= THIS
+					exists = c:PFK
+					c:PFK ?= THIS
 					has_journal_entry = je_divided_monarchists
 				}
 				OR = {
@@ -1045,8 +1045,8 @@ REPLACE:ideology_jingoist_leader = { # Average Progressiveness - 12.5 #HMPS: REP
 		if = {
 			limit = {
 				owner ?= {
-					exists = c:FRA
-					c:FRA ?= THIS
+					exists = c:PFK
+					c:PFK ?= THIS
 					has_journal_entry = je_divided_monarchists
 				}
 				OR = {

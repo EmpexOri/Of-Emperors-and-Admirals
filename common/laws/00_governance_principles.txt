@@ -94,7 +94,7 @@ law_monarchy = {
 		set_variable = country_was_monarchy_var #HMPS: Read by hmps_transition_off_of_monarchy_effects
 		if = {
 			limit = {
-				c:FRA ?= this
+				c:PFK ?= this
 				NOT = {
 					has_variable = one_true_french_dynasty
 				}
@@ -113,7 +113,7 @@ law_monarchy = {
 		hidden_effect = {
 			if = {
 				limit = {
-					c:FRA ?= this
+					c:PFK ?= this
 					NOT = {
 						has_variable = one_true_french_dynasty
 					}
@@ -1166,7 +1166,7 @@ law_social_monarchy = { #HMPS: Changed so you only move onto natural supremacy f
 		set_variable = country_was_monarchy_var #HMPS: Read by hmps_transition_off_of_monarchy_effects
 		if = {
 			limit = {
-				c:FRA ?= this
+				c:PFK ?= this
 				NOT = {
 					has_variable = one_true_french_dynasty
 				}
@@ -1185,7 +1185,7 @@ law_social_monarchy = { #HMPS: Changed so you only move onto natural supremacy f
 		hidden_effect = {
 			if = {
 				limit = {
-					c:FRA ?= this
+					c:PFK ?= this
 					NOT = {
 						has_variable = one_true_french_dynasty
 					}

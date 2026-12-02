@@ -305,7 +305,7 @@
 			months = 52
 		}
 	}
-	c:FRA ?= {
+	c:PFK ?= {
 		create_bidirectional_truce = {
 			country = c:LUX
 			months = 52
@@ -507,7 +507,7 @@
 			months = 52
 		}
 		create_bidirectional_truce = {
-			country = c:FRA
+			country = c:PFK
 			months = 52
 		}
 		create_bidirectional_truce = {
@@ -1385,7 +1385,7 @@
 			months = 41
 		}
 		create_bidirectional_truce = {
-			country = c:FRA
+			country = c:PFK
 			months = 16
 		}
 		create_bidirectional_truce = {
@@ -1443,7 +1443,7 @@
 			months = 52
 		}
 		create_bidirectional_truce = {
-			country = c:FRA
+			country = c:PFK
 			months = 52
 		}
 		create_bidirectional_truce = {
@@ -1497,7 +1497,7 @@
 			months = 52
 		}
 		create_bidirectional_truce = {
-			country = c:FRA
+			country = c:PFK
 			months = 52
 		}
 		create_bidirectional_truce = {
@@ -1703,7 +1703,7 @@
 			months = 52
 		}
 		create_bidirectional_truce = {
-			country = c:FRA
+			country = c:PFK
 			months = 52
 		}
 		create_bidirectional_truce = {

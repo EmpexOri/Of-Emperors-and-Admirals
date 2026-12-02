@@ -1,0 +1,41 @@
+REPLACE_OR_CREATE:FRA ?= {
+	states = {
+		STATE_ILE_DE_FRANCE
+		STATE_PROVENCE
+		STATE_NORMANDY
+		STATE_LANGUEDOC
+		STATE_RHONE
+		STATE_FRENCH_LOW_COUNTRIES
+		STATE_PICARDY
+		STATE_ALSACE_LORRAINE
+		STATE_POITOU
+		STATE_GUYENNE
+		STATE_MAINE_ANJOU
+		STATE_AUVERGNE_LIMOUSIN
+		STATE_BRITTANY
+		STATE_BURGUNDY
+		STATE_CHAMPAGNE
+		STATE_FRANCHE_COMTE
+		STATE_LORRAINE
+		STATE_AQUITAINE
+		STATE_ORLEANS
+	}
+	required_states_fraction = 0.55
+	ai_will_do = { always = yes }
+	potential = {
+		OR = {
+			c:PFK ?= this
+			country_has_primary_culture = cu:french
+			country_has_primary_culture = cu:occitan
+			country_has_primary_culture = cu:dynamic-cosmopolitan_french-portugese-culture-num1
+		}
+	}
+	possible = {
+		OR = {
+			c:PFK ?= this
+			country_has_primary_culture = cu:french
+			country_has_primary_culture = cu:occitan
+			country_has_primary_culture = cu:dynamic-cosmopolitan_french-portugese-culture-num1
+		}
+	}
+}

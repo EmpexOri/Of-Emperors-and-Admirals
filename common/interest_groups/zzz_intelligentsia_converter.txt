@@ -59,7 +59,7 @@
 		#	else_if = {
 		#		limit = {
 		#			has_dlc_feature = voice_of_the_people_content
-		#			owner = { c:FRA ?= this }
+		#			owner = { c:PFK ?= this }
 		#		}
 		#		set_ig_trait = ig_trait:ig_trait_social_criticism
 		#		set_ig_trait = ig_trait:ig_trait_avant_garde

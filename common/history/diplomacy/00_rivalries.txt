@@ -133,7 +133,7 @@
 	}
 	c:DEN ?= {
 		create_diplomatic_pact = {
-			country = c:FRA
+			country = c:PFK
 			type = rivalry
 		}
 		create_diplomatic_pact = {
@@ -165,7 +165,7 @@
 			type = rivalry
 		}
 	}
-	c:FRA ?= {
+	c:PFK ?= {
 		create_diplomatic_pact = {
 			country = c:DEN
 			type = rivalry
@@ -775,7 +775,7 @@
 	}
 	c:X41 ?= {
 		create_diplomatic_pact = {
-			country = c:FRA
+			country = c:PFK
 			type = rivalry
 		}
 		create_diplomatic_pact = {
