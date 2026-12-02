@@ -1147,7 +1147,7 @@
 			state_type = incorporated
 		}
 		create_state = {
-			country = c:W92
+			country = c:LUS
 			owned_provinces = { x51F0A0 }
 			state_type = treaty_port
 			state_type = unincorporated
@@ -4852,12 +4852,13 @@
 	s:STATE_MALAYA = {
 		create_state = {
 			country = c:IDN
-			owned_provinces = { x0080B0 x08673B x23578B x374A68 x660411 x66170B x6CFA94 x76546D x78EF92 x80C0B0 x8E3305 xAA2287 xAF3737 xB6B53D xC00130 xCAB9F2 xCF3E8D xD8E596 xE87C53 xF9F87A xFCBAFC }
-			state_type = unincorporated
+			owned_provinces = { x0080B0 x08673B x23578B x374A68 x660411 x66170B x6CFA94 x76546D x78EF92 x80C0B0 x8E3305 xAA2287 xAF3737 xB6B53D xC00130 xCAB9F2 xCF3E8D xD8E596 xE87C53 xF9F87A xFCBAFC xC84C4C }
+			state_type = incorporated
 		}
 		create_state = {
 			country = c:LUS
-			owned_provinces = { x8080B0 xC84C4C }
+			owned_provinces = { x8080B0 }
+			state_type = treaty_port
 			state_type = unincorporated
 		}
 		add_homeland = cu:aslian

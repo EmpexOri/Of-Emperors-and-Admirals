@@ -6544,7 +6544,7 @@
 				size = 496
 			}
 		}
-		region_state:W92 = {
+		region_state:LUS = {
 			create_pop = {
 				culture = kannada
 				religion = hindu
@@ -14941,7 +14941,7 @@
 			create_pop = {
 				culture = persian
 				religion = sunni
-				size = 80360
+				size = 40360
 			}
 			create_pop = {
 				culture = sephardic
@@ -14951,7 +14951,7 @@
 			create_pop = {
 				culture = baluchi
 				religion = hindu
-				size = 20455
+				size = 10455
 			}
 			create_pop = {
 				culture = sephardic
@@ -14961,7 +14961,7 @@
 			create_pop = {
 				culture = kurdish
 				religion = sunni
-				size = 43833
+				size = 23833
 			}
 			create_pop = {
 				culture = sephardic
@@ -14971,7 +14971,7 @@
 			create_pop = {
 				culture = portuguese
 				religion = catholic
-				size = 42462
+				size = 22462
 			}
 		}
 		region_state:X44 = {
@@ -14998,7 +14998,7 @@
 			create_pop = {
 				culture = persian
 				religion = sunni
-				size = 51138
+				size = 141138
 			}
 			create_pop = {
 				culture = sephardic
@@ -27373,29 +27373,29 @@
 			create_pop = {
 				culture = aslian
 				religion = gelugpa
-				size = 74491
+				size = 174491
 			}
 			create_pop = {
 				culture = dutch
 				religion = gelugpa
-				size = 142327
+				size = 242327
 			}
 		}
 		region_state:LUS = {
 			create_pop = {
 				culture = aslian
 				religion = theravada
-				size = 73853
+				size = 17853
 			}
 			create_pop = {
 				culture = aslian
 				religion = gelugpa
-				size = 110135
+				size = 30135
 			}
 			create_pop = {
 				culture = aslian
 				religion = catholic
-				size = 111678
+				size = 31678
 			}
 		}
 	}

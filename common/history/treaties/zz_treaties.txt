@@ -131,4 +131,34 @@ TREATIES = {
 			}
 		}
 	}
+
+	# Lusitanian treaty port in Luzon
+	create_treaty = {
+		name = treaty_name_singapore_treaty
+		first_country = c:IDN
+		second_country = c:LUS
+
+		is_draft = no
+		entered_into_force_on = 1819.1.1 # Establishment of Singapore as a british trading port
+		binding_period = { years = 36 }
+
+		articles_to_create = {
+			{
+				article = treaty_port
+				source_country = c:IDN
+				target_country = c:LUS
+				inputs = {
+					{ state = s:STATE_LUZON.region_state:IDN }
+				}
+			}
+			{
+				article = money_transfer
+				source_country = c:LUS
+				target_country = c:IDN
+				inputs = {
+					{ quantity = 100 }
+				}
+			}
+		}
+	}
 }
