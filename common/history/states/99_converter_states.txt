@@ -322,7 +322,7 @@
 		create_state = {
 			country = c:LUS
 			owned_provinces = { x20B0C0 xA0B0C0 xCA9F75 xDFB040 xE6D43C xFA1C92 }
-			state_type = incorporated
+			state_type = unincorporated
 		}
 		add_homeland = cu:maghrebi
 		add_homeland = cu:portuguese
@@ -2695,7 +2695,7 @@
 		create_state = {
 			country = c:LUS
 			owned_provinces = { x5284C8 x955513 x99F490 xD6AD03 xDF3040 }
-			state_type = incorporated
+			state_type = unincorporated
 		}
 		create_state = {
 			country = c:X78
@@ -3689,7 +3689,7 @@
 		create_state = {
 			country = c:X78
 			owned_provinces = { x0488C2 x07D47A x0FA44F x1AA449 x26277F x2853A6 x360984 x370312 x45FD26 x4B50E0 x4C6494 x4DE76B x4F8487 x50BA5E x53C5EF x593CFE x603080 x6030C0 x6070C0 x75DC50 x75EBCA x7D32B3 x830671 x88C527 x8971F5 x8ACEDE x8DCD09 x8FBBB6 x9015D0 x96EF9B x9BC3AC x9E582E xA21408 xB096BF xB14383 xBA134C xBC1415 xBD6AB5 xCA258A xD89587 xDF30C0 xDFEF40 xE1981C xE1B48A xE2981F xE3D0F0 xE521ED xE80E2E xE95985 xF05E87 xF414B2 xFAE302 }
-			state_type = incorporated
+			state_type = unincorporated
 		}
 		add_homeland = cu:maghrebi
 		add_homeland = cu:portuguese
@@ -4945,7 +4945,7 @@
 		create_state = {
 			country = c:LUS
 			owned_provinces = { x082C5F x43DA94 x4DF62B x58949B x60EF40 x7318F4 x76734F xA71D65 }
-			state_type = incorporated
+			state_type = unincorporated
 		}
 		create_state = {
 			country = c:X78
@@ -7086,7 +7086,7 @@
 		create_state = {
 			country = c:X78
 			owned_provinces = { x1BA6EA x25C6FB x26E9E9 x2F0B76 x32A024 x38C9BC x3C6419 x3D43DE x41B2D7 x45B81D x607001 x62BD11 x64CB6B x6F0047 x6FBC7D x7E04B9 x7FFDB1 x87A998 xAA9218 xADB0EB xBF24DC xC95D24 xCC3665 xD9F265 xDB8955 xE2CBA3 xE52497 xEA3DEC xF5DC2E xFB74D4 xFC812A }
-			state_type = incorporated
+			state_type = unincorporated
 		}
 		add_homeland = cu:berber
 		add_homeland = cu:maghrebi

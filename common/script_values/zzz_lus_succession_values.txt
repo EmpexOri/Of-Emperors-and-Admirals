@@ -1,0 +1,33 @@
+﻿lus_succession_leader_bonus = 0.5
+
+lus_golpist_clout = {
+	value = 0
+	every_interest_group = {
+		limit = { leader = { has_ideology = ideology:ideology_golpismo } }
+		add = this.ig_clout
+	}
+}
+
+lus_demetrist_clout = {
+	value = 0
+	every_interest_group = {
+		limit = { leader = { has_ideology = ideology:ideology_demetrismo } }
+		add = this.ig_clout
+	}
+}
+
+lus_emmist_clout = {
+	value = 0
+	every_interest_group = {
+		limit = { leader = { has_ideology = ideology:ideology_emmismo } }
+		add = this.ig_clout
+	}
+}
+
+lus_lacerdist_clout = {
+	value = 0
+	every_interest_group = {
+		limit = { leader = { has_ideology = ideology:ideology_lacerdismo } }
+		add = this.ig_clout
+	}
+}

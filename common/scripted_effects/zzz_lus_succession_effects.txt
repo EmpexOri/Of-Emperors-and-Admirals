@@ -1,0 +1,45 @@
+﻿lus_clear_succession_endorsement = {
+	remove_variable = lus_encourage_admiralty
+	remove_variable = lus_encourage_demetrist
+	remove_variable = lus_encourage_emmist
+	remove_variable = lus_encourage_lacerdist
+}
+
+lus_clear_succession_progress = {
+	lus_clear_succession_endorsement = yes
+	remove_variable = lus_succession_event_cooldown
+	remove_variable = lus_succession_opportunity_cooldown
+	remove_variable = lus_succession_winner
+	remove_variable = lus_admiralty_months
+	remove_variable = lus_demetrist_months
+	remove_variable = lus_emmist_months
+	remove_variable = lus_lacerdist_months
+	remove_variable = lus_best_qualifying_clout
+	remove_variable = lus_golpist_current_clout
+	remove_variable = lus_demetrist_current_clout
+	remove_variable = lus_emmist_current_clout
+	remove_variable = lus_lacerdist_current_clout
+}
+
+lus_release_lacerda = {
+	var:lus_lacerda_character ?= {
+		set_character_busy_and_immortal = no
+	}
+	remove_variable = lus_lacerda_character
+}
+
+lus_schedule_succession_event = {
+	random_list = {
+		25 = { set_variable = { name = lus_succession_event_cooldown months = 6 } }
+		50 = { set_variable = { name = lus_succession_event_cooldown months = 9 } }
+		25 = { set_variable = { name = lus_succession_event_cooldown months = 12 } }
+	}
+}
+
+lus_schedule_succession_opportunity = {
+	random_list = {
+		25 = { set_variable = { name = lus_succession_opportunity_cooldown months = 9 } }
+		50 = { set_variable = { name = lus_succession_opportunity_cooldown months = 12 } }
+		25 = { set_variable = { name = lus_succession_opportunity_cooldown months = 15 } }
+	}
+}

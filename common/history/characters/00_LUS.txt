@@ -1,6 +1,20 @@
 ﻿CHARACTERS = {
 	c:LUS = {
 		create_character = {
+			first_name = "LUS_LACERDA_FIRST_NAME"
+			last_name = "LUS_LACERDA_LAST_NAME"
+			birth_date = 1801.1.1
+			culture = cu:portuguese
+			religion = rel:catholic
+			interest_group = ig_trade_unions
+			ig_leader = yes
+			ideology = ideology_lacerdismo
+			on_created = {
+				set_variable = lus_lacerda_de_almeida
+			}
+		}
+
+		create_character = {
 			first_name = "Arualdo_Nuno"
 			last_name = "de_Thouars"
 			dna = "Arualdo_Nuno_de_Thouars"
@@ -10,7 +24,7 @@
 			culture = cu:portuguese
 			religion = rel:catholic
 			interest_group = ig_armed_forces
-			ideology = ideology_authoritarian
+			ideology = ideology_golpismo
 			birth_date = 1789.11.12
 			home_region = STATE_GALICIA
 			traits = {

@@ -1,0 +1,197 @@
+﻿namespace = lus_succession_crisis
+
+lus_succession_crisis.1 = {
+	type = country_event
+	placement = ROOT
+	title = lus_succession_crisis.1.t
+	desc = lus_succession_crisis.1.d
+	flavor = lus_succession_crisis.1.f
+	icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+	event_image = { video = "unspecific_politicians_arguing" }
+
+	immediate = {
+		add_journal_entry = { type = je_lus_succession }
+	}
+
+	option = {
+		name = lus_succession_crisis.1.a
+		default_option = yes
+	}
+}
+
+lus_succession_crisis.2 = {
+	type = country_event
+	placement = ROOT
+	title = lus_succession_crisis.2.t
+	desc = lus_succession_crisis.2.d
+	flavor = lus_succession_crisis.2.f
+	icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+	event_image = { video = "unspecific_military_parade" }
+
+	immediate = {
+		set_variable = lus_admiralty_active
+		if = {
+			limit = { NOT = { has_law = law_type:law_monarchy } }
+			activate_law = law_type:law_monarchy
+		}
+		if = {
+			limit = { NOT = { has_law = law_type:law_almirantado_junta } }
+			activate_law = law_type:law_almirantado_junta
+		}
+		lus_release_lacerda = yes
+	}
+
+	option = {
+		name = lus_succession_crisis.2.a
+		default_option = yes
+	}
+}
+
+lus_succession_crisis.3 = {
+	type = country_event
+	placement = ROOT
+	title = lus_succession_crisis.3.t
+	desc = lus_succession_crisis.3.d
+	flavor = lus_succession_crisis.3.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	immediate = {
+		remove_variable = lus_admiralty_active
+		set_variable = lus_succession_royal_restoration
+		if = {
+			limit = { NOT = { has_law = law_type:law_monarchy } }
+			activate_law = law_type:law_monarchy
+		}
+		if = {
+			limit = { NOT = { has_law = law_type:law_autocracy } }
+			activate_law = law_type:law_autocracy
+		}
+		create_character = {
+			first_name = "Demetrius"
+			birth_date = 1813.7.1
+			culture = cu:portuguese
+			religion = rel:catholic
+			interest_group = ig_landowners
+			ig_leader = yes
+			ideology = ideology_demetrismo
+			on_created = {
+				set_as_interest_group_leader = yes
+				set_character_as_ruler = yes
+			}
+		}
+		ig:ig_landowners ?= { add_ruling_interest_group = yes }
+		lus_release_lacerda = yes
+	}
+
+	option = {
+		name = lus_succession_crisis.3.a
+		default_option = yes
+	}
+}
+
+lus_succession_crisis.4 = {
+	type = country_event
+	placement = ROOT
+	title = lus_succession_crisis.4.t
+	desc = lus_succession_crisis.4.d
+	flavor = lus_succession_crisis.4.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	immediate = {
+		remove_variable = lus_admiralty_active
+		set_variable = lus_succession_royal_restoration
+		if = {
+			limit = { NOT = { has_law = law_type:law_monarchy } }
+			activate_law = law_type:law_monarchy
+		}
+		if = {
+			limit = { NOT = { has_law = law_type:law_autocracy } }
+			activate_law = law_type:law_autocracy
+		}
+		create_character = {
+			first_name = "Emma"
+			female = yes
+			birth_date = 1817.7.1
+			culture = cu:portuguese
+			religion = rel:catholic
+			interest_group = ig_intelligentsia
+			ig_leader = yes
+			ideology = ideology_emmismo
+			on_created = {
+				set_as_interest_group_leader = yes
+				set_character_as_ruler = yes
+			}
+		}
+		ig:ig_intelligentsia ?= { add_ruling_interest_group = yes }
+		lus_release_lacerda = yes
+	}
+
+	option = {
+		name = lus_succession_crisis.4.a
+		default_option = yes
+	}
+}
+
+lus_succession_crisis.5 = {
+	type = country_event
+	placement = ROOT
+	title = lus_succession_crisis.5.t
+	desc = lus_succession_crisis.5.d
+	flavor = lus_succession_crisis.5.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "europenorthamerica_springtime_of_nations" }
+
+	immediate = {
+		remove_variable = lus_admiralty_active
+		if = {
+			limit = { NOT = { has_law = law_type:law_presidential_republic } }
+			activate_law = law_type:law_presidential_republic
+		}
+
+		lus_succession_crisis.6 = {
+			type = country_event
+			placement = ROOT
+			title = lus_succession_crisis.6.t
+			desc = lus_succession_crisis.6.d
+			flavor = lus_succession_crisis.6.f
+			icon = "gfx/interface/icons/event_icons/event_revolutionary_flag.dds"
+			event_image = { video = "europenorthamerica_springtime_of_nations" }
+
+			option = {
+				name = lus_succession_crisis.6.a
+				default_option = yes
+			}
+		}
+		if = {
+			limit = { NOT = { has_law = law_type:law_wealth_voting } }
+			activate_law = law_type:law_wealth_voting
+		}
+		var:lus_lacerda_character ?= {
+			if = {
+				limit = { is_in_void = yes }
+				free_character_from_void = yes
+			}
+			if = {
+				limit = { NOT = { owner ?= ROOT } }
+				transfer_character = ROOT
+			}
+			if = {
+				limit = { NOT = { has_role_of_type = politician } }
+				add_character_role = character_role_politician
+			}
+			set_interest_group = ig:ig_trade_unions
+			set_ideology = ideology:ideology_lacerdismo
+			set_as_interest_group_leader = yes
+			set_character_as_ruler = yes
+		}
+		ig:ig_trade_unions ?= { add_ruling_interest_group = yes }
+		lus_release_lacerda = yes
+	}
+
+	option = {
+		name = lus_succession_crisis.5.a
+		default_option = yes
+	}
+}

@@ -24,6 +24,31 @@ gov_lusitanian_admiralty = {
     }
 }
 
+gov_lusitanian_absolute_monarchy = {
+    transfer_of_power = hereditary
+
+    male_ruler = "RULER_TITLE_KING"
+    female_ruler = "RULER_TITLE_QUEEN"
+    male_heir = "RULER_TITLE_PRINCE"
+    female_heir = "RULER_TITLE_PRINCESS"
+
+    possible = {
+        c:LUS ?= this
+        has_law = law_type:law_monarchy
+        has_law_or_variant = law_type:law_autocracy
+        NOT = { has_variable = lus_admiralty_active }
+        has_variable = lus_succession_royal_restoration
+        has_gov_regency = no
+    }
+
+    on_government_type_change = {
+        change_to_hereditary = yes
+    }
+    on_post_government_type_change = {
+        post_change_to_hereditary = yes
+    }
+}
+
 gov_lusitanian_viceroyalty = {
     transfer_of_power = dictatorial
     new_leader_on_reform_government = no

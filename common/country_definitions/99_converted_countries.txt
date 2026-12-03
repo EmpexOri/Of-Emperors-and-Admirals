@@ -11260,6 +11260,10 @@ REPLACE_OR_CREATE:LUS ?= {
 	cultures = { portuguese }
 	religion = catholic
 	capital = STATE_BEIRA
+	regnal_numbers = {
+		Demetrius = 28
+		Emma = 4
+	}
 }
 
 REPLACE_OR_CREATE:W98 ?= {

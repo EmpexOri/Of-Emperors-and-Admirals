@@ -1,0 +1,67 @@
+﻿lus_encourage_admiralty_button = {
+	name = "lus_encourage_admiralty_button"
+	desc = "lus_encourage_admiralty_button_desc"
+	visible = { always = yes }
+	possible = {
+		NOT = { has_variable = lus_succession_resolved }
+		NOT = { has_variable = lus_encourage_admiralty }
+	}
+	selected = { has_variable = lus_encourage_admiralty }
+	ai_chance = { value = 0 }
+	effect = {
+		lus_clear_succession_endorsement = yes
+		set_variable = lus_encourage_admiralty
+		custom_tooltip = lus_encourage_admiralty_tt
+	}
+}
+
+lus_encourage_demetrist_button = {
+	name = "lus_encourage_demetrist_button"
+	desc = "lus_encourage_demetrist_button_desc"
+	visible = { always = yes }
+	possible = {
+		NOT = { has_variable = lus_succession_resolved }
+		NOT = { has_variable = lus_encourage_demetrist }
+	}
+	selected = { has_variable = lus_encourage_demetrist }
+	ai_chance = { value = 0 }
+	effect = {
+		lus_clear_succession_endorsement = yes
+		set_variable = lus_encourage_demetrist
+		custom_tooltip = lus_encourage_demetrist_tt
+	}
+}
+
+lus_encourage_emmist_button = {
+	name = "lus_encourage_emmist_button"
+	desc = "lus_encourage_emmist_button_desc"
+	visible = { always = yes }
+	possible = {
+		NOT = { has_variable = lus_succession_resolved }
+		NOT = { has_variable = lus_encourage_emmist }
+	}
+	selected = { has_variable = lus_encourage_emmist }
+	ai_chance = { value = 0 }
+	effect = {
+		lus_clear_succession_endorsement = yes
+		set_variable = lus_encourage_emmist
+		custom_tooltip = lus_encourage_emmist_tt
+	}
+}
+
+lus_encourage_lacerdist_button = {
+	name = "lus_encourage_lacerdist_button"
+	desc = "lus_encourage_lacerdist_button_desc"
+	visible = { always = yes }
+	possible = {
+		NOT = { has_variable = lus_succession_resolved }
+		NOT = { has_variable = lus_encourage_lacerdist }
+	}
+	selected = { has_variable = lus_encourage_lacerdist }
+	ai_chance = { value = 0 }
+	effect = {
+		lus_clear_succession_endorsement = yes
+		set_variable = lus_encourage_lacerdist
+		custom_tooltip = lus_encourage_lacerdist_tt
+	}
+}

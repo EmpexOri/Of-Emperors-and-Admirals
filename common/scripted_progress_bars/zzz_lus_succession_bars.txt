@@ -1,0 +1,93 @@
+﻿lus_admiralty_progress_bar = {
+	name = "lus_admiralty_progress_bar"
+	desc = "lus_admiralty_progress_bar_desc"
+	default = yes
+	start_value = 0
+	min_value = 0
+	max_value = 100
+	monthly_progress = {
+		add = {
+			desc = "lus_progress_igs"
+			every_interest_group = {
+				limit = { leader = { has_ideology = ideology:ideology_golpismo } }
+				add = lus_succession_leader_bonus
+			}
+		}
+		progress_condition = {
+			limit = { has_variable = lus_encourage_admiralty }
+			add = { desc = "lus_progress_endorsement" value = lus_succession_leader_bonus }
+		}
+	}
+}
+
+lus_demetrist_progress_bar = {
+	name = "lus_demetrist_progress_bar"
+	desc = "lus_demetrist_progress_bar_desc"
+	progress_texture = "gfx/interface/progressbar/progressbar_white.dds"
+	background_texture = "gfx/interface/icons/generic_icons/transparent.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_white_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_white_glow_line.dds"
+	start_value = 5
+	min_value = 0
+	max_value = 100
+	monthly_progress = {
+		add = {
+			desc = "lus_progress_igs"
+			every_interest_group = {
+				limit = { leader = { has_ideology = ideology:ideology_demetrismo } }
+				add = lus_succession_leader_bonus
+			}
+		}
+		progress_condition = {
+			limit = { has_variable = lus_encourage_demetrist }
+			add = { desc = "lus_progress_endorsement" value = lus_succession_leader_bonus }
+		}
+	}
+}
+
+lus_emmist_progress_bar = {
+	name = "lus_emmist_progress_bar"
+	desc = "lus_emmist_progress_bar_desc"
+	progress_texture = "gfx/interface/progressbar/progressbar_gold.dds"
+	background_texture = "gfx/interface/icons/generic_icons/transparent.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_gold_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_gold_glow_line.dds"
+	start_value = 0
+	min_value = 0
+	max_value = 100
+	monthly_progress = {
+		add = {
+			desc = "lus_progress_igs"
+			every_interest_group = {
+				limit = { leader = { has_ideology = ideology:ideology_emmismo } }
+				add = lus_succession_leader_bonus
+			}
+		}
+		progress_condition = {
+			limit = { has_variable = lus_encourage_emmist }
+			add = { desc = "lus_progress_endorsement" value = lus_succession_leader_bonus }
+		}
+	}
+}
+
+lus_lacerdist_progress_bar = {
+	name = "lus_lacerdist_progress_bar"
+	desc = "lus_lacerdist_progress_bar_desc"
+	default_bad = yes
+	start_value = 0
+	min_value = 0
+	max_value = 100
+	monthly_progress = {
+		add = {
+			desc = "lus_progress_igs"
+			every_interest_group = {
+				limit = { leader = { has_ideology = ideology:ideology_lacerdismo } }
+				add = lus_succession_leader_bonus
+			}
+		}
+		progress_condition = {
+			limit = { has_variable = lus_encourage_lacerdist }
+			add = { desc = "lus_progress_endorsement" value = lus_succession_leader_bonus }
+		}
+	}
+}

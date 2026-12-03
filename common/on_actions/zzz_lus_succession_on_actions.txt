@@ -1,0 +1,102 @@
+﻿on_monthly_pulse_country = {
+	on_actions = {
+		lus_succession_monthly
+	}
+}
+
+on_game_started_after_lobby = {
+	on_actions = { lus_succession_start }
+}
+
+lus_succession_start = {
+	effect = {
+		c:LUS ?= {
+			if = {
+				limit = {
+					has_variable = lus_admiralty_active
+					NOT = { has_variable = lus_succession_resolved }
+				}
+				ig:ig_landowners = { leader = { set_ideology = ideology:ideology_demetrismo } }
+				ig:ig_petty_bourgeoisie = { leader = { set_ideology = ideology:ideology_demetrismo } }
+				ig:ig_armed_forces = { leader = { set_ideology = ideology:ideology_golpismo } }
+				ig:ig_devout = { leader = { set_ideology = ideology:ideology_golpismo } }
+				ig:ig_intelligentsia = { leader = { set_ideology = ideology:ideology_emmismo } }
+				random_scope_character = {
+					limit = { has_variable = lus_lacerda_de_almeida }
+					save_temporary_scope_as = lus_lacerda
+					set_character_busy_and_immortal = yes
+				}
+				if = {
+					limit = { exists = scope:lus_lacerda }
+					set_variable = { name = lus_lacerda_character value = scope:lus_lacerda }
+				}
+				trigger_event = { id = lus_succession_crisis.1 days = 1 popup = yes }
+			}
+		}
+	}
+}
+
+on_revolution_start = {
+	on_actions = { lus_succession_revolution }
+}
+
+lus_succession_revolution = {
+	effect = {
+		if = {
+			limit = {
+				c:LUS ?= this
+				has_journal_entry = je_lus_succession
+				NOT = { has_variable = lus_succession_resolved }
+			}
+			set_variable = lus_succession_failed
+			set_variable = lus_succession_resolved
+			lus_release_lacerda = yes
+		}
+	}
+}
+
+lus_succession_monthly = {
+	effect = {
+		if = {
+			limit = {
+				exists = c:LUS
+				this = c:LUS
+				NOT = { has_variable = lus_succession_resolved }
+			}
+			if = {
+				limit = {
+					OR = {
+						NOT = { has_variable = lus_succession_events_initialized }
+						NOT = { has_variable = lus_succession_pacing_updated }
+					}
+				}
+				set_variable = lus_succession_events_initialized
+				set_variable = lus_succession_pacing_updated
+				lus_schedule_succession_event = yes
+				lus_schedule_succession_opportunity = yes
+			}
+			else_if = {
+				limit = {
+					NOT = { has_variable = lus_succession_event_cooldown }
+					any_interest_group = {
+						leader = {
+							character_is_valid_for_events = yes
+							NOT = { has_variable = lus_lacerda_de_almeida }
+						}
+					}
+				}
+				trigger_event = { id = lus_succession.1 popup = yes }
+			}
+			else_if = {
+				limit = {
+					has_journal_entry = je_lus_succession
+					NOT = { has_variable = lus_succession_opportunity_cooldown }
+				}
+				random_list = {
+					50 = { trigger_event = { id = lus_succession.2 popup = yes } }
+					50 = { trigger_event = { id = lus_succession.3 popup = yes } }
+				}
+			}
+		}
+	}
+}
