@@ -1,0 +1,260 @@
+building_forbidden_city_zz = {
+	building_group = bg_monuments
+	icon = "gfx/interface/icons/building_icons/forbidden_city.dds"
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "forbidden_city_zz_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { "building_construction_3x3_entity" }
+	entity_constructed = { "wonder_forbidden_city_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 4
+	}
+
+	production_method_groups = {
+		pmg_base_building_forbidden_city
+	}
+
+	potential = {
+		state_region = s:STATE_SUZHOU
+	}
+
+	required_construction = construction_cost_monument
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}
+
+building_giza_necropolis_zz = {
+	building_group = bg_monuments
+	icon = "gfx/interface/icons/building_icons/giza_pyramid.dds"
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "giza_necropolis_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { }
+	entity_constructed = { "wonder_giza_necropolis_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 10
+	}
+
+	production_method_groups = {
+		pmg_base_building_giza_necropolis
+	}
+
+	potential = {
+		state_region = s:STATE_LOWER_EGYPT
+	}
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}
+
+building_vatican_city_zz = {
+	building_group = bg_monuments
+	icon = "gfx/interface/icons/building_icons/vatican_city.dds"
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "vatican_city_zz_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { "building_construction_3x3_entity" }
+	entity_constructed = { "wonder_vatican_city_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 6
+
+	}
+
+	production_method_groups = {
+		pmg_base_building_vatican_city
+	}
+
+	potential = {
+		state_region = s:STATE_CATALONIA
+	}
+
+	required_construction = construction_cost_monument
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}
+
+building_bali_temple_complex_zz = {
+	building_group = bg_monuments
+	icon = "gfx/interface/icons/building_icons/angkor_wat.dds"
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "building_bali_temple_complex_zz_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { "building_construction_3x3_entity" }
+	entity_constructed = { "wonder_angkorwat_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 5
+	}
+
+	production_method_groups = {
+		pmg_base_building_bali_temple_complex
+	}
+
+	potential = {
+		state_region = s:STATE_CENTRAL_JAVA
+	}
+
+	required_construction = construction_cost_monument
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}
+
+building_saint_basils_cathedral_zz = {
+	building_group = bg_monuments
+	icon = "gfx/interface/icons/building_icons/saint_basils_cathedral.dds"
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "saint_basils_cathedral_zz_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { "building_construction_3x3_entity" }
+	entity_constructed = { "wonder_saint_basils_cathedral_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 4
+	}
+
+	production_method_groups = {
+		pmg_base_building_saint_basils_cathedral
+	}
+
+	potential = {
+		state_region = s:STATE_PSKOV
+	}
+
+	required_construction = construction_cost_monument
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}
+
+building_rat_palace_zz = {
+	building_group = bg_monuments
+	icon = "gfx/interface/icons/building_icons/forbidden_city.dds"
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "rat_palace_zz_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { "building_construction_3x3_entity" }
+	entity_constructed = { "japan_city_barracks_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 4
+	}
+
+	production_method_groups = {
+		pmg_base_building_rat_palace
+	}
+
+	potential = {
+		state_region = s:STATE_SEOUL
+	}
+
+	required_construction = construction_cost_monument
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}
+
+# cosmetic
+
+building_eye_of_sahara = {
+	building_group = bg_monuments_hidden
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "eye_of_sahara_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { }
+	entity_constructed = { "wonder_eye_of_sahara_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 3
+	}
+
+	production_method_groups = {
+		pmg_dummy
+	}
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}
+
+
+
+building_khaju_bridge = {
+	building_group = bg_monuments_hidden
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "khaju_bridge_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { }
+	entity_constructed = { "wonder_khaju_bridge_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 4
+	}
+
+	production_method_groups = {
+		pmg_dummy
+	}
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}
+
+building_petra = {
+	building_group = bg_monuments_hidden
+	expandable = no
+	buildable = no
+	downsizeable = no
+	unique = yes
+	locator = "petra_locator"
+
+	entity_not_constructed = { }
+	entity_under_construction = { }
+	entity_constructed = { "wonder_petra_01_entity"}
+
+	city_gfx_interactions = {
+		clear_size_area = yes
+		size = 3
+	}
+
+	production_method_groups = {
+		pmg_dummy
+	}
+
+	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_monuments.dds"
+}

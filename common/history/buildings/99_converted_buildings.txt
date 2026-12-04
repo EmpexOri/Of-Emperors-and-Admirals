@@ -37281,7 +37281,6 @@
 	}
 	s:STATE_LOWER_EGYPT = {
 		region_state:EGY = {
-			
 			create_building = {
 				building = "building_fishing_wharf"
 				add_ownership = {
@@ -39272,7 +39271,6 @@
 	}
 	s:STATE_MAURITANIA = {
 		region_state:W98 = {
-			
 			create_building = {
 				building = "building_naval_administration"
 				add_ownership = {
@@ -54521,7 +54519,6 @@
 	}
 	s:STATE_SUZHOU = {
 		region_state:X40 = {
-			
 			create_building = {
 				building = "building_barrack"
 				add_ownership = {

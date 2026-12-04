@@ -35,7 +35,13 @@
 			"common/production_methods",
 			"common/technology/eras",
 			"common/flag_definitions",
-			"common/law_groups"
+			"common/law_groups",
+			"tools/mapeditor",
+			"gfx/map/map_object_data/generated_map_object_locators_city.txt",
+			"gfx/map/map_object_data/generated_map_object_locators_farm.txt",
+			"gfx/map/map_object_data/generated_map_object_locators_mine.txt",
+			"gfx/map/map_object_data/generated_map_object_locators_port.txt",
+			"gfx/map/map_object_data/generated_map_object_locators_wood.txt"
 		]
 	}
 }

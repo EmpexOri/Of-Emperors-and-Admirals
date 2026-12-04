@@ -20333,7 +20333,7 @@
 			create_pop = {
 				culture = russian
 				religion = orthodox
-				size = 615914
+				size = 915914
 			}
 			create_pop = {
 				culture = estonian
@@ -37387,7 +37387,7 @@
 			create_pop = {
 				culture = russian
 				religion = orthodox
-				size = 457159
+				size = 257159
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -37437,7 +37437,7 @@
 			create_pop = {
 				culture = mordvin
 				religion = orthodox
-				size = 866697
+				size = 466697
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -39841,7 +39841,7 @@
 			create_pop = {
 				culture = russian
 				religion = orthodox
-				size = 45988
+				size = 345988
 			}
 			create_pop = {
 				culture = ashkenazi

@@ -1,4 +1,92 @@
-﻿### HMPS pattern, religious monuments should be locked by religion, additionally a monument which gives devout politcal strength, should also give 1 devout approval per 5%, so a monument which gives 0.25 strength to the church should also give +5 approval 
+﻿### Here are new custom unique buildings, below you can find HMPS stuff
+
+pm_default_building_rat_palace = {
+	texture = "gfx/interface/icons/production_method_icons/wonders.dds"
+	unlocking_religions = { confucian }
+
+	is_hidden_when_unavailable = yes
+
+	country_modifiers = {
+		workforce_scaled = {
+			country_legitimacy_headofstate_add = 5
+			country_authority_add = 100
+			country_prestige_add = 25
+		}
+	}
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_infrastructure_add = 20
+		}
+	}
+
+	building_modifiers = {
+		#workforce_scaled = {
+		#}
+
+		level_scaled = {
+			building_employment_bureaucrats_add = 400
+			building_employment_clergymen_add = 100
+		}
+	}
+}
+
+pm_monument_prestige_only_rat_palace = {
+	texture = "gfx/interface/icons/production_method_icons/wonders.dds"
+	
+	is_hidden_when_unavailable = yes
+	
+	disallowing_religions = { confucian }
+
+	country_modifiers = {
+		workforce_scaled = {
+			country_prestige_add = 25
+		}
+	}
+}
+
+pm_default_building_bali_temple_complex = {
+	unlocking_religions = { theravada }
+	texture = "gfx/interface/icons/production_method_icons/wonders.dds"
+
+	is_hidden_when_unavailable = yes
+
+	country_modifiers = {
+		workforce_scaled = {
+			interest_group_ig_devout_pol_str_mult = 0.25
+			interest_group_ig_devout_approval_add = 7
+			country_prestige_add = 25
+		}
+	}
+
+	building_modifiers = {
+		#workforce_scaled = {
+		#}
+
+		level_scaled = {
+			building_employment_clergymen_add = 1000
+		}
+	}
+}
+
+pm_monument_prestige_only_bali_temple_complex = {
+	texture = "gfx/interface/icons/production_method_icons/wonders.dds"
+	
+	is_hidden_when_unavailable = yes
+	
+	disallowing_religions = { theravada }
+
+	country_modifiers = {
+		workforce_scaled = {
+			country_prestige_add = 25
+		}
+	}
+}
+
+
+
+
+### HMPS pattern, religious monuments should be locked by religion, additionally a monument which gives devout politcal strength, should also give 1 devout approval per 5%, so a monument which gives 0.25 strength to the church should also give +5 approval 
 # if you lock a new monument by religion, make sure there is a valid PM for it (ie creat a "prestige_only" pm)
 
 # To ensure the game rule 'monument_effects' works properly, the game rule needs to be amended with flags disabling any new monuments' Base method
@@ -70,7 +158,7 @@ INJECT:pm_default_building_big_ben = {
 
 REPLACE:pm_default_building_forbidden_city = {
 	texture = "gfx/interface/icons/production_method_icons/wonders.dds"
-	unlocking_religions = { confucian }
+	unlocking_religions = { confucian daoshenic }
 
 	is_hidden_when_unavailable = yes
 
@@ -98,7 +186,7 @@ pm_monument_prestige_only_forbidden_city = {
 	
 	is_hidden_when_unavailable = yes
 	
-	disallowing_religions = { confucian }
+	disallowing_religions = { confucian daoshenic }
 
 	country_modifiers = {
 		workforce_scaled = {

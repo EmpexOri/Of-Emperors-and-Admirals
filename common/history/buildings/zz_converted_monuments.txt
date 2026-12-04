@@ -1,0 +1,132 @@
+BUILDINGS = {
+	s:STATE_MAURITANIA = {
+		region_state:W98 = {
+			create_building={
+				building= "building_eye_of_sahara"
+				level = 1
+			}
+		}
+	}
+	s:STATE_TRANSJORDAN={
+		region_state:EGY={
+			create_building={
+				building= "building_petra"
+				level = 1
+			}
+		}
+	}
+	s:STATE_LOWER_EGYPT = {
+		region_state:EGY = {
+			create_building={
+				building="building_giza_necropolis_zz"
+				level=1
+			}
+		}
+	}
+	s:STATE_SUZHOU = {
+		region_state:X40 = {
+			create_building={
+				building="building_forbidden_city_zz"
+				level=1
+			}
+		}
+	}
+	s:STATE_EASTERN_THRACE={
+		region_state:GRE = {
+			create_building={
+				building="building_hagia_sophia"
+				level=1
+			}
+		}
+	}
+	s:STATE_PSKOV = {
+		region_state:RUS = {
+			create_building={
+				building="building_saint_basils_cathedral_zz"
+				level=1
+			}
+		}
+	}
+
+	s:STATE_CENTRAL_JAVA = {
+		region_state:IDN = {
+			create_building={
+				building="building_bali_temple_complex_zz"
+				level=1
+			}
+		}
+	}
+
+	s:STATE_CATALONIA = {
+		region_state:PAP = {
+			create_building={
+				building="building_vatican_city_zz"
+				level=1
+			}
+		}
+	}
+
+	s:STATE_SEOUL = {
+		region_state:KOR = {
+			create_building={
+				building="building_rat_palace_zz"
+				level=1
+			}
+		}
+	}
+
+	s:STATE_ICA={
+		region_state:TWT={
+			create_building={
+				building= "building_machu_picchu"
+				level = 1
+			}
+		}
+	}
+
+	s:STATE_LARISTAN={
+		region_state:PER={
+			create_building={
+				building= "building_argebam"
+				level = 1
+			}
+		}
+	}
+
+	s:STATE_YUCATAN={
+		region_state:GUA={
+			create_building={
+				building= "building_chichen_itza"
+				level = 1
+			}
+		}
+	}
+
+	s:STATE_TAHITI={
+		region_state:W91={
+			create_building={
+				building= "building_easter_island_heads"
+				level = 1
+			}
+		}
+	}
+
+	s:STATE_ISFAHAN={
+		region_state:PER={
+			create_building={
+				building= "building_khaju_bridge"
+				level = 1
+			}
+		}
+	}
+
+	s:STATE_NORTHERN_TRANSYLVANIA={
+		region_state:TRS={
+			create_building={
+				building="building_halloween_castledracula"
+				level = 1
+			}
+		}
+	}
+
+}

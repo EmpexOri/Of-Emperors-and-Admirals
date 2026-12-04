@@ -1,0 +1,13 @@
+﻿l_english:
+ building_bali_temple_complex_zz: "Bali Temple Complex Temporary Name"
+ building_forbidden_city_zz: "Forbidden City"
+ building_saint_basils_cathedral_zz: "Saint Baylon’s Cathedral"
+ building_vatican_city_zz: "Vatican City"
+ building_giza_necropolis_zz: "Pyramids of Giza"
+ building_rat_palace_zz: "Rat Dynasty Palace"
+
+ pmg_base_building_rat_palace: "Base"
+ pmg_base_building_bali_temple_complex: "Base"
+
+ pm_default_building_rat_palace: "Rat Dynasty Palace"
+ pm_default_building_bali_temple_complex: "Bali Temple Complex"
