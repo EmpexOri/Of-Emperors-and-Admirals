@@ -67,8 +67,10 @@ lus_succession_crisis.3 = {
 			limit = { NOT = { has_law = law_type:law_autocracy } }
 			activate_law = law_type:law_autocracy
 		}
+		heir ?= { kill_character = { hidden = yes } }
 		create_character = {
 			first_name = "Demetrius"
+			last_name = "Athaulf"
 			birth_date = 1813.7.1
 			culture = cu:portuguese
 			religion = rel:catholic
@@ -81,6 +83,15 @@ lus_succession_crisis.3 = {
 			}
 		}
 		ig:ig_landowners ?= { add_ruling_interest_group = yes }
+		create_character = {
+			first_name = "Afonso"
+			last_name = "Athaulf"
+			birth_date = 1838.3.1
+			culture = cu:portuguese
+			religion = rel:catholic
+			save_scope_as = lus_new_heir
+		}
+		set_heir = scope:lus_new_heir
 		lus_release_lacerda = yes
 	}
 
@@ -110,8 +121,10 @@ lus_succession_crisis.4 = {
 			limit = { NOT = { has_law = law_type:law_autocracy } }
 			activate_law = law_type:law_autocracy
 		}
+		heir ?= { kill_character = { hidden = yes } }
 		create_character = {
 			first_name = "Emma"
+			last_name = "Athaulf"
 			female = yes
 			birth_date = 1817.7.1
 			culture = cu:portuguese
@@ -125,6 +138,15 @@ lus_succession_crisis.4 = {
 			}
 		}
 		ig:ig_intelligentsia ?= { add_ruling_interest_group = yes }
+		create_character = {
+			first_name = "Afonso"
+			last_name = "Athaulf"
+			birth_date = 1840.3.1
+			culture = cu:portuguese
+			religion = rel:catholic
+			save_scope_as = lus_new_heir
+		}
+		set_heir = scope:lus_new_heir
 		lus_release_lacerda = yes
 	}
 
@@ -150,20 +172,6 @@ lus_succession_crisis.5 = {
 			activate_law = law_type:law_presidential_republic
 		}
 
-		lus_succession_crisis.6 = {
-			type = country_event
-			placement = ROOT
-			title = lus_succession_crisis.6.t
-			desc = lus_succession_crisis.6.d
-			flavor = lus_succession_crisis.6.f
-			icon = "gfx/interface/icons/event_icons/event_revolutionary_flag.dds"
-			event_image = { video = "europenorthamerica_springtime_of_nations" }
-
-			option = {
-				name = lus_succession_crisis.6.a
-				default_option = yes
-			}
-		}
 		if = {
 			limit = { NOT = { has_law = law_type:law_wealth_voting } }
 			activate_law = law_type:law_wealth_voting
@@ -192,6 +200,46 @@ lus_succession_crisis.5 = {
 
 	option = {
 		name = lus_succession_crisis.5.a
+		default_option = yes
+	}
+}
+
+lus_succession_crisis.6 = {
+	type = country_event
+	placement = ROOT
+	title = lus_succession_crisis.6.t
+	desc = lus_succession_crisis.6.d
+	flavor = lus_succession_crisis.6.f
+	icon = "gfx/interface/icons/event_icons/event_revolutionary_flag.dds"
+	event_image = { video = "europenorthamerica_springtime_of_nations" }
+
+	option = {
+		name = lus_succession_crisis.6.a
+		default_option = yes
+	}
+}
+
+lus_succession_crisis.7 = {
+	type = country_event
+	placement = ROOT
+	title = lus_succession_crisis.7.t
+	desc = lus_succession_crisis.7.d
+	flavor = lus_succession_crisis.7.f
+	icon = "gfx/interface/icons/event_icons/event_revolutionary_flag.dds"
+	event_image = { video = "europenorthamerica_springtime_of_nations" }
+
+	immediate = {
+		every_scope_state = {
+			limit = { owner = ROOT }
+			add_modifier = { name = lus_succession_unrest_modifier }
+		}
+		capital_scope = {
+			add_modifier = { name = lus_succession_riots_modifier }
+		}
+	}
+
+	option = {
+		name = lus_succession_crisis.7.a
 		default_option = yes
 	}
 }

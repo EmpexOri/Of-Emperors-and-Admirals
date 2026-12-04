@@ -19,6 +19,69 @@ lus_clear_succession_progress = {
 	remove_variable = lus_demetrist_current_clout
 	remove_variable = lus_emmist_current_clout
 	remove_variable = lus_lacerdist_current_clout
+	every_scope_state = {
+		limit = { owner = ROOT has_modifier = lus_succession_unrest_modifier }
+		remove_modifier = lus_succession_unrest_modifier
+	}
+	capital_scope ?= {
+		if = {
+			limit = { has_modifier = lus_succession_riots_modifier }
+			remove_modifier = lus_succession_riots_modifier
+		}
+	}
+	remove_variable = lus_succession_heated
+}
+
+lus_backlash_admiralty = {
+	every_interest_group = {
+		limit = {
+			OR = {
+				leader = { has_ideology = ideology:ideology_demetrismo }
+				leader = { has_ideology = ideology:ideology_emmismo }
+				leader = { has_ideology = ideology:ideology_lacerdismo }
+			}
+		}
+		add_modifier = { name = lus_succession_backlash_modifier days = normal_modifier_time }
+	}
+}
+
+lus_backlash_demetrist = {
+	every_interest_group = {
+		limit = {
+			OR = {
+				leader = { has_ideology = ideology:ideology_golpismo }
+				leader = { has_ideology = ideology:ideology_emmismo }
+				leader = { has_ideology = ideology:ideology_lacerdismo }
+			}
+		}
+		add_modifier = { name = lus_succession_backlash_modifier days = normal_modifier_time }
+	}
+}
+
+lus_backlash_emmist = {
+	every_interest_group = {
+		limit = {
+			OR = {
+				leader = { has_ideology = ideology:ideology_golpismo }
+				leader = { has_ideology = ideology:ideology_demetrismo }
+				leader = { has_ideology = ideology:ideology_lacerdismo }
+			}
+		}
+		add_modifier = { name = lus_succession_backlash_modifier days = normal_modifier_time }
+	}
+}
+
+lus_backlash_lacerdist = {
+	every_interest_group = {
+		limit = {
+			OR = {
+				leader = { has_ideology = ideology:ideology_golpismo }
+				leader = { has_ideology = ideology:ideology_demetrismo }
+				leader = { has_ideology = ideology:ideology_emmismo }
+			}
+		}
+		add_modifier = { name = lus_succession_backlash_modifier days = normal_modifier_time }
+	}
 }
 
 lus_release_lacerda = {

@@ -11,6 +11,7 @@
 	effect = {
 		lus_clear_succession_endorsement = yes
 		set_variable = lus_encourage_admiralty
+		lus_backlash_admiralty = yes
 		custom_tooltip = lus_encourage_admiralty_tt
 	}
 }
@@ -28,6 +29,7 @@ lus_encourage_demetrist_button = {
 	effect = {
 		lus_clear_succession_endorsement = yes
 		set_variable = lus_encourage_demetrist
+		lus_backlash_demetrist = yes
 		custom_tooltip = lus_encourage_demetrist_tt
 	}
 }
@@ -45,6 +47,7 @@ lus_encourage_emmist_button = {
 	effect = {
 		lus_clear_succession_endorsement = yes
 		set_variable = lus_encourage_emmist
+		lus_backlash_emmist = yes
 		custom_tooltip = lus_encourage_emmist_tt
 	}
 }
@@ -62,6 +65,7 @@ lus_encourage_lacerdist_button = {
 	effect = {
 		lus_clear_succession_endorsement = yes
 		set_variable = lus_encourage_lacerdist
+		lus_backlash_lacerdist = yes
 		custom_tooltip = lus_encourage_lacerdist_tt
 	}
 }

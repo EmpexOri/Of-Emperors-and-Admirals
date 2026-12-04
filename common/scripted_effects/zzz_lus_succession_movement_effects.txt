@@ -1,0 +1,43 @@
+﻿lus_backed_admiralty = {
+	remove_variable = lus_mov_golpist_radical
+	set_variable = lus_mov_golpist_moderate
+	remove_variable = lus_mov_demetrist_moderate
+	set_variable = lus_mov_demetrist_radical
+	remove_variable = lus_mov_emmist_moderate
+	set_variable = lus_mov_emmist_radical
+	remove_variable = lus_mov_lacerdist_moderate
+	set_variable = lus_mov_lacerdist_radical
+}
+
+lus_backed_demetrist = {
+	remove_variable = lus_mov_demetrist_radical
+	set_variable = lus_mov_demetrist_moderate
+	remove_variable = lus_mov_golpist_moderate
+	set_variable = lus_mov_golpist_radical
+	remove_variable = lus_mov_emmist_moderate
+	set_variable = lus_mov_emmist_radical
+	remove_variable = lus_mov_lacerdist_moderate
+	set_variable = lus_mov_lacerdist_radical
+}
+
+lus_backed_emmist = {
+	remove_variable = lus_mov_emmist_radical
+	set_variable = lus_mov_emmist_moderate
+	remove_variable = lus_mov_golpist_moderate
+	set_variable = lus_mov_golpist_radical
+	remove_variable = lus_mov_demetrist_moderate
+	set_variable = lus_mov_demetrist_radical
+	remove_variable = lus_mov_lacerdist_moderate
+	set_variable = lus_mov_lacerdist_radical
+}
+
+lus_backed_lacerdist = {
+	remove_variable = lus_mov_lacerdist_radical
+	set_variable = lus_mov_lacerdist_moderate
+	remove_variable = lus_mov_golpist_moderate
+	set_variable = lus_mov_golpist_radical
+	remove_variable = lus_mov_demetrist_moderate
+	set_variable = lus_mov_demetrist_radical
+	remove_variable = lus_mov_emmist_moderate
+	set_variable = lus_mov_emmist_radical
+}

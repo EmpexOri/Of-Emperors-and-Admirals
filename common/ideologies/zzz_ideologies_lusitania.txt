@@ -102,10 +102,18 @@ ideology_golpismo = { #Supporting the Admiralty
 
 	interest_group_leader_weight = {
 		value = 800
+		if = {
+				limit = { has_variable = lus_succession_resolved }
+				multiply = 0.05
+		}
 	}
 
 	non_interest_group_leader_weight = {
 		value = 800
+		if = {
+				limit = { has_variable = lus_succession_resolved }
+				multiply = 0.05
+		}
 	}
 
 	lawgroup_distribution_of_power = {
@@ -159,7 +167,10 @@ ideology_demetrismo = { #Supporting the Heir Prince
 	country_trigger = {
 		exists = c:LUS
 		this = c:LUS
-		NOT = { has_variable = lus_succession_resolved }
+		OR = {
+			NOT = { has_variable = lus_succession_resolved }
+			has_variable = lus_succession_demetrist_victory
+		}
 	}
 
 	interest_group_leader_trigger = {
@@ -184,10 +195,18 @@ ideology_demetrismo = { #Supporting the Heir Prince
 
 	interest_group_leader_weight = {
 		value = 800
+		if = {
+				limit = { has_variable = lus_succession_resolved }
+				multiply = 0.05
+		}
 	}
 
 	non_interest_group_leader_weight = {
 		value = 800
+		if = {
+				limit = { has_variable = lus_succession_resolved }
+				multiply = 0.05
+		}
 	}
 
 	lawgroup_governance_principles = {
@@ -251,7 +270,10 @@ ideology_emmismo = { #Supporting the Heir Princess
 	country_trigger = {
 		exists = c:LUS
 		this = c:LUS
-		NOT = { has_variable = lus_succession_resolved }
+		OR = {
+			NOT = { has_variable = lus_succession_resolved }
+			has_variable = lus_succession_emmist_victory
+		}
 	}
 
 	interest_group_leader_trigger = {
@@ -274,10 +296,18 @@ ideology_emmismo = { #Supporting the Heir Princess
 
 	interest_group_leader_weight = {
 		value = 800
+		if = {
+				limit = { has_variable = lus_succession_resolved }
+				multiply = 0.05
+		}
 	}
 
 	non_interest_group_leader_weight = {
 		value = 800
+		if = {
+				limit = { has_variable = lus_succession_resolved }
+				multiply = 0.05
+		}
 	}
 
 	lawgroup_governance_principles = {
@@ -348,7 +378,10 @@ ideology_lacerdismo = {
 	country_trigger = {
 		exists = c:LUS
 		this = c:LUS
-		NOT = { has_variable = lus_succession_resolved }
+		OR = {
+			NOT = { has_variable = lus_succession_resolved }
+			has_variable = lus_succession_lacerdist_victory
+		}
 	}
 
 	interest_group_leader_trigger = {

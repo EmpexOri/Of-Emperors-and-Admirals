@@ -55,7 +55,8 @@
 			}
 			else = { set_variable = { name = lus_lacerdist_months value = 0 } }
 
-			# The first observation starts the year; twelve further monthly checks complete it.
+			# A bar's months counter is 1 only while it sits at 100, so the first bar to reach 100 wins.
+			# If several reach 100 in the same month, the one with the most supporting IG clout prevails.
 			set_variable = { name = lus_best_qualifying_clout value = -1 }
 			set_variable = { name = lus_golpist_current_clout value = lus_golpist_clout }
 			set_variable = { name = lus_demetrist_current_clout value = lus_demetrist_clout }
@@ -63,7 +64,7 @@
 			set_variable = { name = lus_lacerdist_current_clout value = lus_lacerdist_clout }
 			if = {
 				limit = {
-					var:lus_admiralty_months >= 13
+					var:lus_admiralty_months >= 1
 					var:lus_golpist_current_clout > var:lus_best_qualifying_clout
 				}
 				set_variable = { name = lus_best_qualifying_clout value = var:lus_golpist_current_clout }
@@ -71,7 +72,7 @@
 			}
 			if = {
 				limit = {
-					var:lus_demetrist_months >= 13
+					var:lus_demetrist_months >= 1
 					var:lus_demetrist_current_clout > var:lus_best_qualifying_clout
 				}
 				set_variable = { name = lus_best_qualifying_clout value = var:lus_demetrist_current_clout }
@@ -79,7 +80,7 @@
 			}
 			if = {
 				limit = {
-					var:lus_emmist_months >= 13
+					var:lus_emmist_months >= 1
 					var:lus_emmist_current_clout > var:lus_best_qualifying_clout
 				}
 				set_variable = { name = lus_best_qualifying_clout value = var:lus_emmist_current_clout }
@@ -87,11 +88,25 @@
 			}
 			if = {
 				limit = {
-					var:lus_lacerdist_months >= 13
+					var:lus_lacerdist_months >= 1
 					var:lus_lacerdist_current_clout > var:lus_best_qualifying_clout
 				}
 				set_variable = { name = lus_best_qualifying_clout value = var:lus_lacerdist_current_clout }
 				set_variable = { name = lus_succession_winner value = 4 }
+			}
+			# Any bar reaching 50 starts the riots, once per succession crisis.
+			if = {
+				limit = {
+					NOT = { has_variable = lus_succession_heated }
+					OR = {
+						scope:journal_entry = { "scripted_bar_progress(lus_admiralty_progress_bar)" >= 50 }
+						scope:journal_entry = { "scripted_bar_progress(lus_demetrist_progress_bar)" >= 50 }
+						scope:journal_entry = { "scripted_bar_progress(lus_emmist_progress_bar)" >= 50 }
+						scope:journal_entry = { "scripted_bar_progress(lus_lacerdist_progress_bar)" >= 50 }
+					}
+				}
+				set_variable = { name = lus_succession_heated value = yes }
+				trigger_event = { id = lus_succession_crisis.7 days = 1 popup = yes }
 			}
 		}
 	}

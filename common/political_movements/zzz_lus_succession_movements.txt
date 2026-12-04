@@ -1,0 +1,528 @@
+﻿movement_lus_golpist = {
+	category = movement_category_ideological
+
+	ideology = ideology_lus_golpist_movement
+	character_ideologies = {
+		ideology_golpismo
+	}
+
+	creation_trigger = {
+		this = c:LUS
+		has_journal_entry = je_lus_succession
+		NOT = {
+			has_variable = lus_succession_resolved
+		}
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		AND = {
+			owner = {
+				has_variable = lus_succession_resolved
+			}
+			owner = {
+				NOT = {
+					has_variable = lus_succession_admiralty_victory
+				}
+			}
+		}
+	}
+
+	character_support_trigger = {
+		has_ideology = ideology:ideology_golpismo
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		culture = {
+			is_primary_culture_of = root.owner
+		}
+	}
+
+	pop_support_factors = {
+		movement_support_officers
+		movement_support_aristocrats
+		movement_support_bureaucrats
+	}
+
+	pop_support_weight = {
+		add = {
+			value = 5
+			desc = "POP_BASE_SUPPORT"
+		}
+		if = {
+			limit = {
+				OR = {
+					is_pop_type = officers
+					is_pop_type = aristocrats
+				}
+			}
+			add = {
+				value = 15
+			}
+		}
+	}
+
+	revolution = {
+		possible = {
+			political_movement_support >= 0.05
+		}
+		weight = {
+			value = 50
+		}
+	}
+
+	additional_radicalism_factors = {
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_mov_golpist_radical
+				}
+			}
+			add = {
+				value = 0.25
+				desc = "LUS_SUCC_MOV_RADICAL"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_mov_golpist_moderate
+				}
+			}
+			add = {
+				value = -0.25
+				desc = "LUS_SUCC_MOV_MODERATE"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_succession_heated
+					has_variable = lus_mov_golpist_radical
+				}
+			}
+			add = {
+				value = 0.125
+				desc = "LUS_SUCC_MOV_HEATED"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_succession_heated
+					has_variable = lus_mov_golpist_moderate
+				}
+			}
+			add = {
+				value = -0.125
+				desc = "LUS_SUCC_MOV_HEATED"
+			}
+		}
+	}
+}
+
+movement_lus_demetrist = {
+	category = movement_category_ideological
+
+	ideology = ideology_lus_demetrist_movement
+	character_ideologies = {
+		ideology_demetrismo
+	}
+
+	creation_trigger = {
+		this = c:LUS
+		has_journal_entry = je_lus_succession
+		NOT = {
+			has_variable = lus_succession_resolved
+		}
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		AND = {
+			owner = {
+				has_variable = lus_succession_resolved
+			}
+			owner = {
+				NOT = {
+					has_variable = lus_succession_demetrist_victory
+				}
+			}
+		}
+	}
+
+	character_support_trigger = {
+		has_ideology = ideology:ideology_demetrismo
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		culture = {
+			is_primary_culture_of = root.owner
+		}
+	}
+
+	pop_support_factors = {
+		movement_support_aristocrats
+		movement_support_farmers
+		movement_support_clergymen
+		movement_support_peasants
+	}
+
+	pop_support_weight = {
+		add = {
+			value = 5
+			desc = "POP_BASE_SUPPORT"
+		}
+		if = {
+			limit = {
+				OR = {
+					is_pop_type = aristocrats
+					is_pop_type = farmers
+					is_pop_type = clergymen
+					is_pop_type = peasants
+				}
+			}
+			add = {
+				value = 15
+			}
+		}
+	}
+
+	revolution = {
+		possible = {
+			political_movement_support >= 0.05
+		}
+		weight = {
+			value = 50
+		}
+	}
+
+	additional_radicalism_factors = {
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_mov_demetrist_radical
+				}
+			}
+			add = {
+				value = 0.25
+				desc = "LUS_SUCC_MOV_RADICAL"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_mov_demetrist_moderate
+				}
+			}
+			add = {
+				value = -0.25
+				desc = "LUS_SUCC_MOV_MODERATE"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_succession_heated
+					has_variable = lus_mov_demetrist_radical
+				}
+			}
+			add = {
+				value = 0.125
+				desc = "LUS_SUCC_MOV_HEATED"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_succession_heated
+					has_variable = lus_mov_demetrist_moderate
+				}
+			}
+			add = {
+				value = -0.125
+				desc = "LUS_SUCC_MOV_HEATED"
+			}
+		}
+	}
+}
+
+movement_lus_emmist = {
+	category = movement_category_ideological
+
+	ideology = ideology_lus_emmist_movement
+	character_ideologies = {
+		ideology_emmismo
+	}
+
+	creation_trigger = {
+		this = c:LUS
+		has_journal_entry = je_lus_succession
+		NOT = {
+			has_variable = lus_succession_resolved
+		}
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		AND = {
+			owner = {
+				has_variable = lus_succession_resolved
+			}
+			owner = {
+				NOT = {
+					has_variable = lus_succession_emmist_victory
+				}
+			}
+		}
+	}
+
+	character_support_trigger = {
+		has_ideology = ideology:ideology_emmismo
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		culture = {
+			is_primary_culture_of = root.owner
+		}
+	}
+
+	pop_support_factors = {
+		movement_support_academics
+		movement_support_clerks
+		movement_support_bureaucrats
+		movement_support_high_literacy
+	}
+
+	pop_support_weight = {
+		add = {
+			value = 5
+			desc = "POP_BASE_SUPPORT"
+		}
+		if = {
+			limit = {
+				OR = {
+					is_pop_type = clerks
+					is_pop_type = bureaucrats
+					is_pop_type = intelligentsia
+				}
+			}
+			add = {
+				value = 15
+			}
+		}
+	}
+
+	revolution = {
+		possible = {
+			political_movement_support >= 0.05
+		}
+		weight = {
+			value = 50
+		}
+	}
+
+	additional_radicalism_factors = {
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_mov_emmist_radical
+				}
+			}
+			add = {
+				value = 0.25
+				desc = "LUS_SUCC_MOV_RADICAL"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_mov_emmist_moderate
+				}
+			}
+			add = {
+				value = -0.25
+				desc = "LUS_SUCC_MOV_MODERATE"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_succession_heated
+					has_variable = lus_mov_emmist_radical
+				}
+			}
+			add = {
+				value = 0.125
+				desc = "LUS_SUCC_MOV_HEATED"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_succession_heated
+					has_variable = lus_mov_emmist_moderate
+				}
+			}
+			add = {
+				value = -0.125
+				desc = "LUS_SUCC_MOV_HEATED"
+			}
+		}
+	}
+}
+
+movement_lus_lacerdist = {
+	category = movement_category_ideological
+
+	ideology = ideology_lus_lacerdist_movement
+	character_ideologies = {
+		ideology_lacerdismo
+	}
+
+	creation_trigger = {
+		this = c:LUS
+		has_journal_entry = je_lus_succession
+		NOT = {
+			has_variable = lus_succession_resolved
+		}
+	}
+	creation_weight = {
+		value = 100
+	}
+	on_created = {
+		add_movement_enthusiasm_modifier = yes
+	}
+
+	disband_trigger = {
+		AND = {
+			owner = {
+				has_variable = lus_succession_resolved
+			}
+			owner = {
+				NOT = {
+					has_variable = lus_succession_lacerdist_victory
+				}
+			}
+		}
+	}
+
+	character_support_trigger = {
+		has_ideology = ideology:ideology_lacerdismo
+	}
+	character_support_weight = {
+		value = 100
+	}
+
+	pop_support_trigger = {
+		culture = {
+			is_primary_culture_of = root.owner
+		}
+	}
+
+	pop_support_factors = {
+		movement_support_high_literacy
+		movement_support_clerks
+		movement_support_low_urbanization
+	}
+
+	pop_support_weight = {
+		add = {
+			value = 5
+			desc = "POP_BASE_SUPPORT"
+		}
+		if = {
+			limit = {
+				OR = {
+					is_pop_type = laborers
+					is_pop_type = craftsmen
+				}
+			}
+			add = {
+				value = 15
+			}
+		}
+	}
+
+	revolution = {
+		possible = {
+			political_movement_support >= 0.05
+		}
+		weight = {
+			value = 50
+		}
+	}
+
+	additional_radicalism_factors = {
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_mov_lacerdist_radical
+				}
+			}
+			add = {
+				value = 0.25
+				desc = "LUS_SUCC_MOV_RADICAL"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_mov_lacerdist_moderate
+				}
+			}
+			add = {
+				value = -0.25
+				desc = "LUS_SUCC_MOV_MODERATE"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_succession_heated
+					has_variable = lus_mov_lacerdist_radical
+				}
+			}
+			add = {
+				value = 0.125
+				desc = "LUS_SUCC_MOV_HEATED"
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					has_variable = lus_succession_heated
+					has_variable = lus_mov_lacerdist_moderate
+				}
+			}
+			add = {
+				value = -0.125
+				desc = "LUS_SUCC_MOV_HEATED"
+			}
+		}
+	}
+}

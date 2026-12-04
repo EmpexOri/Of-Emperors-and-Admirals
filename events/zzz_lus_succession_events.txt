@@ -225,29 +225,57 @@ lus_succession.2 = {
 
 	option = {
 		name = lus_succession.2.a
+		lus_backed_admiralty = yes
 		je:je_lus_succession = {
 			add_progress = { name = lus_admiralty_progress_bar value = 3 }
+		}
+		custom_tooltip = lus_succession.radical_risk.tt
+		random_list = {
+			25 = { }
+			50 = { add_radicals = { value = small_radicals } }
+			25 = { add_radicals = { value = medium_radicals } }
 		}
 		ai_chance = { base = 1 }
 	}
 	option = {
 		name = lus_succession.2.b
+		lus_backed_demetrist = yes
 		je:je_lus_succession = {
 			add_progress = { name = lus_demetrist_progress_bar value = 3 }
+		}
+		custom_tooltip = lus_succession.radical_risk.tt
+		random_list = {
+			25 = { }
+			50 = { add_radicals = { value = small_radicals } }
+			25 = { add_radicals = { value = medium_radicals } }
 		}
 		ai_chance = { base = 1 }
 	}
 	option = {
 		name = lus_succession.2.c
+		lus_backed_emmist = yes
 		je:je_lus_succession = {
 			add_progress = { name = lus_emmist_progress_bar value = 3 }
+		}
+		custom_tooltip = lus_succession.radical_risk.tt
+		random_list = {
+			25 = { }
+			50 = { add_radicals = { value = small_radicals } }
+			25 = { add_radicals = { value = medium_radicals } }
 		}
 		ai_chance = { base = 1 }
 	}
 	option = {
 		name = lus_succession.2.e
+		lus_backed_lacerdist = yes
 		je:je_lus_succession = {
 			add_progress = { name = lus_lacerdist_progress_bar value = 3 }
+		}
+		custom_tooltip = lus_succession.radical_risk.tt
+		random_list = {
+			25 = { }
+			50 = { add_radicals = { value = small_radicals } }
+			25 = { add_radicals = { value = medium_radicals } }
 		}
 		ai_chance = { base = 1 }
 	}
@@ -284,29 +312,57 @@ lus_succession.3 = {
 
 	option = {
 		name = lus_succession.3.a
+		lus_backed_admiralty = yes
 		je:je_lus_succession = {
 			add_progress = { name = lus_admiralty_progress_bar value = 3 }
+		}
+		custom_tooltip = lus_succession.radical_risk.tt
+		random_list = {
+			25 = { }
+			50 = { add_radicals = { value = small_radicals } }
+			25 = { add_radicals = { value = medium_radicals } }
 		}
 		ai_chance = { base = 1 }
 	}
 	option = {
 		name = lus_succession.3.b
+		lus_backed_demetrist = yes
 		je:je_lus_succession = {
 			add_progress = { name = lus_demetrist_progress_bar value = 3 }
+		}
+		custom_tooltip = lus_succession.radical_risk.tt
+		random_list = {
+			25 = { }
+			50 = { add_radicals = { value = small_radicals } }
+			25 = { add_radicals = { value = medium_radicals } }
 		}
 		ai_chance = { base = 1 }
 	}
 	option = {
 		name = lus_succession.3.c
+		lus_backed_emmist = yes
 		je:je_lus_succession = {
 			add_progress = { name = lus_emmist_progress_bar value = 3 }
+		}
+		custom_tooltip = lus_succession.radical_risk.tt
+		random_list = {
+			25 = { }
+			50 = { add_radicals = { value = small_radicals } }
+			25 = { add_radicals = { value = medium_radicals } }
 		}
 		ai_chance = { base = 1 }
 	}
 	option = {
 		name = lus_succession.3.e
+		lus_backed_lacerdist = yes
 		je:je_lus_succession = {
 			add_progress = { name = lus_lacerdist_progress_bar value = 3 }
+		}
+		custom_tooltip = lus_succession.radical_risk.tt
+		random_list = {
+			25 = { }
+			50 = { add_radicals = { value = small_radicals } }
+			25 = { add_radicals = { value = medium_radicals } }
 		}
 		ai_chance = { base = 1 }
 	}
