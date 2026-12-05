@@ -245,7 +245,7 @@
 	c:PER ?= {
 		create_diplomatic_pact = {
 			country = c:MAK
-			type = tributary
+			type = crown_land
 		}
 	}
 	c:MAK ?= {
@@ -272,7 +272,7 @@
 	c:PER ?= {
 		create_diplomatic_pact = {
 			country = c:MAZ
-			type = tributary
+			type = crown_land
 		}
 	}
 	c:MAZ ?= {
@@ -281,7 +281,7 @@
 	c:PER ?= {
 		create_diplomatic_pact = {
 			country = c:LUR
-			type = tributary
+			type = crown_land
 		}
 	}
 	c:LUR ?= {
@@ -290,7 +290,7 @@
 	c:PER ?= {
 		create_diplomatic_pact = {
 			country = c:V45
-			type = tributary
+			type = crown_land
 		}
 	}
 	c:V45 ?= {
@@ -299,7 +299,7 @@
 	c:PER ?= {
 		create_diplomatic_pact = {
 			country = c:X44
-			type = tributary
+			type = crown_land
 		}
 	}
 	c:X44 ?= {
