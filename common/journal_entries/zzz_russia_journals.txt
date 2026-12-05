@@ -1,0 +1,110 @@
+je_rus_new_century = {
+	icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+	group = je_group_historical_content
+
+	activation_description = { always = yes }
+
+	is_shown_in_lobby = {
+		c:RUS ?= this
+	}
+
+	is_shown_when_inactive = {
+		c:RUS ?= this
+		NOT = { has_variable = rus_new_century_initialized }
+	}
+
+	possible = {
+		c:RUS ?= this
+	}
+
+	complete = {
+		OR = {
+			NOT = { exists = c:V19 }
+			c:V19 = { is_subject_of = ROOT }
+			AND = {
+				OR = {
+					has_state_in_state_region = STATE_PERM
+					any_subject_or_below = { has_state_in_state_region = STATE_PERM }
+				}
+				OR = {
+					has_state_in_state_region = STATE_SURGUT
+					any_subject_or_below = { has_state_in_state_region = STATE_SURGUT }
+				}
+				OR = {
+					has_state_in_state_region = STATE_TOBOLSK
+					any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK }
+				}
+				OR = {
+					has_state_in_state_region = STATE_TOMSK
+					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
+				}
+				OR = {
+					has_state_in_state_region = STATE_URAL
+					any_subject_or_below = { has_state_in_state_region = STATE_URAL }
+				}
+			}
+		}
+		OR = {
+			NOT = { exists = c:V48 }
+			c:V48 = { is_subject_of = ROOT }
+			AND = {
+				OR = { has_state_in_state_region = STATE_AKMOLINSK any_subject_or_below = { has_state_in_state_region = STATE_AKMOLINSK } }
+				OR = { has_state_in_state_region = STATE_AKTOBE any_subject_or_below = { has_state_in_state_region = STATE_AKTOBE } }
+				OR = { has_state_in_state_region = STATE_ASTRAKHAN any_subject_or_below = { has_state_in_state_region = STATE_ASTRAKHAN } }
+				OR = { has_state_in_state_region = STATE_CHELYABINSK any_subject_or_below = { has_state_in_state_region = STATE_CHELYABINSK } }
+				OR = { has_state_in_state_region = STATE_KAZAN any_subject_or_below = { has_state_in_state_region = STATE_KAZAN } }
+				OR = { has_state_in_state_region = STATE_SAMARA any_subject_or_below = { has_state_in_state_region = STATE_SAMARA } }
+				OR = { has_state_in_state_region = STATE_SEMIRECHE any_subject_or_below = { has_state_in_state_region = STATE_SEMIRECHE } }
+				OR = { has_state_in_state_region = STATE_SARATOV any_subject_or_below = { has_state_in_state_region = STATE_SARATOV } }
+				OR = { has_state_in_state_region = STATE_TOBOLSK any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK } }
+				OR = { has_state_in_state_region = STATE_UFA any_subject_or_below = { has_state_in_state_region = STATE_UFA } }
+				OR = { has_state_in_state_region = STATE_URAL any_subject_or_below = { has_state_in_state_region = STATE_URAL } }
+				OR = { has_state_in_state_region = STATE_URALSK any_subject_or_below = { has_state_in_state_region = STATE_URALSK } }
+			}
+		}
+		OR = {
+			NOT = { exists = c:TUV }
+			c:TUV = { is_subject_of = ROOT }
+			AND = {
+				OR = {
+					has_state_in_state_region = STATE_SEMIRECHE
+					any_subject_or_below = { has_state_in_state_region = STATE_SEMIRECHE }
+				}
+				OR = {
+					has_state_in_state_region = STATE_TOBOLSK
+					any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK }
+				}
+				OR = {
+					has_state_in_state_region = STATE_TOMSK
+					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
+				}
+			}
+		}
+		OR = {
+			NOT = { exists = c:X85 }
+			c:X85 = { is_subject_of = ROOT }
+			AND = {
+				OR = {
+					has_state_in_state_region = STATE_ALTAI
+					any_subject_or_below = { has_state_in_state_region = STATE_ALTAI }
+				}
+				OR = {
+					has_state_in_state_region = STATE_IRKUTSK
+					any_subject_or_below = { has_state_in_state_region = STATE_IRKUTSK }
+				}
+				OR = {
+					has_state_in_state_region = STATE_KRASNOYARSK
+					any_subject_or_below = { has_state_in_state_region = STATE_KRASNOYARSK }
+				}
+				OR = {
+					has_state_in_state_region = STATE_TOMSK
+					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
+				}
+				OR = {
+					has_state_in_state_region = STATE_UPPER_YENISEYSK
+					any_subject_or_below = { has_state_in_state_region = STATE_UPPER_YENISEYSK }
+				}
+			}
+		}
+	}
+}

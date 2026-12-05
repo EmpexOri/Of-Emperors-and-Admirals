@@ -1,0 +1,38 @@
+namespace = rus_new_century
+
+rus_new_century.1 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.1.t
+	desc = rus_new_century.1.d
+	flavor = rus_new_century.1.f
+	icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+	event_image = { video = "ep2_intellectual_writer" }
+
+	immediate = {
+		set_variable = rus_new_century_initialized
+		add_journal_entry = { type = je_rus_new_century }
+		ig:ig_landowners = {
+			leader = {
+				save_scope_as = landowners_leader
+			}
+		}
+		c:V19 = {
+			save_scope_as = target_country_1
+		}
+		c:V48 = {
+			save_scope_as = target_country_2
+		}
+		c:TUV = {
+			save_scope_as = target_country_3
+		}
+		c:X85 = {
+			save_scope_as = target_country_4
+		}
+	}
+
+	option = {
+		name = rus_new_century.1.a
+		default_option = yes
+	}
+}

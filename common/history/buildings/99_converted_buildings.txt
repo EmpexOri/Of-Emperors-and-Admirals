@@ -10784,13 +10784,13 @@ BUILDINGS = {
 		}
 	}
 	s:STATE_AKMOLINSK = {
-		region_state:V17 = {
+		region_state:V48 = {
 			
 			create_building = {
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:V17
+						country = c:V48
 						levels = 1
 					}
 				}
@@ -10814,13 +10814,13 @@ BUILDINGS = {
 				activate_production_methods = { "pm_potatoes" }
 			}
 		}
-		region_state:W46 = {
+		region_state:V48 = {
 			
 			create_building = {
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:W46
+						country = c:V48
 						levels = 1
 					}
 				}
@@ -10832,7 +10832,7 @@ BUILDINGS = {
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:W46
+						country = c:V48
 						levels = 2
 						region = STATE_AKMOLINSK
 					}
@@ -10846,14 +10846,14 @@ BUILDINGS = {
 		region_state:V48 = {
 			
 		}
-		region_state:W46 = {
+		region_state:V48 = {
 			
 			create_building = {
 				building = "building_logging_camp"
 				add_ownership = {
 					building = {
 						type = building_logging_camp
-						country = c:W46
+						country = c:V48
 						levels = 1
 						region = STATE_AKTOBE
 					}
@@ -10865,7 +10865,7 @@ BUILDINGS = {
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:W46
+						country = c:V48
 						levels = 1
 					}
 				}
@@ -10877,7 +10877,7 @@ BUILDINGS = {
 				add_ownership = {
 					building = {
 						type = building_furniture_manufactory
-						country = c:W46
+						country = c:V48
 						levels = 1
 						region = STATE_AKTOBE
 					}

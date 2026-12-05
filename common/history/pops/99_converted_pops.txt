@@ -435,7 +435,7 @@
 		}
 	}
 	s:STATE_AKMOLINSK = {
-		region_state:V17 = {
+		region_state:V48 = {
 			create_pop = {
 				culture = tatar
 				religion = gelugpa
@@ -539,7 +539,7 @@
 				size = 6208
 			}
 		}
-		region_state:W46 = {
+		region_state:V48 = {
 			create_pop = {
 				culture = tatar
 				religion = gelugpa
@@ -605,7 +605,7 @@
 				size = 4305
 			}
 		}
-		region_state:W46 = {
+		region_state:V48 = {
 			create_pop = {
 				culture = tatar
 				religion = gelugpa
@@ -4921,62 +4921,22 @@
 			create_pop = {
 				culture = panjabi
 				religion = sunni
-				size = 68623
-			}
-			create_pop = {
-				culture = panjabi
-				religion = sunni
-				size = 189
-			}
-			create_pop = {
-				culture = panjabi
-				religion = hindu
-				size = 110541
-			}
-			create_pop = {
-				culture = panjabi
-				religion = hindu
-				size = 304
+				size = 68812
 			}
 			create_pop = {
 				culture = sindi
 				religion = sunni
-				size = 39906
+				size = 40016
 			}
 			create_pop = {
-				culture = sindi
+				culture = baluchi
 				religion = sunni
-				size = 110
-			}
-			create_pop = {
-				culture = sindi
-				religion = shiite
-				size = 12823
-			}
-			create_pop = {
-				culture = sindi
-				religion = shiite
-				size = 35
-			}
-			create_pop = {
-				culture = sindi
-				religion = hindu
-				size = 45811
-			}
-			create_pop = {
-				culture = sindi
-				religion = hindu
-				size = 126
+				size = 164624
 			}
 			create_pop = {
 				culture = baluchi
 				religion = hindu
-				size = 141838
-			}
-			create_pop = {
-				culture = baluchi
-				religion = hindu
-				size = 390
+				size = 147244
 			}
 		}
 	}

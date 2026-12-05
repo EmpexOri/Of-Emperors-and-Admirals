@@ -1,0 +1,17 @@
+on_game_started_after_lobby = {
+	on_actions = { rus_new_century_start }
+}
+
+rus_new_century_start = {
+	effect = {
+		c:RUS ?= {
+			if = {
+				limit = {
+					NOT = { has_variable = rus_new_century_initialized }
+				}
+				set_variable = rus_new_century_initialized
+				trigger_event = { id = rus_new_century.1 days = 1 popup = yes }
+			}
+		}
+	}
+}
