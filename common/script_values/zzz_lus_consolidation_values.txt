@@ -1,0 +1,14 @@
+lus_consolidation_completed_objectives = {
+	value = 0
+	if = { limit = { has_variable = lus_pennant_success } add = 1 }
+	if = { limit = { has_variable = lus_ascendancy_success } add = 1 }
+	if = { limit = { has_variable = lus_doctrine_success } add = 1 }
+}
+
+lus_aristocratic_privileges_count = {
+	value = 0
+	if = { limit = { has_variable = lus_privilege_latifundias } add = 1 }
+	if = { limit = { has_variable = lus_privilege_regent } add = 1 }
+	if = { limit = { has_variable = lus_privilege_taxes } add = 1 }
+	if = { limit = { has_variable = lus_privilege_voting } add = 1 }
+}

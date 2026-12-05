@@ -3974,6 +3974,67 @@ make_recognized_subject = {
 	}
 }
 
+converter_custom_ig_names_effect = {
+	c:EGY ?= {
+		ig:ig_landowners = { set_interest_group_name = ig_egy_landowners }
+		ig:ig_intelligentsia = { set_interest_group_name = ig_egy_intelligentsia }
+		ig:ig_devout = { set_interest_group_name = ig_egy_devout }
+		ig:ig_armed_forces = { set_interest_group_name = ig_egy_armed_forces }
+		ig:ig_trade_unions = { set_interest_group_name = ig_egy_trade_unions }
+		ig:ig_industrialists = { set_interest_group_name = ig_egy_industrialists }
+		ig:ig_petty_bourgeoisie = { set_interest_group_name = ig_egy_petty_bourgeoisie }
+	}
+	c:LUS ?= {
+		ig:ig_armed_forces = { set_interest_group_name = ig_lus_armed_forces }
+		ig:ig_landowners = { set_interest_group_name = ig_lus_landowners }
+		ig:ig_intelligentsia = { set_interest_group_name = ig_lus_intelligentsia }
+		ig:ig_petty_bourgeoisie = { set_interest_group_name = ig_lus_petty_bourgeoisie }
+		ig:ig_industrialists = { set_interest_group_name = ig_lus_industrialists }
+		ig:ig_rural_folk = { set_interest_group_name = ig_lus_rural_folk }
+		ig:ig_trade_unions = { set_interest_group_name = ig_lus_trade_unions }
+	}
+	c:BOH ?= {
+		ig:ig_landowners = { set_interest_group_name = ig_boh_landowners }
+		ig:ig_intelligentsia = { set_interest_group_name = ig_boh_intelligentsia }
+		ig:ig_armed_forces = { set_interest_group_name = ig_boh_armed_forces }
+		ig:ig_industrialists = { set_interest_group_name = ig_boh_industrialists }
+		ig:ig_petty_bourgeoisie = { set_interest_group_name = ig_boh_petty_bourgeoisie }
+		ig:ig_rural_folk = { set_interest_group_name = ig_boh_rural_folk }
+		ig:ig_trade_unions = { set_interest_group_name = ig_boh_trade_unions }
+	}
+	c:RUS ?= {
+		ig:ig_landowners = { set_interest_group_name = ig_rus_landowners }
+		ig:ig_armed_forces = { set_interest_group_name = ig_rus_armed_forces }
+		ig:ig_intelligentsia = { set_interest_group_name = ig_rus_intelligentsia }
+		ig:ig_industrialists = { set_interest_group_name = ig_rus_industrialists }
+		ig:ig_petty_bourgeoisie = { set_interest_group_name = ig_rus_petty_bourgeoisie }
+		ig:ig_rural_folk = { set_interest_group_name = ig_rus_rural_folk }
+		ig:ig_trade_unions = { set_interest_group_name = ig_rus_trade_unions }
+	}
+	c:KOR ?= {
+		ig:ig_landowners = { set_interest_group_name = ig_kor_landowners }
+		ig:ig_industrialists = { set_interest_group_name = ig_kor_industrialists }
+		ig:ig_armed_forces = { set_interest_group_name = ig_kor_armed_forces }
+		ig:ig_petty_bourgeoisie = { set_interest_group_name = ig_kor_petty_bourgeoisie }
+		ig:ig_rural_folk = { set_interest_group_name = ig_kor_rural_folk }
+		ig:ig_trade_unions = { set_interest_group_name = ig_kor_trade_unions }
+	}
+	c:JAP ?= {
+		ig:ig_industrialists = { set_interest_group_name = ig_jap_industrialists }
+		ig:ig_petty_bourgeoisie = { set_interest_group_name = ig_jap_petty_bourgeoisie }
+		if = {
+			limit = { has_variable = japan_restoration_complete }
+			ig:ig_armed_forces = { set_interest_group_name = ig_jap_kaigun }
+		}
+		else = {
+			ig:ig_armed_forces = { set_interest_group_name = ig_jap_samurai }
+		}
+		ig:ig_landowners = { set_interest_group_name = ig_jap_landowners }
+		ig:ig_intelligentsia = { set_interest_group_name = ig_jap_intelligentsia }
+		ig:ig_trade_unions = { set_interest_group_name = ig_jap_trade_unions }
+	}
+}
+
 converter_make_dominion = {
 	if = {
 		limit = {

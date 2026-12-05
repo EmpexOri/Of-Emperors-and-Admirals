@@ -1,0 +1,66 @@
+lus_privilege_latifundias_button = {
+	name = "lus_privilege_latifundias_button"
+	desc = "lus_privilege_latifundias_button_desc"
+	visible = { always = yes }
+	possible = {
+		custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		custom_tooltip = { text = lus_privilege_not_granted_tt NOT = { has_variable = lus_privilege_latifundias } }
+	}
+	selected = { has_variable = lus_privilege_latifundias }
+	ai_chance = { value = 0 }
+	effect = {
+		if = {
+			limit = { NOT = { has_law = law_type:law_latifundias } }
+			activate_law = law_type:law_latifundias
+		}
+		hidden_effect = { set_variable = lus_privilege_latifundias }
+	}
+}
+
+lus_privilege_regent_button = {
+	name = "lus_privilege_regent_button"
+	desc = "lus_privilege_regent_button_desc"
+	visible = { always = yes }
+	possible = {
+		custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		custom_tooltip = { text = lus_privilege_not_granted_tt NOT = { has_variable = lus_privilege_regent } }
+	}
+	selected = { has_variable = lus_privilege_regent }
+	ai_chance = { value = 0 }
+	effect = {
+		add_modifier = { name = lus_privilege_lord_regent }
+		hidden_effect = { set_variable = lus_privilege_regent }
+	}
+}
+
+lus_privilege_taxes_button = {
+	name = "lus_privilege_taxes_button"
+	desc = "lus_privilege_taxes_button_desc"
+	visible = { always = yes }
+	possible = {
+		custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		custom_tooltip = { text = lus_privilege_not_granted_tt NOT = { has_variable = lus_privilege_taxes } }
+	}
+	selected = { has_variable = lus_privilege_taxes }
+	ai_chance = { value = 0 }
+	effect = {
+		add_modifier = { name = lus_privilege_tax_correction }
+		hidden_effect = { set_variable = lus_privilege_taxes }
+	}
+}
+
+lus_privilege_voting_button = {
+	name = "lus_privilege_voting_button"
+	desc = "lus_privilege_voting_button_desc"
+	visible = { always = yes }
+	possible = {
+		custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		custom_tooltip = { text = lus_privilege_not_granted_tt NOT = { has_variable = lus_privilege_voting } }
+	}
+	selected = { has_variable = lus_privilege_voting }
+	ai_chance = { value = 0 }
+	effect = {
+		add_modifier = { name = lus_privilege_royal_religious_rights }
+		hidden_effect = { set_variable = lus_privilege_voting }
+	}
+}

@@ -1,0 +1,8 @@
+lus_consolidation_failure_effect = {
+	hidden_effect = {
+		set_variable = lus_consolidation_failed
+		remove_variable = lus_consolidation_active
+		trigger_event = { id = lus_consolidation.1 days = 1 popup = yes }
+		trigger_event = { id = lus_consolidation.6 days = 1 popup = yes }
+	}
+}

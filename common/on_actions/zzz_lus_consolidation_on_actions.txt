@@ -1,0 +1,4 @@
+on_actions = {
+	# Consolidation journals now triggered by delayed event from succession (lus_succession_crisis.3)
+	# No on_action needed
+}

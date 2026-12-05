@@ -1,0 +1,7 @@
+lus_consolidation_disallowed_voting = {
+	OR = {
+		has_law_or_variant = law_type:law_wealth_voting
+		has_law_or_variant = law_type:law_census_voting
+		has_law_or_variant = law_type:law_universal_suffrage
+	}
+}

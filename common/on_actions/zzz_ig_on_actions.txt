@@ -6,6 +6,9 @@ on_monthly_pulse_country = {
 }
 
 converter_monthly_events = {
+	effect = {
+		converter_custom_ig_names_effect = yes
+	}
 	random_events = {
 		chance_of_no_event = 80
 		1 = zzz_cc_politics.1	## Holy Order Secularization

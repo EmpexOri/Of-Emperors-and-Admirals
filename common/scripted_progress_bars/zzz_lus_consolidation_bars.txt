@@ -1,0 +1,8 @@
+lus_consolidation_progress_bar = {
+	name = "lus_consolidation_progress_bar"
+	desc = "lus_consolidation_progress_bar_desc"
+	default = yes
+	start_value = 0
+	min_value = 0
+	max_value = 3
+}

@@ -1,0 +1,243 @@
+je_lus_consolidation_meta = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	scripted_progress_bar = lus_consolidation_progress_bar
+	timeout = 3650
+
+	immediate = {
+		set_variable = { name = lus_forest_bayonets_progress value = 0 }
+		set_variable = lus_consolidation_active
+	}
+
+	on_monthly_pulse = {
+		effect = {
+			scope:journal_entry = {
+				set_bar_progress = {
+					name = lus_consolidation_progress_bar
+					value = root.lus_consolidation_completed_objectives
+				}
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = { text = je_lus_pennant_complete_tt has_variable = lus_pennant_success }
+			custom_tooltip = { text = je_lus_ascendancy_complete_tt has_variable = lus_ascendancy_success }
+			custom_tooltip = { text = je_lus_doctrine_complete_tt has_variable = lus_doctrine_success }
+			custom_tooltip = { text = je_lus_consolidation_voting_allowed_tt NOT = { lus_consolidation_disallowed_voting = yes } }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = lus_consolidation_succeeded
+				remove_variable = lus_consolidation_active
+				trigger_event = { id = lus_consolidation.5 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			custom_tooltip = { text = je_lus_consolidation_voting_failed_tt lus_consolidation_disallowed_voting = yes }
+		}
+		effect = { lus_consolidation_failure_effect = yes }
+	}
+
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+		effect = { lus_consolidation_failure_effect = yes }
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_lus_pennant = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	timeout = 3650
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			has_law_or_variant = law_type:law_monarchy
+			custom_tooltip = {
+				text = je_lus_pennant_military_tt
+				ig:ig_armed_forces ?= { is_in_government = no }
+			}
+			custom_tooltip = {
+				text = je_lus_pennant_military_powerful_tt
+				ig:ig_armed_forces ?= { is_powerful = no }
+			}
+			custom_tooltip = { text = je_lus_consolidation_voting_allowed_tt NOT = { lus_consolidation_disallowed_voting = yes } }
+			custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = lus_pennant_success
+				trigger_event = { id = lus_consolidation.2 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { custom_tooltip = { text = je_lus_consolidation_failed_tt has_variable = lus_consolidation_failed } }
+	}
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_lus_ascendancy = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	timeout = 3650
+	scripted_button = lus_privilege_latifundias_button
+	scripted_button = lus_privilege_regent_button
+	scripted_button = lus_privilege_taxes_button
+	scripted_button = lus_privilege_voting_button
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_lus_ascendancy_government_tt
+				ig:ig_landowners ?= { is_in_government = yes }
+			}
+			custom_tooltip = {
+				text = je_lus_ascendancy_clout_tt
+				ig:ig_landowners ?= { ig_clout > 0.20 }
+			}
+			custom_tooltip = {
+				text = je_lus_ascendancy_privileges_tt
+				lus_aristocratic_privileges_count >= 2
+			}
+			custom_tooltip = { text = je_lus_consolidation_voting_allowed_tt NOT = { lus_consolidation_disallowed_voting = yes } }
+			custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = lus_ascendancy_success
+				trigger_event = { id = lus_consolidation.3 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { custom_tooltip = { text = je_lus_consolidation_failed_tt has_variable = lus_consolidation_failed } }
+	}
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_lus_doctrine = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	timeout = 3650
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			OR = {
+				has_law_or_variant = law_type:law_traditionalism
+				has_law_or_variant = law_type:law_interventionism
+				has_law_or_variant = law_type:law_agrarianism
+			}
+			has_law_or_variant = law_type:law_appointed_bureaucrats
+			custom_tooltip = {
+				text = je_lus_doctrine_no_peonage_tt
+				NOT = { has_law_or_variant = law_type:law_peonage }
+			}
+			NOR = {
+				has_law_or_variant = law_type:law_serfdom
+				has_law_or_variant = law_type:law_homesteading
+				has_law_or_variant = law_type:law_commercialized_agriculture
+			}
+			custom_tooltip = { text = je_lus_consolidation_voting_allowed_tt NOT = { lus_consolidation_disallowed_voting = yes } }
+			custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = lus_doctrine_success
+				trigger_event = { id = lus_consolidation.4 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { custom_tooltip = { text = je_lus_consolidation_failed_tt has_variable = lus_consolidation_failed } }
+	}
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_lus_forest_bayonets = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	immediate = { set_variable = { name = lus_bayonets_active value = yes } }
+	on_monthly_pulse = { effect = { } }
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { always = yes }
+		effect = { remove_variable = lus_bayonets_active }
+	}
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

@@ -1025,7 +1025,7 @@
 				size = 2344
 			}
 		}
-		region_state:QUE = {
+		region_state:DC1 = {
 			create_pop = {
 				culture = athabaskan
 				religion = animist
@@ -1062,7 +1062,7 @@
 				size = 11
 			}
 		}
-		region_state:X31 = {
+		region_state:DC1 = {
 			create_pop = {
 				culture = algonquian
 				religion = animist
@@ -10666,7 +10666,7 @@
 				size = 4941
 			}
 		}
-		region_state:QUE = {
+		region_state:UTE = {
 			create_pop = {
 				culture = caddoan
 				religion = animist
@@ -10705,7 +10705,7 @@
 				size = 16000
 			}
 		}
-		region_state:X93 = {
+		region_state:UTE = {
 			create_pop = {
 				culture = navajo
 				religion = animist
@@ -19798,7 +19798,7 @@
 		}
 	}
 	s:STATE_IDAHO = {
-		region_state:CAL = {
+		region_state:N06 = {
 			create_pop = {
 				culture = penutian
 				religion = animist
@@ -19913,7 +19913,7 @@
 				size = 10526
 			}
 		}
-		region_state:X31 = {
+		region_state:N06 = {
 			create_pop = {
 				culture = salish
 				religion = animist
@@ -30530,7 +30530,7 @@
 				size = 12409
 			}
 		}
-		region_state:NEN = {
+		region_state:QUE = {
 			create_pop = {
 				culture = muskogean
 				religion = animist
@@ -42929,7 +42929,7 @@
 				size = 13854
 			}
 		}
-		region_state:QUE = {
+		region_state:IRC = {
 			create_pop = {
 				culture = cree
 				religion = animist
@@ -51219,7 +51219,7 @@
 		}
 	}
 	s:STATE_UTAH = {
-		region_state:CAL = {
+		region_state:UTE = {
 			create_pop = {
 				culture = paiute
 				religion = animist
@@ -51262,7 +51262,7 @@
 				size = 41071
 			}
 		}
-		region_state:X93 = {
+		region_state:UTE = {
 			create_pop = {
 				culture = navajo
 				religion = animist
@@ -54428,7 +54428,7 @@
 				size = 25961
 			}
 		}
-		region_state:QUE = {
+		region_state:NEN = {
 			create_pop = {
 				culture = algonquian
 				religion = animist

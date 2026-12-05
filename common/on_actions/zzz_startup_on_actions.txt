@@ -75,6 +75,9 @@ on_game_started_after_lobby = {
 		converter_game_started_after_lobby
 		converter_event_error_fix
 	}
+	effect = {
+		converter_custom_ig_names_effect = yes
+	}
 }
 
 converter_game_started_after_lobby = {

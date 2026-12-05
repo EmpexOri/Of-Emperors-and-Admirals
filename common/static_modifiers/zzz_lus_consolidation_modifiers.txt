@@ -1,0 +1,55 @@
+lus_pennant_success_mod = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	interest_group_approval_add = 2
+}
+
+lus_pennant_military_unrest = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	state_radicals_from_political_movements_mult = 0.15
+	country_military_goods_cost_mult = 0.05
+}
+
+lus_ascendancy_size_buff = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_estate_positive.dds
+	interest_group_pop_attraction_mult = 0.15
+}
+
+lus_colonial_stability = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
+	state_radicals_from_political_movements_mult = -0.10
+}
+
+lus_industrialist_marginalization = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_trade_negative.dds
+	interest_group_approval_add = -2
+}
+
+lus_doctrine_enshrined = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_legitimacy_headofstate_add = 5
+}
+
+lus_doctrine_traditionalist_leaders = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	interest_group_ideology_traditionalist_leader_chance_mult = 0.10
+}
+
+lus_privilege_lord_regent = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	interest_group_ig_landowners_pol_str_mult = 0.10
+	state_aristocrats_investment_pool_efficiency_mult = 0.10
+}
+
+lus_privilege_tax_correction = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	state_upper_strata_standard_of_living_add = 0.5
+	state_lower_strata_standard_of_living_add = -0.5
+}
+
+lus_privilege_royal_religious_rights = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_aristocrats_pol_str_mult = 0.05
+	country_clergymen_pol_str_mult = 0.05
+	country_aristocrats_voting_power_add = 5
+	country_clergymen_voting_power_add = 5
+}

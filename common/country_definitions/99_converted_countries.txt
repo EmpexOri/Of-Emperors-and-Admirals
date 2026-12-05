@@ -6689,7 +6689,7 @@ REPLACE_OR_CREATE:NEJ ?= {
 }
 
 REPLACE_OR_CREATE:NEN ?= {
-	color = { 56 150 61 }
+	color = { 52 224 149 }
 	country_type = colonial
 	tier = principality
 	cultures = { neo-usa_north_colony-dynamic-irish-culture-num1 }
@@ -7795,7 +7795,7 @@ REPLACE_OR_CREATE:QIA ?= {
 }
 
 REPLACE_OR_CREATE:QUE ?= {
-	color = { 23 124 22 }
+	color = { 21 173 32 }
 	country_type = colonial
 	tier = principality
 	cultures = { neo-canada_colony-dynamic-irish-culture-num1 }

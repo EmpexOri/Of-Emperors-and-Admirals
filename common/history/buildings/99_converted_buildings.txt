@@ -2022,7 +2022,7 @@
 		}
 	}
 	s:STATE_ALBERTA = {
-		region_state:X31 = {
+		region_state:DC1 = {
 			create_building = {
 				building = "building_materials_works"
 				add_ownership = {
@@ -11048,7 +11048,7 @@
 		}
 	}
 	s:STATE_ALBERTA = {
-		region_state:QUE = {
+		region_state:DC1 = {
 			
 			create_building = {
 				building = "building_barrack"
@@ -11062,7 +11062,7 @@
 				activate_production_methods = { "pm_samurai_training" }
 			}
 		}
-		region_state:X31 = {
+		region_state:DC1 = {
 			create_building = {
 				building = "building_wheat_farm"
 				add_ownership = {
@@ -20998,7 +20998,7 @@
 		}
 	}
 	s:STATE_COLORADO = {
-		region_state:QUE = {
+		region_state:UTE = {
 			
 			create_building = {
 				building = "building_maize_farm"
@@ -21014,7 +21014,7 @@
 				activate_production_methods = { "pm_citrus_orchards" }
 			}
 		}
-		region_state:X93 = {
+		region_state:UTE = {
 			
 			create_building = {
 				building = "building_livestock_ranch"
@@ -31101,7 +31101,7 @@
 		}
 	}
 	s:STATE_IDAHO = {
-		region_state:CAL = {
+		region_state:N06 = {
 			create_building = {
 				building = "building_wheat_farm"
 				add_ownership = {
@@ -31129,7 +31129,7 @@
 				activate_production_methods = { }
 			}
 		}
-		region_state:X31 = {
+		region_state:N06 = {
 			
 			create_building = {
 				building = "building_barrack"
@@ -40769,7 +40769,7 @@
 		}
 	}
 	s:STATE_MISSOURI = {
-		region_state:NEN = {
+		region_state:QUE = {
 			
 		}
 		region_state:QUE = {
@@ -50678,7 +50678,7 @@
 		}
 	}
 	s:STATE_SASKATCHEWAN = {
-		region_state:QUE = {
+		region_state:IRC = {
 			
 			create_building = {
 				building = "building_barrack"
@@ -58804,7 +58804,7 @@
 		}
 	}
 	s:STATE_UTAH = {
-		region_state:CAL = {
+		region_state:UTE = {
 			create_building = {
 				building = "building_logging_camp"
 				add_ownership = {
@@ -62220,7 +62220,7 @@
 				activate_production_methods = { "pm_saw_mills" }
 			}
 		}
-		region_state:QUE = {
+		region_state:NEN = {
 			create_building = {
 				building = "building_trade_center"
 				add_ownership = {

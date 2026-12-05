@@ -93,6 +93,7 @@ lus_succession_crisis.3 = {
 		}
 		set_heir = scope:lus_new_heir
 		lus_release_lacerda = yes
+		trigger_event = { id = lus_consolidation.0 days = 45 popup = yes }
 	}
 
 	option = {

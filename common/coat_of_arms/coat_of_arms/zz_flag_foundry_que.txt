@@ -1,0 +1,159 @@
+﻿QUE_colony = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.004 0.545 0.004 }
+	color2 = rgb { 0.902 0.902 0.902 }
+	color3 = rgb { 0.851 0.663 0.145 }
+
+	colored_emblem = {
+		texture = "ce_cross_england.dds"
+		color1 = rgb { 0.902 0.902 0.902 }
+		color2 = rgb { 0.902 0.902 0.902 }
+		color3 = rgb { 1.000 1.000 1.000 }
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_fleur_quebec.dds"
+		color1 = rgb { 0.902 0.902 0.902 }
+		color2 = rgb { 0.902 0.902 0.902 }
+		color3 = rgb { 1.000 1.000 1.000 }
+		instance = { position = { 0.2168 0.1992 } scale = { 0.3333 0.3333 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_fleur_quebec.dds"
+		color1 = rgb { 0.902 0.902 0.902 }
+		color2 = rgb { 0.902 0.902 0.902 }
+		color3 = rgb { 1.000 1.000 1.000 }
+		instance = { position = { 0.7832 0.1992 } scale = { 0.3333 0.3333 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_fleur_quebec.dds"
+		color1 = rgb { 0.902 0.902 0.902 }
+		color2 = rgb { 0.902 0.902 0.902 }
+		color3 = rgb { 1.000 1.000 1.000 }
+		instance = { position = { 0.7832 0.8008 } scale = { 0.3333 0.3333 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_fleur_quebec.dds"
+		color1 = rgb { 0.902 0.902 0.902 }
+		color2 = rgb { 0.902 0.902 0.902 }
+		color3 = rgb { 1.000 1.000 1.000 }
+		instance = { position = { 0.2168 0.8008 } scale = { 0.3333 0.3333 } }
+	}
+}
+
+QUE_dictatorship = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.004 0.545 0.004 }
+	color2 = rgb { 0.902 0.902 0.902 }
+	color3 = rgb { 0.851 0.663 0.145 }
+
+	textured_emblem = {
+		texture = "ff_QUE_added_1ddfo3xiqkbzl.tga"
+		instance = { position = { 0.675 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_copy_tuj9yk1hnsli8.tga"
+		instance = { position = { 0.335 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_added_fxc5d91sqfisr.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.55 0.55 } }
+	}
+}
+
+QUE_nationalist = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.004 0.545 0.004 }
+	color2 = rgb { 0.902 0.902 0.902 }
+	color3 = rgb { 0.851 0.663 0.145 }
+
+	textured_emblem = {
+		texture = "QUE_111_111.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "QUE_222_222.tga"
+		instance = { position = { 0.675 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "QUE_333_333.tga"
+		instance = { position = { 0.335 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "QUE_444_444.tga"
+		instance = { position = { 0.5 0.47 } scale = { 0.45 0.45 } }
+	}
+}
+
+QUE_council = {
+	pattern = "pattern_border_of_2.dds"
+	color1 = rgb { 0.847 0.024 0.129 }
+	color2 = rgb { 0.059 0.098 0.302 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_QUE_council_added_ofm91bj0vhz.tga"
+		instance = { position = { 0.25 0.15 } scale = { 0.25 0.25 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_council_copy_i1ed7u9vdymy.tga"
+		instance = { position = { 0.75 0.15 } scale = { 0.25 0.25 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_council_copy_wnbww316szr72.tga"
+		instance = { position = { 0.5 0.15 } scale = { 0.25 0.25 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_council_copy_666kem9c2ipx.tga"
+		instance = { position = { 0.5 0.85 } scale = { 0.25 0.25 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_council_copy_1txvsmmho2yn.tga"
+		instance = { position = { 0.75 0.85 } scale = { 0.25 0.25 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_council_copy_1bfge1a1m0rjb.tga"
+		instance = { position = { 0.25 0.85 } scale = { 0.25 0.25 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_council_added_1fxqcv61rvnu22.tga"
+		instance = { position = { 0.4978 0.5 } scale = { 1 0.45 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_council_added_l62mbhhecf1p.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.45 0.65 } }
+	}
+}
+
+QUE_republic = {
+	pattern = "pattern_border_of_2_vertical.dds"
+	color1 = rgb { 0.059 0.098 0.302 }
+	color2 = rgb { 0.847 0.024 0.129 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_QUE_republic_added_v1yttx1cgloaq.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.75 0.75 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_QUE_republic_added_mm7g4jh7bckp.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.75 0.75 } }
+	}
+}
