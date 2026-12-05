@@ -4020,8 +4020,6 @@
 				religion = jewish
 				size = 172
 			}
-		}
-		region_state:MAZ = {
 			create_pop = {
 				culture = mazanderani
 				religion = orthodox
@@ -4042,8 +4040,6 @@
 				religion = jewish
 				size = 661
 			}
-		}
-		region_state:RUS = {
 			create_pop = {
 				culture = georgian
 				religion = sunni
@@ -20844,6 +20840,7 @@
 				culture = mazanderani
 				religion = sunni
 				size = 200541
+				pop_type = slaves
 			}
 			create_pop = {
 				culture = mazanderani
@@ -21086,6 +21083,12 @@
 				culture = luri
 				religion = sunni
 				size = 38906
+			}
+			create_pop = {
+				culture = mazanderani
+				religion = sunni
+				size = 15541
+				pop_type = slaves
 			}
 			create_pop = {
 				culture = sephardic
@@ -23431,6 +23434,12 @@
 				size = 15358
 			}
 			create_pop = {
+				culture = mazanderani
+				religion = sunni
+				size = 12541
+				pop_type = slaves
+			}
+			create_pop = {
 				culture = sephardic
 				religion = jewish
 				size = 200
@@ -23648,6 +23657,7 @@
 				culture = persian
 				religion = hindu
 				size = 35608
+				pop_type = slaves
 			}
 			create_pop = {
 				culture = persian
@@ -43672,6 +43682,12 @@
 				culture = persian
 				religion = sunni
 				size = 6048
+			}
+			create_pop = {
+				culture = mazanderani
+				religion = sunni
+				size = 20541
+				pop_type = slaves
 			}
 			create_pop = {
 				culture = persian

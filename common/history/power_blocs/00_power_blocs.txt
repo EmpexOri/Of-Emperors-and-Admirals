@@ -41,8 +41,8 @@
 			map_color = rgb{ 92 179 255 }
 
 			founding_date = 1725.3.7
-			identity = identity_cultural
-			principle = principle_freedom_of_movement_1
+			identity = identity_ideological
+			principle = principle_ideological_truth_1
 
 			# subjects are automatically part of the bloc
 		}

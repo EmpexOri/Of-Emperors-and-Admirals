@@ -1,4 +1,4 @@
-﻿BUILDINGS = {
+BUILDINGS = {
 	# 95_economic_rebalance.txt
 	s:STATE_ABU_DHABI = {
 		region_state:V20 = {
@@ -2399,6 +2399,14 @@
 						region = STATE_BALUCHISTAN
 					}
 				}
+				add_ownership = {
+					building = {
+						type = building_materials_works
+						country = c:PER
+						levels = 1
+						region = STATE_BALUCHISTAN
+					}
+				}
 				reserves = 1
 				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_masonry_idle_building_materials_works" "pm_automation_disabled" }
 			}
@@ -3699,6 +3707,14 @@
 						region = STATE_FARS
 					}
 				}
+				add_ownership = {
+					building = {
+						type = building_materials_works
+						country = c:PER
+						levels = 1
+						region = STATE_FARS
+					}
+				}
 				reserves = 1
 				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_masonry_idle_building_materials_works" "pm_automation_disabled" }
 			}
@@ -4692,6 +4708,14 @@
 						region = STATE_IRAKAJEMI
 					}
 				}
+				add_ownership = {
+					building = {
+						type = building_materials_works
+						country = c:PER
+						levels = 1
+						region = STATE_IRAKAJEMI
+					}
+				}
 				reserves = 1
 				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_masonry_idle_building_materials_works" "pm_automation_disabled" }
 			}
@@ -4705,7 +4729,7 @@
 					building = {
 						type = building_materials_works
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_ISFAHAN
 					}
 				}
@@ -4888,6 +4912,14 @@
 						region = STATE_KANDAHAR
 					}
 				}
+				add_ownership = {
+					building = {
+						type = building_materials_works
+						country = c:PER
+						levels = 1
+						region = STATE_KANDAHAR
+					}
+				}
 				reserves = 1
 				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_masonry_idle_building_materials_works" "pm_automation_disabled" }
 			}
@@ -5012,7 +5044,7 @@
 					building = {
 						type = building_quarry
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_KHORASAN
 					}
 				}
@@ -5578,6 +5610,14 @@
 					building = {
 						type = building_materials_works
 						country = c:MAZ
+						levels = 1
+						region = STATE_MAZANDARAN
+					}
+				}
+				add_ownership = {
+					building = {
+						type = building_materials_works
+						country = c:PER
 						levels = 1
 						region = STATE_MAZANDARAN
 					}
@@ -13963,7 +14003,6 @@
 	}
 	s:STATE_AZERBAIJAN = {
 		region_state:EGY = {
-			
 			create_building = {
 				building = "building_vineyard"
 				add_ownership = {
@@ -13990,13 +14029,11 @@
 				reserves = 1
 				activate_production_methods = { }
 			}
-		}
-		region_state:MAZ = {
 			create_building = {
 				building = "building_naval_administration"
 				add_ownership = {
 					country = {
-						country = c:MAZ
+						country = c:EGY
 						levels = 1
 					}
 				}
@@ -14007,20 +14044,19 @@
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:MAZ
+						country = c:EGY
 						levels = 1
 					}
 				}
 				reserves = 1
 				activate_production_methods = { "pm_samurai_training" }
 			}
-			
 			create_building = {
 				building = "building_rice_farm"
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:MAZ
+						country = c:EGY
 						levels = 1
 						region = STATE_AZERBAIJAN
 					}
@@ -14028,14 +14064,12 @@
 				reserves = 1
 				activate_production_methods = { }
 			}
-		}
-		region_state:RUS = {
 			create_building = {
 				building = "building_tea_plantation"
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:RUS
+						country = c:EGY
 						levels = 2
 						region = STATE_AZERBAIJAN
 					}
@@ -14048,7 +14082,7 @@
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:RUS
+						country = c:EGY
 						levels = 1
 						region = STATE_AZERBAIJAN
 					}
@@ -14061,7 +14095,7 @@
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:RUS
+						country = c:EGY
 						levels = 2
 						region = STATE_AZERBAIJAN
 					}
@@ -14074,7 +14108,7 @@
 				add_ownership = {
 					building = {
 						type = building_lead_mine
-						country = c:RUS
+						country = c:EGY
 						levels = 1
 						region = STATE_AZERBAIJAN
 					}
@@ -14782,7 +14816,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_BALKH
 					}
 				}
@@ -14795,7 +14829,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 2
+						levels = 4
 						region = STATE_BALKH
 					}
 				}
@@ -19485,7 +19519,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_CENTRAL_HIGHLANDS
 					}
 				}
@@ -19498,7 +19532,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 3
+						levels = 6
 						region = STATE_CENTRAL_HIGHLANDS
 					}
 				}
@@ -29427,7 +29461,7 @@
 				add_ownership = {
 					country = {
 						country = c:PER
-						levels = 2
+						levels = 4
 					}
 				}
 				reserves = 1
@@ -29439,7 +29473,7 @@
 					building = {
 						type = building_paper_mill
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_HERAT
 					}
 				}
@@ -31749,7 +31783,7 @@
 				add_ownership = {
 					country = {
 						country = c:LUR
-						levels = 1
+						levels = 9
 					}
 				}		
 				reserves = 1
@@ -31760,7 +31794,7 @@
 				add_ownership = {
 					country = {
 						country = c:LUR
-						levels = 3
+						levels = 6
 					}
 				}
 				reserves = 1
@@ -31774,7 +31808,7 @@
 				add_ownership = {
 					country = {
 						country = c:PER
-						levels = 5
+						levels = 10
 					}
 				}
 				reserves = 1
@@ -31786,7 +31820,7 @@
 					building = {
 						type = building_coal_mine
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_IRAKAJEMI
 					}
 				}
@@ -31794,12 +31828,31 @@
 				activate_production_methods = { "pm_picks_and_shovels_building_coal_mine" }
 			}
 			create_building = {
+				building = "building_paper_mill"
+				add_ownership = {
+					building = {
+						type = building_paper_mill
+						country = c:PER
+						levels = 2
+						region = STATE_IRAKAJEMI
+					}
+				}
+				add_ownership = {
+					country = {
+						country = c:PER
+						levels = 4
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_pulp_pressing" }
+			}
+			create_building = {
 				building = "building_livestock_ranch"
 				add_ownership = {
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 2
+						levels = 8
 						region = STATE_IRAKAJEMI
 					}
 				}
@@ -31812,7 +31865,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 5
+						levels = 10
 						region = STATE_IRAKAJEMI
 					}
 				}
@@ -31926,7 +31979,7 @@
 				add_ownership = {
 					country = {
 						country = c:PER
-						levels = 2
+						levels = 4
 					}
 				}
 				reserves = 1
@@ -31938,7 +31991,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 2
+						levels = 4
 						region = STATE_ISFAHAN
 					}
 				}
@@ -31950,7 +32003,7 @@
 				add_ownership = {
 					country = {
 						country = c:PER
-						levels = 2
+						levels = 4
 					}
 				}
 				reserves = 1
@@ -31962,7 +32015,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 2
+						levels = 4
 						region = STATE_ISFAHAN
 					}
 				}
@@ -34071,7 +34124,7 @@
 					building = {
 						type = building_paper_mill
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_KERMAN
 					}
 				}
@@ -34084,7 +34137,7 @@
 					building = {
 						type = building_textile_mill
 						country = c:PER
-						levels = 1
+						levels = 4
 						region = STATE_KERMAN
 					}
 				}
@@ -34092,12 +34145,35 @@
 				activate_production_methods = { }
 			}
 			create_building = {
+				building = "building_tooling_workshop"
+				add_ownership = {
+					country = {
+						country = c:PER
+						levels = 2
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_crude_tools" }
+			}
+			create_building = {
+				building = "building_textile_mill"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:PER
+						levels = 4
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_handsewn_clothes" "pm_no_luxury_clothes" "pm_traditional_looms" }
+			}
+			create_building = {
 				building = "building_tobacco_plantation"
 				add_ownership = {
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 10
 						region = STATE_KHORASAN
 					}
 				}
@@ -34110,7 +34186,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 2
+						levels = 4
 						region = STATE_KHORASAN
 					}
 				}
@@ -34256,7 +34332,7 @@
 				add_ownership = {
 					country = {
 						country = c:PER
-						levels = 1
+						levels = 2
 					}
 				}
 				reserves = 1
@@ -34269,7 +34345,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_KHORASAN
 					}
 				}
@@ -34277,7 +34353,7 @@
 					building = {
 						type = building_logging_camp
 						country = c:PER
-						levels = 1
+						levels = 6
 						region = STATE_KHORASAN
 					}
 				}
@@ -34285,7 +34361,7 @@
 					building = {
 						type = building_logging_camp
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_KHORASAN
 					}
 				}
@@ -34298,7 +34374,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_KHORASAN
 					}
 				}
@@ -34311,7 +34387,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 2
+						levels = 4
 						region = STATE_KHORASAN
 					}
 				}
@@ -34324,7 +34400,7 @@
 					building = {
 						type = building_glassworks
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_KHORASAN
 					}
 				}
@@ -35920,7 +35996,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 6
 						region = STATE_LARISTAN
 					}
 				}
@@ -35933,7 +36009,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 3
+						levels = 6
 						region = STATE_LARISTAN
 					}
 				}
@@ -35941,11 +36017,24 @@
 				activate_production_methods = { }
 			}
 			create_building = {
+				building = "building_fishing_wharf"
+				add_ownership = {
+					building = {
+						type = building_fishing_wharf
+						country = c:PER
+						levels = 2
+						region = STATE_LARISTAN
+					}
+				}
+				reserves = 2
+				activate_production_methods = { }
+			}
+			create_building = {
 				building = "building_port"
 				add_ownership = {
 					country = {
 						country = c:PER
-						levels = 1
+						levels = 2
 					}
 				}
 				reserves = 1
@@ -39903,7 +39992,7 @@
 				add_ownership = {
 					country = {
 						country = c:PER
-						levels = 3
+						levels = 6
 					}
 				}
 				reserves = 1
@@ -39915,7 +40004,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_MERZ
 					}
 				}
@@ -51229,7 +51318,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_SEMNAN
 					}
 				}
@@ -51242,7 +51331,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_SEMNAN
 					}
 				}
@@ -52536,7 +52625,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_SISTAN
 					}
 				}
@@ -52549,7 +52638,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 2
+						levels = 4
 						region = STATE_SISTAN
 					}
 				}
@@ -52562,7 +52651,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_SISTAN
 					}
 				}
@@ -52574,7 +52663,7 @@
 				add_ownership = {
 					country = {
 						country = c:PER
-						levels = 1
+						levels = 2
 					}
 				}
 				reserves = 1
@@ -57387,7 +57476,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_TURKMENIA
 					}
 				}
@@ -58893,7 +58982,7 @@
 					building = {
 						type = building_manor_house
 						country = c:PER
-						levels = 1
+						levels = 2
 						region = STATE_UZBEKIA
 					}
 				}

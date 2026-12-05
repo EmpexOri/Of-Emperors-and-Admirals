@@ -5235,7 +5235,7 @@
 		activate_law = law_type:law_moderate_consumption_tax
 		activate_law = law_type:law_disorganized_planning
 		activate_law = law_type:law_ad_hoc_administration
-		activate_law = law_type:law_internal_colonization
+		activate_law = law_type:law_frontier_colonization
 		activate_law = law_type:law_serfdom
 		activate_law = law_type:law_debt_slavery
 		activate_law = law_type:law_peonage

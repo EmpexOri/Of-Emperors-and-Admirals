@@ -11268,7 +11268,7 @@ REPLACE_OR_CREATE:LUS ?= {
 
 REPLACE_OR_CREATE:W98 ?= {
 	color = { 102 99 95 }
-	country_type = unrecognized
+	country_type = decentralized
 	tier = principality
 	cultures = { berber }
 	religion = sunni

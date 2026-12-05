@@ -714,18 +714,8 @@
 	s:STATE_AZERBAIJAN = {
 		create_state = {
 			country = c:EGY
-			owned_provinces = { xE7B07C }
-			state_type = unincorporated
-		}
-		create_state = {
-			country = c:MAZ
-			owned_provinces = { x007060 }
+			owned_provinces = { x007060 x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D x6EB08E xBFD159 xD77566 xE7B07C }
 			state_type = incorporated
-		}
-		create_state = {
-			country = c:RUS
-			owned_provinces = { x008FBF x0467D5 x0B74ED x0E8C3E x493F0B x69FE0D x6EB08E xBFD159 xD77566 }
-			state_type = unincorporated
 		}
 		add_homeland = cu:azerbaijani
 		add_homeland = cu:georgian
