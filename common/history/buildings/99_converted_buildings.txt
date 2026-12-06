@@ -545,7 +545,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
 			}
-		}
+					create_building = {
+				building = "building_silk_plantation"
+				level = 8
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:X40
+						levels = 8
+						region = STATE_GUANGDONG
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "default_building_silk_plantation" }
+			}
+}
 	}
 	s:STATE_GUJARAT = {
 		region_state:JUN = {
@@ -661,7 +675,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
 			}
-		}
+					create_building = {
+				building = "building_silk_plantation"
+				level = 8
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:X40
+						levels = 8
+						region = STATE_JIANGSU
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "default_building_silk_plantation" }
+			}
+}
 	}
 	s:STATE_KUBAN = {
 		region_state:RUS = {
@@ -676,7 +704,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
 			}
-		}
+			create_building = {
+				building = "building_tooling_workshop"
+				level = 2
+				add_ownership = {
+					building = {
+						type = building_tooling_workshop
+						country = c:RUS
+						levels = 2
+						region = STATE_KUBAN
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_pig_iron" }
+			}
+}
 	}
 	s:STATE_LANCASHIRE = {
 		region_state:ABA = {
@@ -1449,7 +1491,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
 			}
-		}
+					create_building = {
+				building = "building_silk_plantation"
+				level = 12
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:X40
+						levels = 12
+						region = STATE_SUZHOU
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "default_building_silk_plantation" }
+			}
+}
 	}
 	s:STATE_SVEALAND = {
 		region_state:SWE = {
@@ -1702,7 +1758,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_trade_center" "pm_trade_center_trade_quantity_normal" }
 			}
-		}
+					create_building = {
+				building = "building_silk_plantation"
+				level = 10
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:X40
+						levels = 10
+						region = STATE_ZHEJIANG
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "default_building_silk_plantation" }
+			}
+}
 	}
 	s:STATE_ZULIA = {
 		region_state:X36 = {
@@ -5004,7 +5074,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_clamp_fired_brick_building_materials_works" "pm_automation_disabled" }
 			}
-		}
+			create_building = {
+				building = "building_tooling_workshop"
+				level = 2
+				add_ownership = {
+					building = {
+						type = building_tooling_workshop
+						country = c:RUS
+						levels = 2
+						region = STATE_KHARKOV
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_pig_iron" }
+			}
+}
 	}
 	s:STATE_KHIVA = {
 		region_state:W46 = {
@@ -6001,7 +6085,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_canal_level_2" }
 			}
-		}
+					create_building = {
+				building = "building_silk_plantation"
+				level = 8
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:X40
+						levels = 8
+						region = STATE_NANJING
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "default_building_silk_plantation" }
+			}
+}
 	}
 	s:STATE_NEJD = {
 		region_state:ARA = {
@@ -6444,7 +6542,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_clamp_fired_brick_building_materials_works" "pm_automation_disabled" }
 			}
-		}
+			create_building = {
+				building = "building_tooling_workshop"
+				level = 2
+				add_ownership = {
+					building = {
+						type = building_tooling_workshop
+						country = c:RUS
+						levels = 2
+						region = STATE_NOVGOROD
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_pig_iron" }
+			}
+}
 	}
 	s:STATE_OLD_CASTILE = {
 		region_state:LUS = {
@@ -7696,7 +7808,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_clamp_fired_brick_building_materials_works" "pm_automation_disabled" }
 			}
-		}
+			create_building = {
+				building = "building_tooling_workshop"
+				level = 2
+				add_ownership = {
+					building = {
+						type = building_tooling_workshop
+						country = c:RUS
+						levels = 2
+						region = STATE_TAMBOV
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_pig_iron" }
+			}
+}
 	}
 	s:STATE_TENASSERIM = {
 		region_state:V44 = {
@@ -8122,7 +8248,21 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_clamp_fired_brick_building_materials_works" "pm_automation_disabled" }
 			}
-		}
+			create_building = {
+				building = "building_tooling_workshop"
+				level = 2
+				add_ownership = {
+					building = {
+						type = building_tooling_workshop
+						country = c:RUS
+						levels = 2
+						region = STATE_VITEBSK
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_pig_iron" }
+			}
+}
 	}
 	s:STATE_VYATKA = {
 		region_state:RUS = {
@@ -10956,6 +11096,7 @@ BUILDINGS = {
 		region_state:RUS = {
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -11664,6 +11805,7 @@ BUILDINGS = {
 		region_state:V15 = {
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -11685,6 +11827,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -12388,6 +12531,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_dye_plantation"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -12401,6 +12545,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -12414,6 +12559,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -13090,6 +13236,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -13103,6 +13250,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -13116,6 +13264,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -13129,6 +13278,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_food_industry"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -13364,6 +13514,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -15788,6 +15939,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -15801,6 +15953,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 8
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -15822,6 +15975,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_cotton_plantation"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -17538,6 +17692,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -17551,6 +17706,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -17669,6 +17825,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -17682,6 +17839,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 12
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -18342,6 +18500,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -18355,6 +18514,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -18407,6 +18567,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 8
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -18428,6 +18589,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_silk_plantation"
+				level = 20
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -20266,6 +20428,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -20279,6 +20442,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 12
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -20300,6 +20464,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -20313,6 +20478,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -20353,6 +20519,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -20508,6 +20675,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -20676,6 +20844,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_vineyard"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -20689,6 +20858,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 9
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -20833,6 +21003,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -20846,6 +21017,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -21418,6 +21590,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -21762,6 +21935,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -21775,6 +21949,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_furniture_manufactory"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_furniture_manufactory
@@ -22369,6 +22544,7 @@ BUILDINGS = {
 		region_state:X80 = {
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -22401,6 +22577,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 9
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -22570,6 +22747,7 @@ BUILDINGS = {
 			
 			create_building = {
 				building = "building_rice_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -22591,6 +22769,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_tea_plantation"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -22641,6 +22820,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -22654,6 +22834,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -23680,6 +23861,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -23693,6 +23875,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_food_industry"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -24445,6 +24628,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -25744,6 +25928,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -25757,6 +25942,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_tea_plantation"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -25770,6 +25956,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_cotton_plantation"
+				level = 10
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -26300,6 +26487,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -26313,6 +26501,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -26326,6 +26515,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_dye_plantation"
+				level = 10
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -26471,6 +26661,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -26484,6 +26675,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 11
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -26505,6 +26697,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -26518,6 +26711,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -26674,6 +26868,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_cotton_plantation"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -27567,6 +27762,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -27580,6 +27776,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_dye_plantation"
+				level = 8
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -27663,6 +27860,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_dye_plantation"
+				level = 10
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -27729,6 +27927,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 9
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -28118,6 +28317,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -28131,6 +28331,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -28144,6 +28345,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_opium_plantation"
+				level = 8
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -29393,6 +29595,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_silk_plantation"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -29406,6 +29609,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 9
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -29427,6 +29631,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -30203,6 +30408,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -30831,6 +31037,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -30844,6 +31051,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_cotton_plantation"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -30882,6 +31090,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -31450,6 +31659,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -31463,6 +31673,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -31484,6 +31695,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -31497,6 +31709,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_tooling_workshop"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_tooling_workshop
@@ -32502,6 +32715,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 8
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -32523,6 +32737,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -32597,6 +32812,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -32610,6 +32826,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -33031,6 +33248,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -33065,6 +33283,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -33093,6 +33312,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -33106,6 +33326,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -33914,6 +34135,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -33963,6 +34185,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -34214,6 +34437,7 @@ BUILDINGS = {
 			
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -34227,6 +34451,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 27
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -34248,6 +34473,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_furniture_manufactory"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -34499,6 +34725,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -34512,6 +34739,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_food_industry"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -35025,6 +35253,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 12
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -35046,6 +35275,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_food_industry"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -35088,6 +35318,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -35211,6 +35442,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 21
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -35953,6 +36185,7 @@ BUILDINGS = {
 			
 			create_building = {
 				building = "building_rice_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -35966,6 +36199,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -36702,6 +36936,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -40686,6 +40921,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -40699,6 +40935,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -40712,6 +40949,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -40976,6 +41214,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -40989,6 +41228,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -41002,6 +41242,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -41381,6 +41622,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 8
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -41402,6 +41644,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -42006,6 +42249,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -42019,6 +42263,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -42241,6 +42486,7 @@ BUILDINGS = {
 		region_state:RUS = {
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -43051,6 +43297,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -43091,6 +43338,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -43133,6 +43381,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -43146,6 +43395,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 14
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -43308,6 +43558,7 @@ BUILDINGS = {
 			
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -43428,6 +43679,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -43441,6 +43693,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -44296,6 +44549,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -44309,6 +44563,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -44335,6 +44590,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -44866,6 +45122,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -44879,6 +45136,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_food_industry"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -44892,6 +45150,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -44905,6 +45164,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -45036,6 +45296,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -46101,6 +46362,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 23
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -46122,6 +46384,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -46164,6 +46427,7 @@ BUILDINGS = {
 			
 			create_building = {
 				building = "building_rye_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -46192,6 +46456,7 @@ BUILDINGS = {
 		region_state:RUS = {
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -46233,6 +46498,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -46246,6 +46512,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -47121,6 +47388,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -48194,6 +48462,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -48207,6 +48476,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -48220,6 +48490,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -48233,6 +48504,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -48534,6 +48806,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -48602,6 +48875,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 11
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -49719,6 +49993,7 @@ BUILDINGS = {
 		region_state:RUS = {
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -49745,6 +50020,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 15
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -50025,6 +50301,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 15
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -50705,6 +50982,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -50726,6 +51004,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 23
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51628,6 +51907,7 @@ BUILDINGS = {
 
 			create_building = {
 				building = "building_silk_plantation"
+				level = 12
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51641,6 +51921,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 42
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51688,6 +51969,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51701,6 +51983,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51773,6 +52056,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51786,6 +52070,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51885,6 +52170,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51906,6 +52192,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51948,6 +52235,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_dye_plantation"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51961,6 +52249,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -51974,6 +52263,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 9
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52035,6 +52325,7 @@ BUILDINGS = {
 			
 			create_building = {
 				building = "building_cotton_plantation"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52048,6 +52339,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52061,6 +52353,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 9
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52182,6 +52475,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_opium_plantation"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52203,6 +52497,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_vineyard"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52216,6 +52511,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52940,6 +53236,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52953,6 +53250,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 11
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -52974,6 +53272,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -52985,6 +53284,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -52998,6 +53298,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_furniture_manufactory"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -53364,6 +53665,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -53377,6 +53679,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_tobacco_plantation"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -53390,6 +53693,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_silk_plantation"
+				level = 10
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -53490,6 +53794,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 15
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -53503,6 +53808,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_cotton_plantation"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -53516,6 +53822,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -54215,6 +54522,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -54567,6 +54875,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -54621,6 +54930,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -54634,6 +54944,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -55360,6 +55671,7 @@ BUILDINGS = {
 			
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -55373,6 +55685,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -55422,6 +55735,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 23
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -55443,6 +55757,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_furniture_manufactory"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -55456,6 +55771,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_food_industry"
+				level = 7
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -55577,6 +55893,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -55658,6 +55975,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 12
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -56132,6 +56450,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -56159,6 +56478,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_cotton_plantation"
+				level = 10
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -56550,6 +56870,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 8
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -57090,6 +57411,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -57676,6 +57998,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 14
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -57697,6 +58020,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -57710,6 +58034,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -57977,6 +58302,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -58534,6 +58860,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -58727,6 +59054,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -58923,6 +59251,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -59754,6 +60083,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -59767,6 +60097,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -59780,6 +60111,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_glassworks
@@ -59793,6 +60125,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_food_industry"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -59924,6 +60257,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 11
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -59945,6 +60279,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -60403,6 +60738,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 5
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -60631,6 +60967,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_silk_plantation"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -60644,6 +60981,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -60657,6 +60995,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -61943,6 +62282,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -62542,6 +62882,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -62555,6 +62896,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -62625,6 +62967,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_cotton_plantation"
+				level = 12
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -62646,6 +62989,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 12
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -62803,6 +63147,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rye_farm"
+				level = 15
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -62824,6 +63169,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -62837,6 +63183,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_paper_mill"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -62863,6 +63210,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_glassworks"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_financial_district
@@ -63332,6 +63680,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_opium_plantation"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -63353,6 +63702,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_vineyard"
+				level = 4
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -63763,6 +64113,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 3
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -63776,6 +64127,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_rice_farm"
+				level = 8
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -63850,6 +64202,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_livestock_ranch"
+				level = 2
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -63863,6 +64216,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_wheat_farm"
+				level = 6
 				add_ownership = {
 					building = {
 						type = building_manor_house
@@ -64049,6 +64403,7 @@ BUILDINGS = {
 		region_state:RUS = {
 			create_building = {
 				building = "building_wheat_farm"
+				level = 27
 				add_ownership = { building = { type = building_manor_house country = c:RUS levels = 17 region = STATE_KHARKOV } }
 				reserves = 1
 			}
@@ -64060,6 +64415,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_food_industry"
+				level = 3
 				add_ownership = { building = { type = building_food_industry country = c:RUS levels = 2 region = STATE_KHARKOV } }
 				reserves = 1
 				activate_production_methods = { "pm_bakery" }

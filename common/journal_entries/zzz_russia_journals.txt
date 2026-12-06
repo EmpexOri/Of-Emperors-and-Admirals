@@ -1,5 +1,5 @@
 je_rus_new_century = {
-	icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+	icon = "gfx/interface/icons/event_icons/event_imperial_eagle.dds"
 	group = je_group_historical_content
 
 	activation_description = { always = yes }
@@ -17,95 +17,43 @@ je_rus_new_century = {
 		c:RUS ?= this
 	}
 
+	immediate = {
+		set_variable = rus_new_century_initialized
+		c:V19 = { save_scope_as = target_country_1 }
+		c:V48 = { save_scope_as = target_country_2 }
+		c:TUV = { save_scope_as = target_country_3 }
+		c:X85 = { save_scope_as = target_country_4 }
+		trigger_event = { id = rus_new_century.1 popup = yes }
+	}
+
 	outcome = {
 		header = je_standard_completion_header
 		effect_header = je_standard_on_completion_header
 		color = "gold_positive"
 		conclusion_desc = je_standard_completion_conclusion_desc
 		trigger = {
-			AND = {
-				OR = {
-					NOT = { exists = c:V19 }
-					c:V19 = { is_subject_of = ROOT }
-					has_state_in_state_region = STATE_PERM
-					any_subject_or_below = { has_state_in_state_region = STATE_PERM }
-					has_state_in_state_region = STATE_SURGUT
-					any_subject_or_below = { has_state_in_state_region = STATE_SURGUT }
-					has_state_in_state_region = STATE_TOBOLSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK }
-					has_state_in_state_region = STATE_TOMSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
-					has_state_in_state_region = STATE_URAL
-					any_subject_or_below = { has_state_in_state_region = STATE_URAL }
-				}
-				OR = {
-					NOT = { exists = c:V48 }
-					c:V48 = { is_subject_of = ROOT }
-					has_state_in_state_region = STATE_AKMOLINSK
-					any_subject_or_below = { has_state_in_state_region = STATE_AKMOLINSK }
-					has_state_in_state_region = STATE_AKTOBE
-					any_subject_or_below = { has_state_in_state_region = STATE_AKTOBE }
-					has_state_in_state_region = STATE_ASTRAKHAN
-					any_subject_or_below = { has_state_in_state_region = STATE_ASTRAKHAN }
-					has_state_in_state_region = STATE_CHELYABINSK
-					any_subject_or_below = { has_state_in_state_region = STATE_CHELYABINSK }
-					has_state_in_state_region = STATE_KAZAN
-					any_subject_or_below = { has_state_in_state_region = STATE_KAZAN }
-					has_state_in_state_region = STATE_SAMARA
-					any_subject_or_below = { has_state_in_state_region = STATE_SAMARA }
-					has_state_in_state_region = STATE_SEMIRECHE
-					any_subject_or_below = { has_state_in_state_region = STATE_SEMIRECHE }
-					has_state_in_state_region = STATE_SARATOV
-					any_subject_or_below = { has_state_in_state_region = STATE_SARATOV }
-					has_state_in_state_region = STATE_TOBOLSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK }
-					has_state_in_state_region = STATE_UFA
-					any_subject_or_below = { has_state_in_state_region = STATE_UFA }
-					has_state_in_state_region = STATE_URAL
-					any_subject_or_below = { has_state_in_state_region = STATE_URAL }
-					has_state_in_state_region = STATE_URALSK
-					any_subject_or_below = { has_state_in_state_region = STATE_URALSK }
-				}
-				OR = {
-					NOT = { exists = c:TUV }
-					c:TUV = { is_subject_of = ROOT }
-					has_state_in_state_region = STATE_SEMIRECHE
-					any_subject_or_below = { has_state_in_state_region = STATE_SEMIRECHE }
-					has_state_in_state_region = STATE_TOBOLSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK }
-					has_state_in_state_region = STATE_TOMSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
-				}
-				OR = {
-					NOT = { exists = c:X85 }
-					c:X85 = { is_subject_of = ROOT }
-					has_state_in_state_region = STATE_ALTAI
-					any_subject_or_below = { has_state_in_state_region = STATE_ALTAI }
-					has_state_in_state_region = STATE_IRKUTSK
-					any_subject_or_below = { has_state_in_state_region = STATE_IRKUTSK }
-					has_state_in_state_region = STATE_KRASNOYARSK
-					any_subject_or_below = { has_state_in_state_region = STATE_KRASNOYARSK }
-					has_state_in_state_region = STATE_TOMSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
-					has_state_in_state_region = STATE_UPPER_YENISEYSK
-					any_subject_or_below = { has_state_in_state_region = STATE_UPPER_YENISEYSK }
-				}
-			}
 			custom_tooltip = {
 				text = je_rus_new_century_v19_tt
 				OR = {
 					NOT = { exists = c:V19 }
 					c:V19 = { is_subject_of = ROOT }
-					has_state_in_state_region = STATE_PERM
-					any_subject_or_below = { has_state_in_state_region = STATE_PERM }
-					has_state_in_state_region = STATE_SURGUT
-					any_subject_or_below = { has_state_in_state_region = STATE_SURGUT }
-					has_state_in_state_region = STATE_TOBOLSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK }
-					has_state_in_state_region = STATE_TOMSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
-					has_state_in_state_region = STATE_URAL
-					any_subject_or_below = { has_state_in_state_region = STATE_URAL }
+					AND = {
+						exists = c:V19
+						c:V19 = {
+							NOT = {
+								any_scope_state = {
+									controller = {
+										NOT = {
+											OR = {
+												this = ROOT
+												is_subject_of = ROOT
+											}
+										}
+									}
+								}
+							}
+						}
+					}
 				}
 			}
 			custom_tooltip = {
@@ -113,30 +61,23 @@ je_rus_new_century = {
 				OR = {
 					NOT = { exists = c:V48 }
 					c:V48 = { is_subject_of = ROOT }
-					has_state_in_state_region = STATE_AKMOLINSK
-					any_subject_or_below = { has_state_in_state_region = STATE_AKMOLINSK }
-					has_state_in_state_region = STATE_AKTOBE
-					any_subject_or_below = { has_state_in_state_region = STATE_AKTOBE }
-					has_state_in_state_region = STATE_ASTRAKHAN
-					any_subject_or_below = { has_state_in_state_region = STATE_ASTRAKHAN }
-					has_state_in_state_region = STATE_CHELYABINSK
-					any_subject_or_below = { has_state_in_state_region = STATE_CHELYABINSK }
-					has_state_in_state_region = STATE_KAZAN
-					any_subject_or_below = { has_state_in_state_region = STATE_KAZAN }
-					has_state_in_state_region = STATE_SAMARA
-					any_subject_or_below = { has_state_in_state_region = STATE_SAMARA }
-					has_state_in_state_region = STATE_SEMIRECHE
-					any_subject_or_below = { has_state_in_state_region = STATE_SEMIRECHE }
-					has_state_in_state_region = STATE_SARATOV
-					any_subject_or_below = { has_state_in_state_region = STATE_SARATOV }
-					has_state_in_state_region = STATE_TOBOLSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK }
-					has_state_in_state_region = STATE_UFA
-					any_subject_or_below = { has_state_in_state_region = STATE_UFA }
-					has_state_in_state_region = STATE_URAL
-					any_subject_or_below = { has_state_in_state_region = STATE_URAL }
-					has_state_in_state_region = STATE_URALSK
-					any_subject_or_below = { has_state_in_state_region = STATE_URALSK }
+					AND = {
+						exists = c:V48
+						c:V48 = {
+							NOT = {
+								any_scope_state = {
+									controller = {
+										NOT = {
+											OR = {
+												this = ROOT
+												is_subject_of = ROOT
+											}
+										}
+									}
+								}
+							}
+						}
+					}
 				}
 			}
 			custom_tooltip = {
@@ -144,12 +85,23 @@ je_rus_new_century = {
 				OR = {
 					NOT = { exists = c:TUV }
 					c:TUV = { is_subject_of = ROOT }
-					has_state_in_state_region = STATE_SEMIRECHE
-					any_subject_or_below = { has_state_in_state_region = STATE_SEMIRECHE }
-					has_state_in_state_region = STATE_TOBOLSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOBOLSK }
-					has_state_in_state_region = STATE_TOMSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
+					AND = {
+						exists = c:TUV
+						c:TUV = {
+							NOT = {
+								any_scope_state = {
+									controller = {
+										NOT = {
+											OR = {
+												this = ROOT
+												is_subject_of = ROOT
+											}
+										}
+									}
+								}
+							}
+						}
+					}
 				}
 			}
 			custom_tooltip = {
@@ -157,16 +109,23 @@ je_rus_new_century = {
 				OR = {
 					NOT = { exists = c:X85 }
 					c:X85 = { is_subject_of = ROOT }
-					has_state_in_state_region = STATE_ALTAI
-					any_subject_or_below = { has_state_in_state_region = STATE_ALTAI }
-					has_state_in_state_region = STATE_IRKUTSK
-					any_subject_or_below = { has_state_in_state_region = STATE_IRKUTSK }
-					has_state_in_state_region = STATE_KRASNOYARSK
-					any_subject_or_below = { has_state_in_state_region = STATE_KRASNOYARSK }
-					has_state_in_state_region = STATE_TOMSK
-					any_subject_or_below = { has_state_in_state_region = STATE_TOMSK }
-					has_state_in_state_region = STATE_UPPER_YENISEYSK
-					any_subject_or_below = { has_state_in_state_region = STATE_UPPER_YENISEYSK }
+					AND = {
+						exists = c:X85
+						c:X85 = {
+							NOT = {
+								any_scope_state = {
+									controller = {
+										NOT = {
+											OR = {
+												this = ROOT
+												is_subject_of = ROOT
+											}
+										}
+									}
+								}
+							}
+						}
+					}
 				}
 			}
 		}

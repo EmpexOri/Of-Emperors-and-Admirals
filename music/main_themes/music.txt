@@ -1,0 +1,22 @@
+##### MAINTHEME - Of Emperors and Admirals
+##### Replaces the vanilla main theme; the main menu picks one of these at random.
+
+eaa_main_theme_1 = {
+	music = "file:/music/TheInevitable.ogg"
+	can_be_interrupted = yes
+}
+
+eaa_main_theme_2 = {
+	music = "file:/music/TheCityMustSurvive.ogg"
+	can_be_interrupted = yes
+}
+
+eaa_main_theme_3 = {
+	music = "file:/music/Anger.ogg"
+	can_be_interrupted = yes
+}
+
+eaa_main_theme_4 = {
+	music = "file:/music/NewLondonUltimatum.ogg"
+	can_be_interrupted = yes
+}

@@ -710,22 +710,6 @@
 			country = c:SLV
 			months = 122
 		}
-		create_bidirectional_truce = {
-			country = c:V18
-			months = 159
-		}
-		create_bidirectional_truce = {
-			country = c:V48
-			months = 122
-		}
-		create_bidirectional_truce = {
-			country = c:X36
-			months = 122
-		}
-		create_bidirectional_truce = {
-			country = c:X85
-			months = 52
-		}
 	}
 	c:SLV ?= {
 		create_bidirectional_truce = {

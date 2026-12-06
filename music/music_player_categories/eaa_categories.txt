@@ -1,0 +1,10 @@
+category = {
+	id = "mx_category_06"
+	name = "of_emperors_and_admirals"
+	tracks = {
+		"eaa_revolution_the_inevitable"
+		"eaa_revolution_the_city_must_survive"
+		"eaa_revolution_anger"
+		"eaa_revolution_new_london_ultimatum"
+	}
+}

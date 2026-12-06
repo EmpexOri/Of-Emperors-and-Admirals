@@ -9582,7 +9582,7 @@ REPLACE_OR_CREATE:TUS ?= {
 
 REPLACE_OR_CREATE:TUV ?= {
 	color = { 68 242 236 }
-	country_type = decentralized
+	country_type = unrecognized
 	tier = principality
 	cultures = { tuvan }
 	religion = sunni

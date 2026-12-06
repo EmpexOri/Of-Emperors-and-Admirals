@@ -422,15 +422,6 @@
 	c:V17 ?= {
 		add_liberty_desire = 33.155
 	}
-	c:V19 ?= {
-		create_diplomatic_pact = {
-			country = c:TUV
-			type = tributary
-		}
-	}
-	c:TUV ?= {
-		add_liberty_desire = -14.954
-	}
 	c:ABA ?= {
 		create_diplomatic_pact = {
 			country = c:QUE

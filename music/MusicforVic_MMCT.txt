@@ -1,0 +1,130 @@
+##### Of Emperors and Admirals - revolutionary mood tracks
+##### These tracks are eligible while the played country is in a revolution,
+##### in a revolution diplomatic play, in a civil war, or when a political
+##### movement has high radicalism, or when the country has more radicals
+##### than loyalists. Weight makes them far more likely during an actual
+##### revolution than during mere turbulence or restlessness.
+
+eaa_revolution_the_inevitable = {
+	music = "file:/music/TheInevitable.ogg"
+	name = eaa_music_the_inevitable
+	pause_factor = 25
+	mood = yes
+	can_be_interrupted = yes
+	prioritized_mood = yes
+	years = 1
+	weight = {
+		if = {
+			limit = { eaa_country_in_revolution = yes }
+			add = 200
+		}
+		else_if = {
+			limit = { eaa_country_turbulent = yes }
+			add = 50
+		}
+		else_if = {
+			limit = { eaa_country_restless = yes }
+			add = 15
+		}
+	}
+	is_valid = {
+		OR = {
+			eaa_country_in_revolution = yes
+			eaa_country_turbulent = yes
+			eaa_country_restless = yes
+		}
+	}
+}
+
+eaa_revolution_the_city_must_survive = {
+	music = "file:/music/TheCityMustSurvive.ogg"
+	name = eaa_music_the_city_must_survive
+	pause_factor = 25
+	mood = yes
+	can_be_interrupted = yes
+	prioritized_mood = yes
+	years = 1
+	weight = {
+		if = {
+			limit = { eaa_country_in_revolution = yes }
+			add = 200
+		}
+		else_if = {
+			limit = { eaa_country_turbulent = yes }
+			add = 50
+		}
+		else_if = {
+			limit = { eaa_country_restless = yes }
+			add = 15
+		}
+	}
+	is_valid = {
+		OR = {
+			eaa_country_in_revolution = yes
+			eaa_country_turbulent = yes
+			eaa_country_restless = yes
+		}
+	}
+}
+
+eaa_revolution_anger = {
+	music = "file:/music/Anger.ogg"
+	name = eaa_music_anger
+	pause_factor = 25
+	mood = yes
+	can_be_interrupted = yes
+	prioritized_mood = yes
+	years = 1
+	weight = {
+		if = {
+			limit = { eaa_country_in_revolution = yes }
+			add = 200
+		}
+		else_if = {
+			limit = { eaa_country_turbulent = yes }
+			add = 50
+		}
+		else_if = {
+			limit = { eaa_country_restless = yes }
+			add = 15
+		}
+	}
+	is_valid = {
+		OR = {
+			eaa_country_in_revolution = yes
+			eaa_country_turbulent = yes
+			eaa_country_restless = yes
+		}
+	}
+}
+
+eaa_revolution_new_london_ultimatum = {
+	music = "file:/music/NewLondonUltimatum.ogg"
+	name = eaa_music_new_london_ultimatum
+	pause_factor = 25
+	mood = yes
+	can_be_interrupted = yes
+	prioritized_mood = yes
+	years = 1
+	weight = {
+		if = {
+			limit = { eaa_country_in_revolution = yes }
+			add = 200
+		}
+		else_if = {
+			limit = { eaa_country_turbulent = yes }
+			add = 50
+		}
+		else_if = {
+			limit = { eaa_country_restless = yes }
+			add = 15
+		}
+	}
+	is_valid = {
+		OR = {
+			eaa_country_in_revolution = yes
+			eaa_country_turbulent = yes
+			eaa_country_restless = yes
+		}
+	}
+}
