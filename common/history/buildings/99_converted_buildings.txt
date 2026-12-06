@@ -20492,6 +20492,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 5
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -34487,6 +34488,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 9
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -34753,6 +34755,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 3
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -35464,6 +35467,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 6
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -41658,6 +41662,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 3
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -43430,6 +43435,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 5
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -46411,6 +46417,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 11
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -50323,6 +50330,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 3
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -55785,6 +55793,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 8
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -58048,6 +58057,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 3
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -60293,6 +60303,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 5
 				add_ownership = {
 					country = {
 						country = c:RUS
@@ -63224,6 +63235,7 @@ BUILDINGS = {
 			}
 			create_building = {
 				building = "building_government_administration"
+				level = 8
 				add_ownership = {
 					country = {
 						country = c:RUS

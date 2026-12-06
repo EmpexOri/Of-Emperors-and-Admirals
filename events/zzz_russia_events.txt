@@ -1,4 +1,4 @@
-namespace = rus_new_century
+﻿namespace = rus_new_century
 
 rus_new_century.1 = {
 	type = country_event

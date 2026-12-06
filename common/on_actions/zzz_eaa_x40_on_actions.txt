@@ -1,0 +1,14 @@
+﻿# Grants X40 the Twilight of an Old Empire journal at game start. The journal's
+# immediate block applies the dynastic twilight modifiers to X40 and its vassals.
+
+on_game_started_after_lobby = {
+	on_actions = { eaa_x40_twilight_on_action }
+}
+
+eaa_x40_twilight_on_action = {
+	effect = {
+		c:X40 = {
+			add_journal_entry = { type = je_eaa_x40_twilight }
+		}
+	}
+}

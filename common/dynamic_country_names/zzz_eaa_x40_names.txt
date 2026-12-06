@@ -1,0 +1,153 @@
+﻿# Renames tied to the Twilight of the Na Naxi dynasty. When the Mandate is
+# forfeit, Tiānhé becomes Tianlan; when a union prefecture is cast loose by the
+# collapse, it sheds its prefectural title.
+
+X40 = {
+	dynamic_country_name = {
+		name = eaa_x40_tianlan_name
+		adjective = eaa_x40_tianlan_name_adj
+		priority = 100
+		trigger = {
+			exists = c:X40
+			scope:actor ?= {
+				c:X40 ?= this
+				has_variable = eaa_x40_twilight_failed
+			}
+		}
+	}
+}
+
+W83 = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_xizang_name
+		adjective = eaa_x40_freed_xizang_name_adj
+		priority = 100
+		trigger = {
+			exists = c:W83
+			scope:actor ?= {
+				c:W83 ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}
+
+V15 = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_xia_name
+		adjective = eaa_x40_freed_xia_name_adj
+		priority = 100
+		trigger = {
+			exists = c:V15
+			scope:actor ?= {
+				c:V15 ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}
+
+X75 = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_qujing_name
+		adjective = eaa_x40_freed_qujing_name_adj
+		priority = 100
+		trigger = {
+			exists = c:X75
+			scope:actor ?= {
+				c:X75 ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}
+
+X80 = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_xisha_name
+		adjective = eaa_x40_freed_xisha_name_adj
+		priority = 100
+		trigger = {
+			exists = c:X80
+			scope:actor ?= {
+				c:X80 ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}
+
+X81 = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_gebi_name
+		adjective = eaa_x40_freed_gebi_name_adj
+		priority = 100
+		trigger = {
+			exists = c:X81
+			scope:actor ?= {
+				c:X81 ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}
+
+X82 = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_maoming_name
+		adjective = eaa_x40_freed_maoming_name_adj
+		priority = 100
+		trigger = {
+			exists = c:X82
+			scope:actor ?= {
+				c:X82 ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}
+
+X83 = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_tiansheng_name
+		adjective = eaa_x40_freed_tiansheng_name_adj
+		priority = 100
+		trigger = {
+			exists = c:X83
+			scope:actor ?= {
+				c:X83 ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}
+
+X84 = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_beihai_name
+		adjective = eaa_x40_freed_beihai_name_adj
+		priority = 100
+		trigger = {
+			exists = c:X84
+			scope:actor ?= {
+				c:X84 ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}
+
+HAP = {
+	dynamic_country_name = {
+		name = eaa_x40_freed_handan_name
+		adjective = eaa_x40_freed_handan_name_adj
+		priority = 100
+		trigger = {
+			exists = c:HAP
+			scope:actor ?= {
+				c:HAP ?= this
+				NOT = { is_subject_of = c:X40 }
+			}
+		}
+	}
+}

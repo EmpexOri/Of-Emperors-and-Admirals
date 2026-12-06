@@ -1,0 +1,383 @@
+﻿# The Twilight of the Na Naxi dynasty: a parent journal holding the shared
+# penalty, fed by three thematic journals (Economy, Administration, Army).
+# The parent's progress bar counts completed thematic journals (0 to 3).
+
+je_eaa_x40_twilight = {
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+	group = je_group_internal_affairs
+
+	activation_description = { always = yes }
+
+	is_shown_in_lobby = {
+		c:X40 ?= this
+	}
+
+	is_shown_when_inactive = {
+		c:X40 ?= this
+		NOT = { has_variable = eaa_x40_twilight_initialized }
+	}
+
+	possible = {
+		c:X40 ?= this
+	}
+
+	immediate = {
+		set_variable = eaa_x40_twilight_initialized
+		trigger_event = { id = eaa_x40.1 popup = yes }
+		add_journal_entry = { type = je_eaa_x40_twilight_economy }
+		add_journal_entry = { type = je_eaa_x40_twilight_administration }
+		add_journal_entry = { type = je_eaa_x40_twilight_army }
+		add_modifier = { name = eaa_x40_dynastic_twilight_country }
+		every_scope_state = {
+			add_modifier = { name = eaa_x40_dynastic_twilight_state }
+		}
+		every_country = {
+			limit = {
+				is_subject_of = c:X40
+				is_subject_type = subject_type_personal_union
+			}
+			add_modifier = { name = eaa_x40_dynastic_twilight_country }
+			every_scope_state = {
+				add_modifier = { name = eaa_x40_dynastic_twilight_state }
+			}
+		}
+	}
+
+	current_value = {
+		value = 0
+		if = {
+			limit = { has_variable = eaa_x40_twilight_economy_done }
+			add = 1
+		}
+		if = {
+			limit = { has_variable = eaa_x40_twilight_administration_done }
+			add = 1
+		}
+		if = {
+			limit = { has_variable = eaa_x40_twilight_army_done }
+			add = 1
+		}
+	}
+
+	goal_add_value = {
+		value = 3
+	}
+
+	progressbar = yes
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_eaa_x40_twilight_economy_done_tt
+				has_variable = eaa_x40_twilight_economy_done
+			}
+			custom_tooltip = {
+				text = je_eaa_x40_twilight_administration_done_tt
+				has_variable = eaa_x40_twilight_administration_done
+			}
+			custom_tooltip = {
+				text = je_eaa_x40_twilight_army_done_tt
+				has_variable = eaa_x40_twilight_army_done
+			}
+		}
+		effect = {
+			set_variable = eaa_x40_twilight_complete
+			trigger_event = { id = eaa_x40.3 popup = yes }
+			remove_modifier = eaa_x40_dynastic_twilight_country
+			every_scope_state = {
+				remove_modifier = eaa_x40_dynastic_twilight_state
+			}
+			every_country = {
+				limit = {
+					is_subject_of = c:X40
+					is_subject_type = subject_type_personal_union
+				}
+				remove_modifier = eaa_x40_dynastic_twilight_country
+				every_scope_state = {
+					remove_modifier = eaa_x40_dynastic_twilight_state
+				}
+			}
+		}
+	}
+
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+		effect = {
+			set_variable = eaa_x40_twilight_failed
+			trigger_event = { id = eaa_x40.2 popup = yes }
+			remove_modifier = eaa_x40_dynastic_twilight_country
+			every_scope_state = {
+				remove_modifier = eaa_x40_dynastic_twilight_state
+				remove_modifier = eaa_x40_twilight_economy_state
+				remove_modifier = eaa_x40_twilight_administration_state
+			}
+			remove_modifier = eaa_x40_twilight_army_country
+			every_country = {
+				limit = {
+					is_subject_of = c:X40
+					is_subject_type = subject_type_personal_union
+				}
+				make_independent = yes
+				remove_modifier = eaa_x40_dynastic_twilight_country
+				remove_modifier = eaa_x40_twilight_army_country
+				every_scope_state = {
+					remove_modifier = eaa_x40_dynastic_twilight_state
+					remove_modifier = eaa_x40_twilight_economy_state
+					remove_modifier = eaa_x40_twilight_administration_state
+				}
+			}
+			# The decay is not so easily cast off: the twilight returns,
+			# faded, for a generation.
+			add_modifier = { name = eaa_x40_dynastic_twilight_country days = 9125 }
+			every_scope_state = {
+				add_modifier = { name = eaa_x40_dynastic_twilight_state days = 9125 }
+			}
+		}
+	}
+
+	timeout = 5475
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+# Economy: cast off Serfdom and Traditionalism.
+je_eaa_x40_twilight_economy = {
+	icon = "gfx/interface/icons/event_icons/event_trade.dds"
+	group = je_group_internal_affairs
+
+	activation_description = { always = yes }
+
+	is_shown_in_lobby = {
+		c:X40 ?= this
+	}
+
+	is_shown_when_inactive = {
+		c:X40 ?= this
+		NOT = { has_variable = eaa_x40_twilight_economy_done }
+	}
+
+	possible = {
+		c:X40 ?= this
+	}
+
+	immediate = {
+		every_scope_state = {
+			add_modifier = { name = eaa_x40_twilight_economy_state }
+		}
+		every_country = {
+			limit = {
+				is_subject_of = c:X40
+				is_subject_type = subject_type_personal_union
+			}
+			every_scope_state = {
+				add_modifier = { name = eaa_x40_twilight_economy_state }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			NOT = { has_law_or_variant = law_type:law_serfdom }
+			NOT = { has_law_or_variant = law_type:law_traditionalism }
+		}
+		effect = {
+			set_variable = eaa_x40_twilight_economy_done
+			every_scope_state = {
+				remove_modifier = eaa_x40_twilight_economy_state
+			}
+			every_country = {
+				limit = {
+					is_subject_of = c:X40
+					is_subject_type = subject_type_personal_union
+				}
+				every_scope_state = {
+					remove_modifier = eaa_x40_twilight_economy_state
+				}
+			}
+		}
+	}
+
+
+	outcome = {
+		flags = { hidden invalid_outcome }
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			has_variable = eaa_x40_twilight_failed
+		}
+		effect = {
+			every_scope_state = {
+				remove_modifier = eaa_x40_twilight_economy_state
+			}
+			every_country = {
+				limit = {
+					is_subject_of = c:X40
+					is_subject_type = subject_type_personal_union
+				}
+				every_scope_state = {
+					remove_modifier = eaa_x40_twilight_economy_state
+				}
+			}
+		}
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+# Administration: a bureaucracy that is not in shortage, and no Traditionalism.
+je_eaa_x40_twilight_administration = {
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
+	group = je_group_internal_affairs
+
+	activation_description = { always = yes }
+
+	is_shown_in_lobby = {
+		c:X40 ?= this
+	}
+
+	is_shown_when_inactive = {
+		c:X40 ?= this
+		NOT = { has_variable = eaa_x40_twilight_administration_done }
+	}
+
+	possible = {
+		c:X40 ?= this
+	}
+
+	immediate = {
+		every_scope_state = {
+			add_modifier = { name = eaa_x40_twilight_administration_state }
+		}
+		every_country = {
+			limit = {
+				is_subject_of = c:X40
+				is_subject_type = subject_type_personal_union
+			}
+			every_scope_state = {
+				add_modifier = { name = eaa_x40_twilight_administration_state }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			bureaucracy >= 0
+			NOT = { has_law_or_variant = law_type:law_traditionalism }
+		}
+		effect = {
+			set_variable = eaa_x40_twilight_administration_done
+			every_scope_state = {
+				remove_modifier = eaa_x40_twilight_administration_state
+			}
+			every_country = {
+				limit = {
+					is_subject_of = c:X40
+					is_subject_type = subject_type_personal_union
+				}
+				every_scope_state = {
+					remove_modifier = eaa_x40_twilight_administration_state
+				}
+			}
+		}
+	}
+
+
+	outcome = {
+		flags = { hidden invalid_outcome }
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			has_variable = eaa_x40_twilight_failed
+		}
+		effect = {
+			every_scope_state = {
+				remove_modifier = eaa_x40_twilight_administration_state
+			}
+			every_country = {
+				limit = {
+					is_subject_of = c:X40
+					is_subject_type = subject_type_personal_union
+				}
+				every_scope_state = {
+					remove_modifier = eaa_x40_twilight_administration_state
+				}
+			}
+		}
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+# Army: cast off the Banner System and field at least 200 Barracks levels.
+je_eaa_x40_twilight_army = {
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	group = je_group_internal_affairs
+
+	activation_description = { always = yes }
+
+	is_shown_in_lobby = {
+		c:X40 ?= this
+	}
+
+	is_shown_when_inactive = {
+		c:X40 ?= this
+		NOT = { has_variable = eaa_x40_twilight_army_done }
+	}
+
+	possible = {
+		c:X40 ?= this
+	}
+
+	immediate = {
+		add_modifier = { name = eaa_x40_twilight_army_country }
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			NOT = { has_law_or_variant = law_type:law_banner_system }
+			army_size >= 200
+			AND = {
+				has_technology_researched = army_reserves
+				has_technology_researched = napoleonic_warfare
+			}
+		}
+		effect = {
+			set_variable = eaa_x40_twilight_army_done
+			remove_modifier = eaa_x40_twilight_army_country
+		}
+	}
+
+	outcome = {
+		flags = { hidden invalid_outcome }
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			has_variable = eaa_x40_twilight_failed
+		}
+		effect = {
+			remove_modifier = eaa_x40_twilight_army_country
+		}
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

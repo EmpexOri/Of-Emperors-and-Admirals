@@ -1,0 +1,46 @@
+﻿namespace = eaa_x40
+
+eaa_x40.1 = {
+	type = country_event
+	placement = ROOT
+	title = eaa_x40.1.t
+	desc = eaa_x40.1.d
+	flavor = eaa_x40.1.f
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+	event_image = { video = "asia_union_leader" }
+
+	option = {
+		name = eaa_x40.1.a
+		default_option = yes
+	}
+}
+
+eaa_x40.2 = {
+	type = country_event
+	placement = ROOT
+	title = eaa_x40.2.t
+	desc = eaa_x40.2.d
+	flavor = eaa_x40.2.f
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+	event_image = { video = "asia_union_leader" }
+
+	option = {
+		name = eaa_x40.2.a
+		default_option = yes
+	}
+}
+
+eaa_x40.3 = {
+	type = country_event
+	placement = ROOT
+	title = eaa_x40.3.t
+	desc = eaa_x40.3.d
+	flavor = eaa_x40.3.f
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
+	event_image = { video = "asia_union_leader" }
+
+	option = {
+		name = eaa_x40.3.a
+		default_option = yes
+	}
+}
