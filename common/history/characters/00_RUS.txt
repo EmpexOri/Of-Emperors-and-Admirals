@@ -21,6 +21,20 @@
 		}
 
 		create_character = {
+			first_name = "Aleksandr_RUS"
+			last_name = "Malvenkov_RUS"
+			birth_date = 1801.1.1
+			culture = cu:russian
+			religion = rel:orthodox
+			interest_group = ig_intellegensia
+			ig_leader = yes
+			ideology = ideology_land_reformer
+			on_created = {
+				set_variable = lus_lacerda_de_almeida
+			}
+		}
+
+		create_character = {
 			first_name = "Mefodiy_Osterman-Tolstoy"
 			is_general = yes
 			commander_rank = commander_rank_1
@@ -75,9 +89,10 @@
 			religion = rel:orthodox
 			interest_group = ig_landowners
 			ideology = ideology_slaver
+			ig_leader = yes
 			birth_date = 1818.6.23
 			traits = {
-				reserved 
+				cruel arrogant hedonist alcoholic
 			}
 		}
 
@@ -92,7 +107,7 @@
 			interest_group = ig_landowners
 			ideology = ideology_jingoist
 			traits = {
-				basic_colonial_administrator innovative 
+				basic_colonial_administrator innovative persistent
 			}
 			on_created = {
 				set_variable = is_married
