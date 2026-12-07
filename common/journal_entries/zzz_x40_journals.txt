@@ -155,10 +155,6 @@ je_eaa_x40_twilight_economy = {
 
 	activation_description = { always = yes }
 
-	is_shown_in_lobby = {
-		c:X40 ?= this
-	}
-
 	is_shown_when_inactive = {
 		c:X40 ?= this
 		NOT = { has_variable = eaa_x40_twilight_economy_done }
@@ -243,10 +239,6 @@ je_eaa_x40_twilight_administration = {
 
 	activation_description = { always = yes }
 
-	is_shown_in_lobby = {
-		c:X40 ?= this
-	}
-
 	is_shown_when_inactive = {
 		c:X40 ?= this
 		NOT = { has_variable = eaa_x40_twilight_administration_done }
@@ -330,10 +322,6 @@ je_eaa_x40_twilight_army = {
 	group = je_group_internal_affairs
 
 	activation_description = { always = yes }
-
-	is_shown_in_lobby = {
-		c:X40 ?= this
-	}
 
 	is_shown_when_inactive = {
 		c:X40 ?= this

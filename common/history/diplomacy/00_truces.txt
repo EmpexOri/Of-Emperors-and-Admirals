@@ -979,10 +979,6 @@
 			months = 52
 		}
 		create_bidirectional_truce = {
-			country = c:RUS
-			months = 122
-		}
-		create_bidirectional_truce = {
 			country = c:TRS
 			months = 52
 		}
@@ -1856,10 +1852,6 @@
 		}
 	}
 	c:X85 ?= {
-		create_bidirectional_truce = {
-			country = c:RUS
-			months = 52
-		}
 	}
 	c:X97 ?= {
 		create_bidirectional_truce = {

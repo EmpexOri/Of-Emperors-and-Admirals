@@ -1,4 +1,4 @@
-﻿namespace = rus_new_century
+namespace = rus_new_century
 
 rus_new_century.1 = {
 	type = country_event
@@ -10,9 +10,9 @@ rus_new_century.1 = {
 	event_image = { video = "ep2_intellectual_writer" }
 
 	immediate = {
-		ig:ig_landowners = {
+		ig:ig_armed_forces = {
 			leader = {
-				save_scope_as = landowners_leader
+				save_scope_as = army_leader
 			}
 		}
 		c:V19 = {
@@ -32,5 +32,369 @@ rus_new_century.1 = {
 	option = {
 		name = rus_new_century.1.a
 		default_option = yes
+		add_modifier = { name = rus_the_long_sleep days = 3650 }
+	}
+}
+
+rus_new_century.2 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.2.t
+	desc = rus_new_century.2.d
+	flavor = rus_new_century.2.f
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+	event_image = { video = "middleeast_courtroom_upheaval" }
+
+	option = {
+		name = rus_new_century.2.a
+		default_option = yes
+		remove_modifier = rus_the_long_sleep
+		add_journal_entry = { type = je_rus_long_shadow }
+	}
+}
+
+rus_new_century.3 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.3.t
+	desc = rus_new_century.3.d
+	flavor = rus_new_century.3.f
+	icon = "gfx/interface/icons/event_icons/event_imperial_eagle.dds"
+	event_image = { video = "europenorthamerica_london_center" }
+
+	option = {
+		name = rus_new_century.3.a
+		default_option = yes
+		add_journal_entry = { type = je_rus_thorn_of_riga }
+		add_modifier = { name = rus_eastern_incorporation days = 9125 }
+		remove_modifier = rus_the_long_sleep
+	}
+}
+
+# Riga has fallen: the grand new Kyvian Rus, and the problem of the heir.
+rus_new_century.4 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.4.t
+	desc = rus_new_century.4.d
+	flavor = rus_new_century.4.f
+	icon = "gfx/interface/icons/event_icons/event_imperial_eagle.dds"
+	event_image = { video = "europenorthamerica_london_center" }
+
+	immediate = {
+		ruler = {
+			save_scope_as = rus_emperor
+		}
+		ig:ig_landowners = {
+			leader = {
+				save_scope_as = rus_tsarevich
+			}
+		}
+	}
+
+	option = {
+		name = rus_new_century.4.a
+		default_option = yes
+		add_journal_entry = { type = je_rus_unworthy_heir }
+		add_journal_entry = { type = je_rus_riches_of_the_rus }
+	}
+}
+
+# The Tsarevich is broken. The Emperor must choose a new heir.
+rus_new_century.5 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.5.t
+	desc = rus_new_century.5.d
+	flavor = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { exists = scope:rus_tsarevich }
+				desc = rus_new_century.5.f
+			}
+			triggered_desc = {
+				desc = rus_new_century.5.f_fallback
+			}
+		}
+	}
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "europenorthamerica_london_center" }
+
+	immediate = {
+		ruler = {
+			save_scope_as = rus_emperor
+		}
+		var:rus_tsarevich ?= {
+			if = {
+				limit = { is_character_alive = yes }
+				save_scope_as = rus_tsarevich
+			}
+		}
+	}
+
+	option = {
+		name = rus_new_century.5.a
+		var:rus_tsarevich ?= {
+			if = {
+				limit = { is_character_alive = yes }
+				kill_character = yes
+			}
+		}
+		# The death is quiet, but the boyars are not always fooled.
+		random = {
+			chance = 50
+			ig:ig_landowners = {
+				add_modifier = {
+					name = rus_disgrace_landowners_ig
+					days = 1825
+					is_decaying = yes
+				}
+			}
+			add_radicals = {
+				value = large_radicals
+				interest_group = ig:ig_landowners
+			}
+		}
+		create_character = {
+			first_name = "Shin_II"
+			last_name = "Khati"
+			female = yes
+			heir = yes
+			birth_date = 1830.6.1
+			interest_group = ig:ig_petty_bourgeoisie
+			ideology = ideology_market_liberal
+			noble = yes
+			save_scope_as = rus_shin_scope
+		}
+		set_variable = { name = rus_shin value = scope:rus_shin_scope }
+		add_journal_entry = { type = je_rus_khati_return }
+	}
+
+	option = {
+		name = rus_new_century.5.b
+		default_option = yes
+		var:rus_tsarevich ?= {
+			if = {
+				limit = { is_character_alive = yes }
+				exile_character = yes
+			}
+		}
+		add_modifier = { name = rus_pension_of_the_exile days = 18250 }
+		create_character = {
+			first_name = "Shin_II"
+			last_name = "Khati"
+			female = yes
+			heir = yes
+			birth_date = 1830.6.1
+			interest_group = ig:ig_petty_bourgeoisie
+			ideology = ideology_market_liberal
+			noble = yes
+			save_scope_as = rus_shin_scope
+		}
+		set_variable = { name = rus_shin value = scope:rus_shin_scope }
+		add_journal_entry = { type = je_rus_khati_return }
+	}
+}
+
+# The forges of the new Rus: industry achieved.
+rus_new_century.6 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.6.t
+	desc = rus_new_century.6.d
+	flavor = rus_new_century.6.f
+	icon = "gfx/interface/icons/event_icons/event_industry.dds"
+	event_image = { video = "europenorthamerica_london_center" }
+
+	option = {
+		name = rus_new_century.6.a
+		default_option = yes
+	}
+}
+
+# The First Banner: two of the Turkic states have fallen. The army, drunk on
+# victory, begins to whisper about the west.
+rus_new_century.7 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.7.t
+	desc = rus_new_century.7.d
+	flavor = rus_new_century.7.f
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	event_image = { video = "europenorthamerica_london_center" }
+
+	immediate = {
+		ruler = {
+			save_scope_as = rus_emperor
+		}
+		ig:ig_armed_forces = {
+			leader = {
+				save_scope_as = army_leader
+			}
+		}
+	}
+
+	option = {
+		name = rus_new_century.7.a
+		default_option = yes
+		ig:ig_armed_forces = {
+			add_modifier = {
+				name = rus_army_glory
+				days = 1825
+				is_decaying = yes
+			}
+		}
+	}
+}
+
+# The Confederation Wakes: a great power has drawn the sword while the siege
+# of Riga is on.
+rus_new_century.8 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.8.t
+	desc = rus_new_century.8.d
+	flavor = rus_new_century.8.f
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	event_image = { video = "europenorthamerica_london_center" }
+
+	immediate = {
+		ruler = {
+			save_scope_as = rus_emperor
+		}
+		ig:ig_armed_forces = {
+			leader = {
+				save_scope_as = army_leader
+			}
+		}
+	}
+
+	option = {
+		name = rus_new_century.8.a
+		default_option = yes
+		ig:ig_armed_forces = {
+			add_modifier = {
+				name = rus_army_glory
+				days = 1825
+				is_decaying = yes
+			}
+		}
+	}
+
+	option = {
+		name = rus_new_century.8.b
+		add_radicals = {
+			value = large_radicals
+			interest_group = ig:ig_armed_forces
+		}
+		add_modifier = { name = rus_humiliation_of_the_rus days = 1825 }
+	}
+}
+
+# The Knife Offered: the army's leader comes with a darker suggestion.
+rus_new_century.9 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.9.t
+	desc = rus_new_century.9.d
+	flavor = rus_new_century.9.f
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+	event_image = { video = "middleeast_courtroom_upheaval" }
+
+	immediate = {
+		ruler = {
+			save_scope_as = rus_emperor
+		}
+		ig:ig_armed_forces = {
+			leader = {
+				save_scope_as = army_leader
+			}
+		}
+	}
+
+	option = {
+		name = rus_new_century.9.a
+		default_option = yes
+		set_variable = rus_kill_unlocked
+		ig:ig_armed_forces = {
+			add_modifier = {
+				name = rus_army_glory
+				days = 1825
+				is_decaying = yes
+			}
+		}
+	}
+
+	option = {
+		name = rus_new_century.9.b
+	}
+}
+
+# A Scapegoat for the Humiliation: Riga held. The court needs someone to blame,
+# and the army names the Tsarevich. The heir storyline opens on the dark road.
+rus_new_century.10 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.10.t
+	desc = rus_new_century.10.d
+	flavor = rus_new_century.10.f
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+	event_image = { video = "middleeast_courtroom_upheaval" }
+
+	immediate = {
+		ruler = {
+			save_scope_as = rus_emperor
+		}
+		ig:ig_landowners = {
+			leader = {
+				save_scope_as = rus_tsarevich
+			}
+		}
+	}
+
+	option = {
+		name = rus_new_century.10.a
+		default_option = yes
+		add_journal_entry = { type = je_rus_unworthy_heir }
+	}
+}
+
+# The Daughter of the Khati: Shin II ascends. The chronicle closes.
+rus_new_century.11 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.11.t
+	desc = rus_new_century.11.d
+	flavor = rus_new_century.11.f
+	icon = "gfx/interface/icons/event_icons/event_imperial_eagle.dds"
+	event_image = { video = "europenorthamerica_london_center" }
+
+	immediate = {
+		ruler = {
+			save_scope_as = rus_new_ruler
+		}
+	}
+
+	option = {
+		name = rus_new_century.11.a
+		default_option = yes
+		add_modifier = { name = rus_return_of_the_khati }
+	}
+}
+
+# The Long Shadow Lifted: the eagle has flown again, and the world took notice.
+rus_new_century.12 = {
+	type = country_event
+	placement = ROOT
+	title = rus_new_century.12.t
+	desc = rus_new_century.12.d
+	flavor = rus_new_century.12.f
+	icon = "gfx/interface/icons/event_icons/event_imperial_eagle.dds"
+	event_image = { video = "europenorthamerica_london_center" }
+
+	option = {
+		name = rus_new_century.12.a
+		default_option = yes
+		remove_modifier = rus_humiliation_of_the_rus
 	}
 }

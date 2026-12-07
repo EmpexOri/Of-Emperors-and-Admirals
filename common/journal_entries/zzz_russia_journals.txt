@@ -1,4 +1,4 @@
-﻿je_rus_new_century = {
+je_rus_new_century = {
 	icon = "gfx/interface/icons/event_icons/event_imperial_eagle.dds"
 	group = je_group_historical_content
 
@@ -19,11 +19,62 @@
 
 	immediate = {
 		set_variable = rus_new_century_initialized
+		set_variable = { name = rus_banners_fallen value = 0 }
 		c:V19 = { save_scope_as = target_country_1 }
 		c:V48 = { save_scope_as = target_country_2 }
 		c:TUV = { save_scope_as = target_country_3 }
 		c:X85 = { save_scope_as = target_country_4 }
 		trigger_event = { id = rus_new_century.1 popup = yes }
+	}
+
+	on_monthly_pulse = {
+		effect = {
+			set_variable = { name = rus_banners_fallen value = 0 }
+			if = {
+				limit = {
+					OR = {
+						NOT = { exists = c:V19 }
+						c:V19 = { is_subject_of = ROOT }
+					}
+				}
+				change_variable = { name = rus_banners_fallen add = 1 }
+			}
+			if = {
+				limit = {
+					OR = {
+						NOT = { exists = c:V48 }
+						c:V48 = { is_subject_of = ROOT }
+					}
+				}
+				change_variable = { name = rus_banners_fallen add = 1 }
+			}
+			if = {
+				limit = {
+					OR = {
+						NOT = { exists = c:TUV }
+						c:TUV = { is_subject_of = ROOT }
+					}
+				}
+				change_variable = { name = rus_banners_fallen add = 1 }
+			}
+			if = {
+				limit = {
+					OR = {
+						NOT = { exists = c:X85 }
+						c:X85 = { is_subject_of = ROOT }
+					}
+				}
+				change_variable = { name = rus_banners_fallen add = 1 }
+			}
+			if = {
+				limit = {
+					NOT = { has_variable = rus_first_banner_fired }
+					var:rus_banners_fallen >= 2
+				}
+				set_variable = rus_first_banner_fired
+				trigger_event = { id = rus_new_century.7 popup = yes }
+			}
+		}
 	}
 
 	outcome = {
@@ -129,8 +180,321 @@
 				}
 			}
 		}
+		effect = {
+			trigger_event = { id = rus_new_century.3 popup = yes }
+		}
+	}
+
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+		effect = {
+			set_variable = rus_new_century_failed
+			trigger_event = { id = rus_new_century.2 popup = yes }
+			add_modifier = { name = rus_humiliation_of_the_rus days = 9125 }
+		}
+	}
+
+	timeout = 1825
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+# The eagle turns west: the Free City of Riga, long a thorn on the Baltic.
+# Granted by effect when je_rus_new_century completes; not shown in the lobby.
+je_rus_thorn_of_riga = {
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	group = je_group_historical_content
+
+	activation_description = { always = yes }
+
+	possible = {
+		c:RUS ?= this
+	}
+
+	immediate = {
+		set_variable = rus_thorn_initialized
+	}
+
+	on_monthly_pulse = {
+		effect = {
+			# The Confederation Wakes: a great power has drawn the sword while
+			# the siege of Riga is on.
+			if = {
+				limit = {
+					NOT = { has_variable = rus_riga_crisis_fired }
+					c:W57 ?= { has_war_with = ROOT }
+					any_country = {
+						country_rank >= rank_value:great_power
+						has_war_with = ROOT
+					}
+				}
+				set_variable = rus_riga_crisis_fired
+				trigger_event = { id = rus_new_century.8 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_rus_thorn_of_riga_tt
+				OR = {
+					NOT = { exists = c:W57 }
+					c:W57 = { is_subject_of = ROOT }
+				}
+			}
+		}
+		effect = {
+			add_modifier = { name = rus_eagle_over_the_dvina days = 3650 }
+			trigger_event = { id = rus_new_century.4 popup = yes }
+		}
+	}
+
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+		effect = {
+			add_modifier = { name = rus_merchant_walls days = 7300 }
+			trigger_event = { id = rus_new_century.10 popup = yes }
+		}
+	}
+
+	timeout = 1825
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+# The unworthy heir: the Tsarevich, leader of the Landowners and a slaver.
+# Granted by rus_new_century.4. Progress ticks as his power is broken.
+je_rus_unworthy_heir = {
+	icon = "gfx/interface/icons/event_icons/event_skull.dds"
+	group = je_group_internal_affairs
+
+	activation_description = { always = yes }
+
+	scripted_button = rus_disgrace_heir_button
+	scripted_button = rus_champion_abolitionists_button
+
+	progressbar = yes
+	current_value = { value = root.var:rus_heir_humiliations }
+	goal_add_value = { value = 4 }
+
+	possible = {
+		c:RUS ?= this
+	}
+
+	immediate = {
+		set_variable = { name = rus_tsarevich value = ig:ig_landowners.leader }
+		set_variable = { name = rus_heir_humiliations value = 0 }
+	}
+
+	on_monthly_pulse = {
+		effect = {
+			# Saves that were granted this journal before the counter existed
+			# never ran the new immediate; heal them here.
+			if = {
+				limit = { NOT = { has_variable = rus_heir_humiliations } }
+				set_variable = { name = rus_heir_humiliations value = 0 }
+			}
+			# The four humiliations, each paid for once.
+			if = {
+				limit = {
+					NOT = { has_variable = rus_hum_court }
+					ig:ig_landowners = { NOT = { is_in_government = yes } }
+				}
+				set_variable = rus_hum_court
+				change_variable = { name = rus_heir_humiliations add = 1 }
+			}
+			if = {
+				limit = {
+					NOT = { has_variable = rus_hum_slavery }
+					has_law_or_variant = law_type:law_slavery_banned
+				}
+				set_variable = rus_hum_slavery
+				change_variable = { name = rus_heir_humiliations add = 1 }
+			}
+			if = {
+				limit = {
+					NOT = { has_variable = rus_hum_disgrace }
+					has_variable = rus_heir_disgraced
+				}
+				set_variable = rus_hum_disgrace
+				change_variable = { name = rus_heir_humiliations add = 1 }
+			}
+			if = {
+				limit = {
+					NOT = { has_variable = rus_hum_oprichnina }
+					ig:ig_armed_forces = { is_in_government = yes }
+				}
+				set_variable = rus_hum_oprichnina
+				change_variable = { name = rus_heir_humiliations add = 1 }
+			}
+			# The Knife Offered: once three of the four shames are paid, the
+			# army's leader comes with a darker suggestion.
+			if = {
+				limit = {
+					NOT = { has_variable = rus_knife_offered }
+					var:rus_heir_humiliations >= 3
+				}
+				set_variable = rus_knife_offered
+				trigger_event = { id = rus_new_century.9 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_rus_hum_court_tt
+				ig:ig_landowners = { NOT = { is_in_government = yes } }
+			}
+			custom_tooltip = {
+				text = je_rus_hum_slavery_tt
+				has_law_or_variant = law_type:law_slavery_banned
+			}
+			custom_tooltip = {
+				text = je_rus_hum_disgrace_tt
+				has_variable = rus_heir_disgraced
+			}
+			custom_tooltip = {
+				text = je_rus_hum_oprichnina_tt
+				ig:ig_armed_forces = { is_in_government = yes }
+			}
+		}
+		effect = {
+			trigger_event = { id = rus_new_century.5 popup = yes }
+		}
 	}
 
 	weight = 1000
 	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+# The riches of a new Kyvian Rus: industry. Granted when the Thorn of Riga completes.
+je_rus_riches_of_the_rus = {
+	icon = "gfx/interface/icons/event_icons/event_industry.dds"
+	group = je_group_historical_content
+
+	activation_description = { always = yes }
+
+	possible = {
+		c:RUS ?= this
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			has_technology_researched = shift_work
+			any_scope_state = {
+				state_has_building_type_levels = {
+					target = bt:building_steel_mill
+					value >= 5
+				}
+			}
+			any_scope_state = {
+				state_has_building_type_levels = {
+					target = bt:building_iron_mine
+					value >= 10
+				}
+			}
+			any_scope_state = {
+				state_has_building_type_levels = {
+					target = bt:building_coal_mine
+					value >= 10
+				}
+			}
+		}
+		effect = {
+			add_modifier = { name = rus_forges_of_the_rus days = 5475 }
+			trigger_event = { id = rus_new_century.6 popup = yes }
+		}
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+# The Long Shadow: granted when the Sunrise JE times out. The eagle must fly
+# again, in any war, to break the shame before the world forgets it.
+je_rus_long_shadow = {
+	icon = "gfx/interface/icons/event_icons/event_military.dds"
+	group = je_group_historical_content
+
+	activation_description = { always = yes }
+
+	possible = {
+		c:RUS ?= this
+	}
+
+	immediate = {
+		remove_variable = recently_had_war
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_rus_long_shadow_tt
+				has_variable = recently_had_war
+			}
+		}
+		effect = {
+			trigger_event = { id = rus_new_century.12 popup = yes }
+		}
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+# The Daughter of the Khati: granted when Shin II is made heir. Completes when
+# she ascends the throne.
+je_rus_khati_return = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+
+	activation_description = { always = yes }
+
+	possible = {
+		c:RUS ?= this
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_rus_khati_return_tt
+				var:rus_shin ?= { is_ruler = yes }
+			}
+		}
+		effect = {
+			trigger_event = { id = rus_new_century.11 popup = yes }
+		}
+	}
+
+	weight = 1000
 }

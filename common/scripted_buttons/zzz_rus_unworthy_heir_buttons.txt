@@ -1,0 +1,80 @@
+﻿# Buttons for je_rus_unworthy_heir: the crown's instruments against the Tsarevich.
+
+rus_disgrace_heir_button = {
+	name = "rus_disgrace_heir_button"
+	desc = "rus_disgrace_heir_button_desc"
+
+	visible = { always = yes }
+
+	possible = {
+		var:rus_tsarevich = {
+			is_interest_group_leader = yes
+		}
+	}
+
+	ai_chance = { value = 0 }
+
+	effect = {
+		set_variable = rus_heir_disgraced
+		hidden_effect = {
+			var:rus_tsarevich = {
+				remove_as_interest_group_leader = yes
+				add_character_role = politician
+				remove_character_role = heir
+			}
+			create_character = {
+				age = 40
+				noble = yes
+				interest_group = ig:ig_landowners
+				on_created = {
+					set_as_interest_group_leader = yes
+				}
+			}
+		}
+		ig:ig_landowners = {
+			add_modifier = {
+				name = rus_disgrace_landowners_ig
+				days = 1825
+				is_decaying = yes
+			}
+		}
+		add_radicals = {
+			value = large_radicals
+			interest_group = ig:ig_landowners
+		}
+		custom_tooltip = rus_disgrace_heir_tt
+	}
+}
+
+rus_champion_abolitionists_button = {
+	name = "rus_champion_abolitionists_button"
+	desc = "rus_champion_abolitionists_button_desc"
+
+	# The hard gates live here so the requirements panel only ever
+	# shows properly localized triggers. The crown may only decree
+	# the ban once its enactment has survived the first phase.
+	visible = {
+		NOT = { has_law_or_variant = law_type:law_slavery_banned }
+	}
+
+	possible = {
+		is_enacting_law = law_type:law_slavery_banned
+		enactment_phase > 0
+	}
+
+	ai_chance = { value = 0 }
+
+	effect = {
+		# The ban has survived its first phase: the crown decrees it into law.
+		activate_law = law_type:law_slavery_banned
+		add_radicals = {
+			value = 0.25
+			interest_group = ig:ig_landowners
+		}
+		add_radicals = {
+			value = 0.25
+			interest_group = ig:ig_rural_folk
+		}
+		custom_tooltip = rus_force_abolition_tt
+	}
+}

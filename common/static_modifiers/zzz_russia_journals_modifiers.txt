@@ -1,0 +1,78 @@
+# Modifiers tied to the Russian journals (je_rus_new_century, je_rus_thorn_of_riga).
+
+# Applied for 25 years when je_rus_new_century times out: the east remains unconquered.
+rus_humiliation_of_the_rus = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_prestige_mult = -0.10
+	country_radicals_from_legitimacy_mult = 0.5
+}
+
+# Applied for 10 years when je_rus_thorn_of_riga completes: Riga is broken or taken.
+rus_eagle_over_the_dvina = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_prestige_mult = 0.15
+	country_influence_mult = 0.15
+	country_authority_mult = 0.15
+}
+
+# Applied to Russia's states for 25 years when the Sunrise/Shadow over Central
+# Asia event is accepted: the new east is bound to the capital quickly and cheaply.
+rus_eastern_incorporation = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds"
+	state_incorporation_speed_mult = 0.25
+	state_bureaucracy_population_base_cost_factor_mult = -0.10
+}
+
+# Applied for 15 years when je_rus_riches_of_the_rus completes: the forges of the new Rus.
+rus_forges_of_the_rus = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds"
+	country_tech_research_speed_mult = 0.05
+	building_group_bg_heavy_industry_throughput_add = 0.05
+}
+
+# Applied to the Landowners IG for 5 years when the Tsarevich is disgraced.
+rus_disgrace_landowners_ig = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	interest_group_approval_add = -10
+}
+
+# Applied when the Sunrise JE activates: the empire that watched Europe's wars
+# from the sidelines, removed when the eagle finally flies or falls.
+rus_the_long_sleep = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_prestige_mult = -0.05
+	country_influence_mult = -0.05
+}
+
+# Applied to the Armed Forces IG when the banners fall or the crown defies the
+# Confederation: the army has seen the eagle fly and loves its Tsar for it.
+rus_army_glory = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	interest_group_approval_add = 10
+}
+
+# Applied for 50 years when the Tsarevich is exiled with a pension: the crown
+# pays for his silence, the old houses wither, and the reformists flourish.
+rus_pension_of_the_exile = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_expenses_add = 2500
+	interest_group_ig_landowners_pol_str_mult = -0.15
+	interest_group_ig_petty_bourgeoisie_pol_str_mult = 0.10
+	interest_group_ig_intelligentsia_pol_str_mult = 0.10
+}
+
+# Applied for 20 years when the Thorn of Riga times out: the merchant walls
+# still stand, and every chancellery knows the eagle turned back.
+rus_merchant_walls = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds"
+	country_prestige_mult = -0.05
+	country_authority_mult = -0.05
+}
+
+# Applied permanently when Shin II Khati ascends the throne: the founder's
+# blood returns to the crown of the Kyvian Rus'.
+rus_return_of_the_khati = {
+	icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
+	country_prestige_mult = 0.10
+	country_influence_mult = 0.10
+}
