@@ -149,6 +149,15 @@ lus_succession_crisis.4 = {
 		}
 		set_heir = scope:lus_new_heir
 		lus_release_lacerda = yes
+		hidden_effect = {
+			# Emmist consolidation content begins 3-6 months into Emma's reign.
+			random_list = {
+				25 = { trigger_event = { id = oea_emmist_modernization.1 days = 90 popup = yes } }
+				25 = { trigger_event = { id = oea_emmist_modernization.1 days = 120 popup = yes } }
+				25 = { trigger_event = { id = oea_emmist_modernization.1 days = 150 popup = yes } }
+				25 = { trigger_event = { id = oea_emmist_modernization.1 days = 180 popup = yes } }
+			}
+		}
 	}
 
 	option = {
