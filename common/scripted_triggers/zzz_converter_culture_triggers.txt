@@ -1,4 +1,4 @@
-﻿# converter_has_target_list
+# converter_has_target_list
 # converter_has_target_homeland
 # converter_is_french_homeland
 # converter_is_occitan_homeland
@@ -316,7 +316,7 @@ converter_is_polish_homeland = {
 
 converter_is_lithuanian_homeland = {
 	OR = {
-		state_region = s:STATE_KAUNAS
+		# state_region = s:STATE_KAUNAS # removed: state does not exist on this mod's map
 		state_region = s:STATE_VILNIUS
 		state_region = s:STATE_EAST_PRUSSIA
 	}
@@ -407,12 +407,12 @@ converter_is_russian_homeland = {
 		#state_region = s:STATE_EAST_KARELIA
 		#state_region = s:STATE_KOLA
 		state_region = s:STATE_ARKHANGELSK
-		state_region = s:STATE_TARTARIA
+		# state_region = s:STATE_TARTARIA # removed: state does not exist on this mod's map
 		state_region = s:STATE_URAL
 		state_region = s:STATE_SAMARA
 		state_region = s:STATE_KAZAN
 		state_region = s:STATE_PERM
-		state_region = s:STATE_GALISTATE_VOLOGDACH
+		# state_region = s:STATE_GALISTATE_VOLOGDACH # removed: state does not exist on this mod's map
 		state_region = s:STATE_NOVGOROD
 		state_region = s:STATE_MOSCOW
 		state_region = s:STATE_STAVROPOL
@@ -458,7 +458,7 @@ converter_is_ukrainian_homeland = {
 
 converter_is_tatar_homeland = {
 	OR = {
-		state_region = s:STATE_TARTARIA
+		# state_region = s:STATE_TARTARIA # removed: state does not exist on this mod's map
 		state_region = s:STATE_SAMARA
 		state_region = s:STATE_KAZAN
 		state_region = s:STATE_CRIMEA

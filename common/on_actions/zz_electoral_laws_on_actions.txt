@@ -46,8 +46,9 @@ electoral_laws_after_law_enactment_pass = {
 }
 
 electoral_laws_after_law_activation = {
+	# on_law_activated fires with the law as ROOT; the country is reached via owner.
 	effect = {
-		ROOT = {
+		owner = {
 			if = {
 				limit = {
 					NOT = {

@@ -1,0 +1,18 @@
+# Stub scripted triggers referenced by common/scripted_effects/HMPS_scripted_effects.txt.
+# The full HMPS versions were never copied into this mod and the effects using them
+# have no callers; they resolve to no so the references stay valid.
+
+hmps_congo_nominee_active = {
+	# The macro argument is folded into a variable name so callers passing SLOT
+	# stay valid; the variable never exists, so the trigger is always false.
+	has_variable = oea_stub_slot_$SLOT$
+}
+
+hmps_is_congo_state = {
+	always = no
+}
+
+hmps_holds_region_bar_natives = {
+	# Same pattern as hmps_congo_nominee_active for the REGION argument.
+	has_variable = oea_stub_region_$REGION$
+}

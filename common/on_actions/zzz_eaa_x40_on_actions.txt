@@ -7,8 +7,15 @@ on_game_started_after_lobby = {
 
 eaa_x40_twilight_on_action = {
 	effect = {
-		c:X40 = {
-			add_journal_entry = { type = je_eaa_x40_twilight }
+		c:X40 ?= {
+			# on_game_started_after_lobby also fires when a save is loaded, so skip
+			# the grant when the journal is already present.
+			if = {
+				limit = {
+					NOT = { has_journal_entry = je_eaa_x40_twilight }
+				}
+				add_journal_entry = { type = je_eaa_x40_twilight }
+			}
 		}
 	}
 }

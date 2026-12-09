@@ -1,4 +1,4 @@
-﻿HAP = {
+HAP = {
     color = { 200 50 50 } 
 	country_type = unrecognized
 	tier = kingdom
@@ -145,7 +145,7 @@ REPLACE_OR_CREATE:A16 ?= {
 	country_type = decentralized
 	tier = principality
 	cultures = { dynamic-nivkh-culture-num1 siberian }
-	capital = STATE_CHUKOTKA
+		capital = STATE_SAKHALIN
 }
 
 REPLACE_OR_CREATE:A17 ?= {
@@ -1730,7 +1730,7 @@ REPLACE_OR_CREATE:C17 ?= {
 	country_type = decentralized
 	tier = principality
 	cultures = { dynamic-nivkh-culture-num1 siberian }
-	capital = STATE_CHUKOTKA
+		capital = STATE_SAKHALIN
 }
 
 REPLACE_OR_CREATE:C18 ?= {
@@ -2012,7 +2012,7 @@ REPLACE_OR_CREATE:CKC ?= {
 	country_type = recognized
 	tier = principality
 	cultures = { dynamic-nivkh-culture-num1 siberian }
-	capital = STATE_CHUKOTKA
+		capital = STATE_SAKHALIN
 }
 
 REPLACE_OR_CREATE:CLI ?= {
@@ -5126,7 +5126,7 @@ REPLACE_OR_CREATE:L10 ?= {
 	country_type = decentralized
 	tier = principality
 	cultures = { dynamic-nivkh-culture-num1 siberian }
-	capital = STATE_CHUKOTKA
+		capital = STATE_SAKHALIN
 }
 
 REPLACE_OR_CREATE:L11 ?= {
@@ -6975,7 +6975,7 @@ REPLACE_OR_CREATE:O05 ?= {
 	country_type = decentralized
 	tier = principality
 	cultures = { dynamic-nivkh-culture-num1 siberian }
-	capital = STATE_CHUKOTKA
+		capital = STATE_SAKHALIN
 }
 
 REPLACE_OR_CREATE:O06 ?= {
@@ -10318,7 +10318,7 @@ REPLACE_OR_CREATE:V48 ?= {
 	tier = kingdom
 	cultures = { kalmyk }
 	religion = tengri_pagan_reformed
-	capital = STATE_TARTARIA
+		capital = STATE_KALMYKIA
 }
 
 REPLACE_OR_CREATE:V49 ?= {
@@ -11964,7 +11964,7 @@ REPLACE_OR_CREATE:X62 ?= {
 	tier = city_state
 	cultures = { tatar }
 	religion = sunni
-	capital = STATE_TARTARIA
+		capital = STATE_KAZAN
 }
 
 REPLACE_OR_CREATE:X63 ?= {
@@ -12009,7 +12009,7 @@ REPLACE_OR_CREATE:X67 ?= {
 	tier = principality
 	cultures = { yakut }
 	religion = tengri_pagan_reformed
-	capital = STATE_CHUKOTKA
+		capital = STATE_KAMCHATKA
 }
 
 REPLACE_OR_CREATE:X68 ?= {
@@ -12437,7 +12437,7 @@ REPLACE_OR_CREATE:Y12 ?= {
 	tier = principality
 	cultures = { dynamic-lithuanian-russian_culture-culture-num1 dynamic-lithuanian-russian_culture-culture-num2 lithuanian }
 	religion = animist
-	capital = STATE_KAUNAS
+		capital = STATE_VILNIUS
 }
 
 REPLACE_OR_CREATE:Y13 ?= {
@@ -12723,4 +12723,3 @@ REPLACE_OR_CREATE:ZWY ?= {
 	cultures = { bedouin }
 	capital = STATE_LIBYA
 }
-

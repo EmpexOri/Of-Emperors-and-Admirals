@@ -34142,7 +34142,6 @@ BUILDINGS = {
 						type = building_manor_house
 						country = c:RUS
 						levels = 4
-						region = STATE_KAUNAS
 					}
 				}
 				add_ownership = {
@@ -55825,7 +55824,6 @@ BUILDINGS = {
 						type = building_logging_camp
 						country = c:RUS
 						levels = 1
-						region = STATE_TARTARIA
 					}
 				}
 				reserves = 1
@@ -55838,7 +55836,6 @@ BUILDINGS = {
 						type = building_manor_house
 						country = c:RUS
 						levels = 2
-						region = STATE_TARTARIA
 					}
 				}
 				reserves = 1
@@ -55851,7 +55848,6 @@ BUILDINGS = {
 						type = building_iron_mine
 						country = c:RUS
 						levels = 1
-						region = STATE_TARTARIA
 					}
 				}
 				reserves = 1
@@ -55867,7 +55863,6 @@ BUILDINGS = {
 						type = building_manor_house
 						country = c:V48
 						levels = 1
-						region = STATE_TARTARIA
 					}
 				}
 				reserves = 1

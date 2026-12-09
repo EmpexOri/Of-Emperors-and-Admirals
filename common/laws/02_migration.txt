@@ -29,15 +29,39 @@ law_migration_controls = {
 	
 	modifier = {
 		country_migration_restrictiveness_add = 60
-		country_tech_spread_mult = -0.05
 	}
-	
+
 	progressiveness = 0
 
 	disallowing_laws = {
 		law_sakoku
 	}
-	
+
+	on_enact = {
+		if = {
+			limit = {
+				c:CHI ?= this
+				has_journal_entry = je_chinese_missions
+			}
+			every_scope_state = {
+				limit = {
+					NOT = {
+						any_neighbouring_state = {
+							is_treaty_port = yes
+							owner = {
+								religion = {
+									has_discrimination_trait = heritage_christian
+								}
+							}
+						}
+					}
+					has_variable = open_to_missionaries_state
+				}
+				remove_variable = open_to_missionaries_state
+			}
+		}
+	}
+
 	ai_enact_weight_modifier = { #Petitions
 		value = 0
 		
@@ -63,12 +87,41 @@ law_closed_borders = {
 	modifier = {
 		country_migration_restrictiveness_add = 101
 		country_disallow_agitator_invites_bool = yes
-		country_leverage_resistance_mult = 0.125
-		country_tech_spread_mult = -0.15
+		country_leverage_resistance_mult = 0.25
 	}
-	
+
 	progressiveness = -50
-	
+
+	on_enact = {
+		if = {
+			limit = {
+				c:CHI ?= this
+				has_journal_entry = je_chinese_missions
+			}
+			every_scope_state = {
+				limit = {
+					NOT = {
+						any_neighbouring_state = {
+							is_treaty_port = yes
+							owner = {
+								religion = {
+									has_discrimination_trait = heritage_christian
+								}
+							}
+						}
+					}
+					has_variable = open_to_missionaries_state
+				}
+				remove_variable = open_to_missionaries_state
+			}
+		}
+		remove_variable = years_since_opening_of_japan_var
+	}
+
+	on_deactivate = {
+		set_variable = { name = years_since_opening_of_japan_var value = 0 }
+	}
+
 	ai_enact_weight_modifier = { #Petitions
 		value = 0
 		

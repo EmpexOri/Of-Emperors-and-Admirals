@@ -1,0 +1,15 @@
+# Stub static modifiers referenced by common/scripted_effects/HMPS_scripted_effects.txt.
+# The full HMPS versions of these were never copied into this mod; the effects that
+# apply them have no callers, so the stubs simply keep the references valid.
+
+early_warlords_collapse = {
+}
+
+chinese_opium_addiction = {
+}
+
+received_congo = {
+}
+
+mahdist_happy_igs = {
+}

@@ -1,0 +1,26 @@
+# Seeds the converter religion-branch global lists with their head religions.
+# The converter triggers OR the list lookup with the same hardcoded head faith,
+# so this only declares the lists (silencing "used but is never set" warnings);
+# it does not change which religions count as each branch.
+# The aspect lists (global_feminist/mercantile/matriarchal/egalitarian/warlike/
+# clerical_nudist/popular_nudist_religions) are intentionally left empty: they
+# are only meant to be populated for EU4 custom faiths with those aspects, and
+# this converted world has none.
+on_game_started = {
+	on_actions = {
+		oea_converter_global_list_init
+	}
+}
+
+oea_converter_global_list_init = {
+	effect = {
+		add_to_global_variable_list = { name = global_shinto_branch_religions target = rel:shinto }
+		add_to_global_variable_list = { name = global_confucian_branch_religions target = rel:confucian }
+		add_to_global_variable_list = { name = global_hindu_branch_religions target = rel:hindu }
+		add_to_global_variable_list = { name = global_protestant_religions target = rel:protestant }
+		add_to_global_variable_list = { name = global_orthodox_branch_religions target = rel:orthodox }
+		add_to_global_variable_list = { name = global_coptic_branch_religions target = rel:oriental_orthodox }
+		add_to_global_variable_list = { name = global_sunni_branch_religions target = rel:sunni }
+		add_to_global_variable_list = { name = global_shiite_branch_religions target = rel:shiite }
+	}
+}

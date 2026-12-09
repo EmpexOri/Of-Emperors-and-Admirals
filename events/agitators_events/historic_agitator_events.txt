@@ -2234,7 +2234,7 @@ historical_agitators.23 = { #Florence Nightingale
 	immediate = {
 		random_scope_character = {
 			limit = {
-				has_variable = nightingale_var
+				has_template = GBR_florence_nightingale
 			}
 			save_scope_as = historic_agitator_scope
 		}

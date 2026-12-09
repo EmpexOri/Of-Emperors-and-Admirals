@@ -1,0 +1,29 @@
+# Registers the mod's custom game concepts so [concept_X] links resolve in
+# localization. Names and descriptions live in the concept_* localization keys
+# (localization/english/0_HMPS_concepts_l_english.yml and the HMPS loc files).
+
+concept_balance_of_trade = {}
+
+concept_specie_famine = {}
+
+concept_reserve_currency = {}
+
+concept_research_effort = {}
+
+concept_diseconomies_of_scale = {}
+
+concept_revanchism = {}
+
+concept_revanchism_core_state = {}
+
+concept_revanchism_lost_state = {}
+
+concept_revanchism_held_state = {}
+
+concept_revanchism_claimed_cultures = {}
+
+concept_secondary_culture = {}
+
+concept_stigmatised_culture = {}
+
+concept_flotilla = {}

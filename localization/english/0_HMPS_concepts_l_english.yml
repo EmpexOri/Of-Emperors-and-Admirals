@@ -20,3 +20,5 @@
  concept_stigmatised_culture:0 "Stigmatised Culture"
  concept_stigmatised_culture_desc:4 "A [concept_culture] or $concept_cultures$ a [Concept('concept_country','$concept_country_nation_state$')] is especially discriminatory towards, and accepts at one Tier Lower than otherwise."
  concept_stigmatised_cultures_desc:4 "A [concept_culture] or $concept_cultures$ a [Concept('concept_country','$concept_country_nation_state$')] is especially discriminatory towards, and accepts at one Tier Lower than otherwise."
+ concept_flotilla:0 "Flotilla"
+ concept_flotilla_desc:0 "A [concept_flotilla] is a body of warships operating together as part of a [concept_fleet]. The [Concept('concept_country','$concept_countries|q$')] with the most flotillas leads the world's navies."

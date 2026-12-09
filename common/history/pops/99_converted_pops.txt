@@ -1,4 +1,4 @@
-﻿POPS = {
+POPS = {
 	s:STATE_ABRUZZO = {
 		region_state:KOA = {
 			create_pop = {
@@ -10493,9 +10493,6 @@
 				size = 762814
 			}
 		}
-	}
-	s:STATE_CHUKOTKA = {
-		
 	}
 	s:STATE_CHUVASHIA = {
 		region_state:RUS = {

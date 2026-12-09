@@ -22,7 +22,7 @@
  BUILDING_MAP_LIST_PANEL_UNEMPLOYED_HEADER_2:0 "Unemp."
  BUILDING_MAP_LIST_PANEL_HMPS_TRAIT:0 "The traits of this [concept_state]"
  HMPS_ENABLE_DEBUG:0 "Enable debug_mode"
- PANEL_MILITARY_NAVY_CURRENT_FLOTILLAS_ALT_TOOLTIP: "#header [Country.GetAdjective] [Concept('concept_flotilla','$concept_flotillas$')]#!\nCurrent: @flotillas! [Country.GetWarships|v] ([Country.GetFlotillasRanking])\n$TOOLTIP_DELIMITER$\n$PANEL_MILITARY_NAVY_POWER_PROJECTION$"
+ PANEL_MILITARY_NAVY_CURRENT_FLOTILLAS_ALT_TOOLTIP: "#header [Country.GetAdjective] [concept_flotilla]#!\nCurrent: @flotillas! [Country.GetWarships|v] ([Country.GetFlotillasRanking])\n$TOOLTIP_DELIMITER$\n$PANEL_MILITARY_NAVY_POWER_PROJECTION$"
  PANEL_MILITARY_ARMY_OVERVIEW_ALT_TOOLTIP: "#header [Country.GetAdjective] [Concept('concept_battalion', '$concept_battalions$')] and [Concept('concept_conscript_battalion','$concept_conscript_battalions$')]#!\n@battalions![Country.GetRegularBattalions|v] [Concept('concept_battalion', '$concept_battalions$')] (#v [Country.GetFullyMobilizedBattalionsPercentageRaw|0%]#!@mobilization! [Concept('concept_mobilize_battalion', '$concept_mobilize_battalion_mobilized$')])\n@conscripts![Country.GetConscriptedBattalions|v] out of [Country.CalcConscriptableBattalions|v] raised [Concept('concept_conscript_battalion','$concept_conscript_battalions$')]\n$TOOLTIP_DELIMITER$\n$PANEL_MILITARY_ARMY_POWER_PROJECTION$"
  CHARACTER_INTERACTION_CONFIRMATION: "$CHARACTER_INTERACTION_HEADER$$CHARACTER_INTERACTION_EFFECTS$\n\nAre you sure?"
  isolationism_force_single_market_tt: "[ROOT.GetCountry.GetName] #bold #red will be forced into its own market#!#!\n\n "
@@ -41,10 +41,10 @@
  COMMUNIST_IG_DISLIKES_POLICE_BRUTALITY: "Activism increase from [concept_turmoil] in the [concept_country] with [GetLawType('law_militarized_police').GetName] without a Communist party in government."
  IG_DISLIKES_POLICE_BRUTALITY: "Activism increase from [concept_turmoil] in the [concept_country] with [GetLawType('law_militarized_police').GetName]."
  
- TRIGGER_SHARES_HERITAGE_TRAIT_WITH_ANY_PRIMARY_CULTURE_THIRD: "Shares a [concept_cultural_heritage_trait] with any [concept_primary_cultures] in [GetPlayer.GetName]"
- TRIGGER_SHARES_HERITAGE_TRAIT_WITH_ANY_PRIMARY_CULTURE_THIRD_NOT: "Does not share a [concept_cultural_heritage_trait] with any [concept_primary_cultures] in [GetPlayer.GetName]"
- TRIGGER_SHARES_NON_HERITAGE_TRAIT_WITH_ANY_PRIMARY_CULTURE_THIRD: "Shares a [concept_cultural_trait] which is not a [concept_cultural_heritage_trait] with any [concept_primary_cultures] in [GetPlayer.GetName]"
- TRIGGER_SHARES_NON_HERITAGE_TRAIT_WITH_ANY_PRIMARY_CULTURE_THIRD_NOT: "Does not share a [concept_cultural_trait] which is not a [concept_cultural_heritage_trait] with any [concept_primary_cultures] in [GetPlayer.GetName]"
+ TRIGGER_SHARES_HERITAGE_TRAIT_WITH_ANY_PRIMARY_CULTURE_THIRD: "Shares a [concept_heritage_trait] with any [concept_primary_cultures] in [GetPlayer.GetName]"
+ TRIGGER_SHARES_HERITAGE_TRAIT_WITH_ANY_PRIMARY_CULTURE_THIRD_NOT: "Does not share a [concept_heritage_trait] with any [concept_primary_cultures] in [GetPlayer.GetName]"
+ TRIGGER_SHARES_NON_HERITAGE_TRAIT_WITH_ANY_PRIMARY_CULTURE_THIRD: "Shares a [concept_discrimination_trait] which is not a [concept_heritage_trait] with any [concept_primary_cultures] in [GetPlayer.GetName]"
+ TRIGGER_SHARES_NON_HERITAGE_TRAIT_WITH_ANY_PRIMARY_CULTURE_THIRD_NOT: "Does not share a [concept_discrimination_trait] which is not a [concept_heritage_trait] with any [concept_primary_cultures] in [GetPlayer.GetName]"
 
  decree_encourage_manufacturing_industry:0 "Exploit Manufacturing Workers"
  decree_encourage_manufacturing_industry_desc:0 "Increase Manufacturing and Service sector throughput by forcing laborers to work harder"
