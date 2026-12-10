@@ -2001,6 +2001,11 @@ POPS = {
 				size = 3664
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 2300
+			}
 		region_state:Y15 = {
 			create_pop = {
 				culture = amazonian
@@ -3346,6 +3351,11 @@ POPS = {
 				size = 1347
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 1000
+			}
 	}
 	s:STATE_ARKANSAS = {
 		region_state:NEN = {
@@ -4560,6 +4570,11 @@ POPS = {
 				size = 268
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 91200
+			}
 	}
 	s:STATE_BAJA_CALIFORNIA = {
 		region_state:CAL = {
@@ -4693,6 +4708,11 @@ POPS = {
 				size = 183002
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 112500
+			}
 	}
 	s:STATE_BAJO_PARAGUAY = {
 		region_state:PLT = {
@@ -4779,6 +4799,11 @@ POPS = {
 				size = 11521
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 3900
+			}
 	}
 	s:STATE_BALEARIC_ISLANDS = {
 		region_state:LUS = {
@@ -8875,6 +8900,11 @@ POPS = {
 				size = 1850
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 30000
+			}
 	}
 	s:STATE_CELEBES = {
 		region_state:IDN = {
@@ -10316,6 +10346,11 @@ POPS = {
 				size = 15536
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 16200
+			}
 	}
 	s:STATE_CHIHUAHUA = {
 		region_state:GUA = {
@@ -10430,6 +10465,11 @@ POPS = {
 				size = 3423
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 19100
+			}
 	}
 	s:STATE_CHONGQING = {
 		region_state:X83 = {
@@ -11235,6 +11275,11 @@ POPS = {
 				size = 14776
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 9200
+			}
 	}
 	s:STATE_COURLAND = {
 		region_state:RUS = {
@@ -12062,6 +12107,11 @@ POPS = {
 				size = 59545
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 17500
+			}
 	}
 	s:STATE_DZUNGARIA = {
 		region_state:X80 = {
@@ -16378,6 +16428,11 @@ POPS = {
 				size = 5028
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 8600
+			}
 	}
 	s:STATE_GOLD_COAST = {
 		region_state:ASH = {
@@ -17234,6 +17289,11 @@ POPS = {
 				size = 31629
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 57800
+			}
 	}
 	s:STATE_GUAVIARE = {
 		region_state:A27 = {
@@ -17499,6 +17559,11 @@ POPS = {
 				size = 45909
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 25700
+			}
 	}
 	s:STATE_GUINEA = {
 		region_state:KNG = {
@@ -19478,6 +19543,11 @@ POPS = {
 				size = 40669
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 44400
+			}
 	}
 	s:STATE_HUDAVENDIGAR = {
 		region_state:V00 = {
@@ -21393,6 +21463,11 @@ POPS = {
 				size = 27094
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 133500
+			}
 	}
 	s:STATE_JAMAICA = {
 		region_state:HAI = {
@@ -28051,6 +28126,11 @@ POPS = {
 				size = 201
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 18600
+			}
 	}
 	s:STATE_MARRAKECH = {
 		region_state:LUS = {
@@ -28571,6 +28651,11 @@ POPS = {
 				size = 5467
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 10000
+			}
 	}
 	s:STATE_MATRUH = {
 		region_state:EGY = {
@@ -29195,6 +29280,21 @@ POPS = {
 				size = 164033
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 1200000
+			}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 600000
+			}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 260000
+			}
 	}
 	s:STATE_MICHIGAN = {
 		region_state:QUE = {
@@ -29574,7 +29674,7 @@ POPS = {
 			create_pop = {
 				culture = neo-brazil_colony-andalucian
 				religion = catholic
-				size = 69299
+				size = 692990
 			}
 			create_pop = {
 				culture = afro_brazilian
@@ -29673,7 +29773,7 @@ POPS = {
 			create_pop = {
 				culture = neo-brazil_colony-andalucian
 				religion = catholic
-				size = 129044
+				size = 1290440
 			}
 			create_pop = {
 				culture = afro_brazilian
@@ -29717,7 +29817,7 @@ POPS = {
 			create_pop = {
 				culture = neo-brazil_colony-andalucian
 				religion = catholic
-				size = 93073
+				size = 930730
 			}
 			create_pop = {
 				culture = afro_brazilian
@@ -32634,6 +32734,11 @@ POPS = {
 				size = 8023
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 6700
+			}
 	}
 	s:STATE_NEW_SOUTH_WALES = {
 		region_state:K14 = {
@@ -33191,6 +33296,11 @@ POPS = {
 				size = 63400
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 39700
+			}
 	}
 	s:STATE_NIGER = {
 		region_state:BOR = {
@@ -35723,6 +35833,11 @@ POPS = {
 				size = 29899
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 56400
+			}
 	}
 	s:STATE_OB = {
 		region_state:N18 = {
@@ -36085,6 +36200,11 @@ POPS = {
 				size = 4
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 8200
+			}
 	}
 	s:STATE_OLD_CASTILE = {
 		region_state:LUS = {
@@ -37930,6 +38050,11 @@ POPS = {
 				size = 18664
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 13900
+			}
 	}
 	s:STATE_PARA = {
 		region_state:A24 = {
@@ -38085,6 +38210,11 @@ POPS = {
 				size = 6326
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 16200
+			}
 		region_state:Y14 = {
 			create_pop = {
 				culture = tupinamba
@@ -38162,6 +38292,11 @@ POPS = {
 				size = 472
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 17700
+			}
 	}
 	s:STATE_PARANA = {
 		region_state:X21 = {
@@ -38208,7 +38343,7 @@ POPS = {
 			create_pop = {
 				culture = neo-brazil_colony-andalucian
 				religion = catholic
-				size = 10633
+				size = 106330
 			}
 			create_pop = {
 				culture = guarani
@@ -39044,6 +39179,11 @@ POPS = {
 				size = 1328
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 94100
+			}
 	}
 	s:STATE_PERSIAN_KURDISTAN = {
 		region_state:X79 = {
@@ -39159,6 +39299,11 @@ POPS = {
 				size = 86
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 11600
+			}
 	}
 	s:STATE_PICARDY = {
 		region_state:X90 = {
@@ -41522,6 +41667,11 @@ POPS = {
 				size = 162199
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 66700
+			}
 	}
 	s:STATE_RIO_GRANDE = {
 		region_state:GUA = {
@@ -41686,6 +41836,11 @@ POPS = {
 				size = 13868
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 25300
+			}
 	}
 	s:STATE_RIO_GRANDE_DO_NORTE = {
 		region_state:X21 = {
@@ -41723,6 +41878,11 @@ POPS = {
 				size = 745
 			}
 		}
+			create_pop = {
+				culture = neo-brazil_colony-andalucian
+				religion = catholic
+				size = 11500
+			}
 	}
 	s:STATE_RIO_GRANDE_DO_SUL = {
 		region_state:PLT = {
@@ -42708,6 +42868,11 @@ POPS = {
 				size = 345125
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 48100
+			}
 	}
 	s:STATE_SAO_PAULO = {
 		region_state:X21 = {
@@ -42729,7 +42894,7 @@ POPS = {
 			create_pop = {
 				culture = neo-brazil_colony-andalucian
 				religion = catholic
-				size = 72301
+				size = 723010
 			}
 			create_pop = {
 				culture = tupinamba
@@ -44203,6 +44368,11 @@ POPS = {
 				size = 65456
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 15100
+			}
 	}
 	s:STATE_SINDH = {
 		region_state:PAN = {
@@ -45108,6 +45278,11 @@ POPS = {
 				size = 14129
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 5200
+			}
 	}
 	s:STATE_SOUTHERN_ANHUI = {
 		region_state:X40 = {
@@ -48149,6 +48324,11 @@ POPS = {
 				size = 1
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 14000
+			}
 	}
 	s:STATE_THESSALIA = {
 		region_state:GRE = {
@@ -51691,6 +51871,11 @@ POPS = {
 				size = 23013
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 29600
+			}
 	}
 	s:STATE_VERMONT = {
 		region_state:NEN = {
@@ -55786,6 +55971,11 @@ POPS = {
 				size = 69759
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 77200
+			}
 	}
 	s:STATE_YUKON_TERRITORY = {
 		region_state:DA0 = {
@@ -55959,6 +56149,11 @@ POPS = {
 				size = 38935
 			}
 		}
+			create_pop = {
+				culture = neo-mexico_colony-portugese
+				religion = catholic
+				size = 34300
+			}
 	}
 	s:STATE_ZAMBEZI = {
 		region_state:V49 = {

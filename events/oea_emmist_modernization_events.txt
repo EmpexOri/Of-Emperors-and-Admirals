@@ -30,17 +30,20 @@ oea_emmist_modernization.2 = {
 	desc = oea_emmist_modernization.2.d
 	flavor = oea_emmist_modernization.2.f
 	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
-	event_image = { video = "unspecific_ruler_speaking_to_people" }
+	event_image = { video = "ep2_active_shipyard" }
 
 	option = {
 		name = oea_emmist_modernization.2.a
 		default_option = yes
 		ig:ig_landowners ?= {
 			leader ?= { kill_character = yes }
+			remove_ideology = ideology_pro_slavery_colonial
 		}
 		ig:ig_armed_forces ?= {
 			leader ?= { kill_character = yes }
+			remove_ideology = ideology_admiraltism
 		}
+		add_modifier = { name = oea_emmist_modernization }
 		create_character = {
 			first_name = "Rodrigo"
 			last_name = "de Melo"
@@ -63,8 +66,16 @@ oea_emmist_modernization.2 = {
 			interest_group = ig_armed_forces
 			ig_leader = yes
 			on_created = {
-				set_ideology = ideology:ideology_liberal_leader
+				set_ideology = ideology:ideology_protectionist
 				set_as_interest_group_leader = yes
+			}
+		}
+		hidden_effect = {
+			# The colonial crisis opens 2-3 years after the modernization completes.
+			random_list = {
+				33 = { trigger_event = { id = oea_colonial_crisis.1 days = 730 popup = yes } }
+				34 = { trigger_event = { id = oea_colonial_crisis.1 days = 910 popup = yes } }
+				33 = { trigger_event = { id = oea_colonial_crisis.1 days = 1095 popup = yes } }
 			}
 		}
 	}

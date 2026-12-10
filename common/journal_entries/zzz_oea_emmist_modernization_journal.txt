@@ -14,10 +14,19 @@ je_oea_emmist_modernization = {
 		conclusion_desc = je_standard_completion_conclusion_desc
 		trigger = {
 			OR = {
-				NOT = { has_law_or_variant = law_type:law_autocracy }
-				NOT = { has_law_or_variant = law_type:law_oligarchy }
+				AND = {
+					NOT = { has_law_or_variant = law_type:law_autocracy }
+					NOT = { has_law_or_variant = law_type:law_oligarchy }
+				}
+			}
+			OR = {
+				AND = {
+					NOT = { has_law_or_variant = law_type:law_traditionalism }
+					NOT = { has_law_or_variant = law_type:law_agrarianism }
+				}
 			}
 			ig:ig_armed_forces ?= { is_in_government = no }
+			add_modifier = { name = oea_emmist_modernization }
 		}
 		effect = {
 			hidden_effect = {

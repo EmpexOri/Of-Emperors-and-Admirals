@@ -1,0 +1,6 @@
+# Modifier granted to colonies that rise against Lusitania at the end of
+# the colonial crisis (oea_colonial_crisis.6).
+oea_colonial_crisis_mass_conscription = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds
+	state_conscription_rate_mult = 2
+}

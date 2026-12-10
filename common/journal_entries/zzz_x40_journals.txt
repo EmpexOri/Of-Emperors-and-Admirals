@@ -186,7 +186,36 @@ je_eaa_x40_twilight_economy = {
 		conclusion_desc = je_standard_completion_conclusion_desc
 		trigger = {
 			NOT = { has_law_or_variant = law_type:law_serfdom }
-			NOT = { has_law_or_variant = law_type:law_traditionalism }
+			#NOT = { has_law_or_variant = law_type:law_traditionalism }
+			OR = {
+				# Home-grown industrialization: privately owned steel, tools and paper industries.
+				AND = {
+					any_scope_building = {
+						is_building_type = building_steel_mill
+						level >= 15
+						private_ownership_fraction > 0.5
+					}
+					any_scope_building = {
+						is_building_type = building_tooling_workshop
+						level >= 15
+						private_ownership_fraction > 0.5
+					}
+					any_scope_building = {
+						is_building_type = building_paper_mill
+						level >= 15
+						private_ownership_fraction > 0.5
+					}
+				}
+				any_scope_treaty = {
+					any_scope_article = {
+						has_type = regional_investment_rights
+						input_state = { owner = root }
+						target_country = {
+							country_rank >= rank_value:great_power
+						}
+					}
+				}
+			}
 		}
 		effect = {
 			set_variable = eaa_x40_twilight_economy_done

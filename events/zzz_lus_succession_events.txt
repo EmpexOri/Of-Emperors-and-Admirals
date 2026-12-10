@@ -207,7 +207,7 @@ lus_succession.2 = {
 	flavor = lus_succession.2.f
 	duration = 3
 	icon = "gfx/interface/icons/event_icons/event_newspaper.dds"
-	event_image = { video = "unspecific_politicians_arguing" }
+	event_image = { video = "europenorthamerica_capitalists_meeting" }
 
 	trigger = {
 		c:LUS ?= this
@@ -294,7 +294,7 @@ lus_succession.3 = {
 	flavor = lus_succession.3.f
 	duration = 3
 	icon = "gfx/interface/icons/event_icons/event_election.dds"
-	event_image = { video = "unspecific_ruler_speaking_to_people" }
+	event_image = { video = "europenorthamerica_art_gallery" }
 
 	trigger = {
 		c:LUS ?= this
