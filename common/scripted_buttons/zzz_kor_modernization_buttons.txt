@@ -23,6 +23,22 @@ kor_x40_give_investment_rights_button = {
 				id = kor_modernization.2
 			}
 		}
+		create_treaty = {
+			name = treaty_name_x40_investment_rights
+			first_country = c:X40
+			second_country = c:KOR
+
+			is_draft = no
+			binding_period = { years = 15 }
+
+			articles_to_create = {
+				{
+					article = foreign_investment_rights
+					source_country = c:X40
+					target_country = c:KOR
+				}
+			}
+		}
 		custom_tooltip = kor_x40_give_investment_rights_button_effect_tt
 	}
 
@@ -54,6 +70,25 @@ kor_x40_fund_loyalists_button = {
 		c:KOR = {
 			trigger_event = {
 				id = kor_modernization.3
+			}
+		}
+		create_treaty = {
+			name = treaty_name_x40_fund_loyalists
+			first_country = c:X40
+			second_country = c:KOR
+
+			is_draft = no
+			binding_period = { years = 2 }
+
+			articles_to_create = {
+				{
+					article = money_transfer
+					source_country = c:X40
+					target_country = c:KOR
+					inputs = {
+						{ quantity = 5000 }
+					}
+				}
 			}
 		}
 		custom_tooltip = kor_x40_fund_loyalists_button_effect_tt

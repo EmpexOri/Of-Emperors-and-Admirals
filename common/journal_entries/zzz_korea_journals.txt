@@ -1,5 +1,5 @@
 je_kor_modernization = {
-	icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
 	group = je_group_internal_affairs
 
 	activation_description = { always = yes }
@@ -7,27 +7,20 @@ je_kor_modernization = {
 	is_shown_in_lobby = {
 		OR = {
 			c:KOR ?= this
-			# c:X40 ?= this
 		}
 	}
 
 	is_shown_when_inactive = {
-		# OR = {
-		# 	c:KOR ?= this
-		# 	c:X40 ?= this
-		# }
 		c:KOR ?= this
 	}
 
 	possible = {
 		exists = c:KOR
-		# exists = c:X40
 	}
 
 	should_be_involved = {
 		OR = {
 			c:KOR ?= this
-			# c:X40 ?= this
 		}
 	}
 
@@ -59,18 +52,108 @@ je_kor_modernization = {
 		effect = {
 			c:KOR ?= {
 				random_list = {
-					5 = { }
+					15 = { }
+					1 = { trigger_event = kor_modernization.1  }
+					1 = { trigger_event = kor_modernization.5  }
 					1 = { trigger_event = kor_modernization.8  }
-					1 = { trigger_event = kor_modernization.8  }
-					1 = { trigger_event = kor_modernization.8  }
-					1 = { trigger_event = kor_modernization.8  }
-					1 = { trigger_event = kor_modernization.8  }
+					1 = { trigger_event = kor_modernization.9  }
+					1 = { trigger_event = kor_modernization.10  }
 				}
 			}
 		}
 	}
 
+	outcome = {
+        header = JOURNAL_ENTRY_TIMEOUT
+        effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+        flags = { timeout }
+        conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+        effect = {
+            if = {
+                limit = {
+                    scope:journal_entry = {
+						"scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar)" > 0
+					}
+                }
+				custom_tooltip = {
+					text = kor_sovereignity_debate_sovereignty_movement_victory
+				}
+                set_global_variable = { name = kor_sovereign_win }
+            }
+            else = {
+                custom_tooltip = {
+					text = kor_sovereignity_debate_tianlan_loyalist_victory
+				}
+                set_global_variable = { name = kor_loyalist_win }
+            }
+
+			if = {
+                limit = {
+                    scope:journal_entry = {
+						"scope:journal_entry.scripted_bar_progress(kor_capitalism_progress_bar)" > 0
+					}
+                }
+				custom_tooltip = {
+					text = kor_economic_debate_capitalist_victory
+				}
+                set_global_variable = { name = kor_capitalist_win }
+            }
+            else = {
+                custom_tooltip = {
+					text = kor_economic_debate_legalist_victory
+				}
+                set_global_variable = { name = kor_legalist_win }
+            }
+
+			if = {
+                limit = {
+                    scope:journal_entry = {
+						"scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar)" >= 8
+					}
+                }
+				custom_tooltip = {
+					text = kor_sovereignity_debate_sovereignty_movement_domination
+				}
+				# modifier here
+            }
+			if = {
+                limit = {
+                    scope:journal_entry = {
+						"scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar)" <= -8
+					}
+                }
+				custom_tooltip = {
+					text = kor_sovereignity_debate_tianlan_loyalist_domination
+				}
+                # modifier here
+            }
+			if = {
+                limit = {
+                    scope:journal_entry = {
+						"scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar)" >= 8
+					}
+                }
+				custom_tooltip = {
+					text = kor_economic_debate_capitalist_domination
+				}
+                # modifier here
+            }
+			if = {
+                limit = {
+                    scope:journal_entry = {
+						"scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar)" <= -8
+					}
+                }
+				custom_tooltip = {
+					text = kor_economic_debate_legalist_domination
+				}
+                # modifier here
+            }
+        }
+    }
+
 	weight = 1000
+	timeout = 3650
 	should_be_pinned_by_default_uninvolved_or_context = yes
 }
 
@@ -109,6 +192,7 @@ je_kor_modernization_isolationism_debate = {
 	}
 
 	timeout = 730
+	should_be_pinned_by_default_uninvolved_or_context = yes
 }
 
 je_kor_fate_of_jeju = {
@@ -129,6 +213,7 @@ je_kor_fate_of_jeju = {
 		c:KOR ?= this
 	}
 
+	should_be_pinned_by_default_uninvolved_or_context = yes
 }
 
 je_kor_x40_reaction = {
@@ -149,4 +234,6 @@ je_kor_x40_reaction = {
 
 	scripted_button = kor_x40_give_investment_rights_button
 	scripted_button = kor_x40_fund_loyalists_button
+
+	should_be_pinned_by_default_uninvolved_or_context = yes
 }

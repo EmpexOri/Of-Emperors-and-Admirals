@@ -34,7 +34,7 @@ kor_modernization.1 = {
 	hidden_effect = {
 		set_variable = {
 			name = korea_cooldown_var
-			days = 90
+			days = 180
 		}
 	}
 
@@ -85,13 +85,13 @@ kor_modernization.2 = {
 		name = kor_modernization.2.a
 		default_option = yes
 		custom_tooltip = {
-			text = kor_sub_1_sov_tt
+			text = kor_sub_2_sov_tt
 			je:je_kor_modernization = {
-				add_progress = { value = -1 name = kor_sovereignity_progress_bar }
+				add_progress = { value = -2 name = kor_sovereignity_progress_bar }
 			}
 		}
 		custom_tooltip = {
-			text = kor_add_2_cap_tt
+			text = kor_add_1_cap_tt
 			je:je_kor_modernization = {
 				add_progress = { value = 1 name = kor_capitalism_progress_bar }
 			}
@@ -112,12 +112,6 @@ kor_modernization.3 = {
 	option = {
 		name = kor_modernization.3.a
 		default_option = yes
-		custom_tooltip = {
-			text = kor_sub_1_sov_tt
-			je:je_kor_modernization = {
-				add_progress = { value = -1 name = kor_sovereignity_progress_bar }
-			}
-		}
 	}
 }
 
