@@ -1,7 +1,7 @@
 QUE = {
 	flag_definition = {
 		coa = QUE_republic
-		allow_overlord_canton = yes
+		allow_overlord_canton = no
 		subject_canton = QUE_republic
 		priority = 1
 	}

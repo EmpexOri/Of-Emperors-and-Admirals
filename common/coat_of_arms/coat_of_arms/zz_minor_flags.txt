@@ -174,3 +174,91 @@ X78_subject = {
 		instance = { position = { 0 0.5 } scale = { 1 1 } }
 	}
 }
+
+OLQ = {
+	pattern = "pattern_horizontal_split_01.tga"
+	color1 = rgb { 0.878 0.412 0.212 }
+	color2 = rgb { 0.051 0.176 0.424 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_OLQ_added_13q8loi12wn47s.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.65 0.65 } }
+	}
+}
+
+X91 = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.678 0.078 0.094 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_X91_added_1tsomzx1mlc4re.tga"
+		instance = { position = { 0.5 0.88 } scale = { 1 0.2488 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_X91_added_f10o8a1dyplk1.tga"
+		instance = { position = { 0.5 0.4 } scale = { 0.75 0.75 } }
+	}
+}
+
+SLV = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.678 0.078 0.094 }
+	color2 = rgb { 1.000 1.000 1.000 }
+	color3 = rgb { 1.000 1.000 1.000 }
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = rgb { 0.059 0.098 0.302 }
+		color2 = rgb { 0.922 0.922 0.922 }
+		color3 = rgb { 1.000 1.000 1.000 }
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_SLV_added_1o8m7y269hdvy.tga"
+		instance = { position = { 0.7511 0.838 } scale = { 0.5 0.34 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_SLV_custom_yu8ihs15rgk31.tga"
+		instance = { position = { 0.25 0.5 } scale = { 0.25 0.4688 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_SLV_custom_1yuug1t1tsoxn1.tga"
+		instance = { position = { 0.7515 0.5003 } scale = { 0.3425 0.5498 } }
+	}
+}
+
+PFK = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.502 0.192 0.533 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_PFK_added_1ny6t83yipi3k.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+}
+
+X77 = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.322 0.000 0.078 }
+	color2 = rgb { 0.322 0.000 0.078 }
+	color3 = rgb { 1.000 1.000 1.000 }
+
+	textured_emblem = {
+		texture = "ff_UNL_burgundy_added_qt9f1p10qzxmj.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_UNL_burgundy_added_3khvmurg66uu.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.55 0.55 } }
+	}
+}

@@ -20022,7 +20022,7 @@
 				size = 42052
 			}
 		}
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = algonquian
 				religion = animist
@@ -20198,7 +20198,7 @@
 		}
 	}
 	s:STATE_INDIANA = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = algonquian
 				religion = animist
@@ -20747,7 +20747,7 @@
 		}
 	}
 	s:STATE_IOWA = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = siouan
 				religion = animist
@@ -22291,7 +22291,7 @@
 		}
 	}
 	s:STATE_KANSAS = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = caddoan
 				religion = animist
@@ -29293,7 +29293,7 @@
 			}
 	}
 	s:STATE_MICHIGAN = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = algonquian
 				religion = animist
@@ -30003,7 +30003,7 @@
 		}
 	}
 	s:STATE_MINNESOTA = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = siouan
 				religion = animist
@@ -30593,7 +30593,7 @@
 				size = 12409
 			}
 		}
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = muskogean
 				religion = animist
@@ -30625,7 +30625,7 @@
 				size = 15640
 			}
 		}
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = caddoan
 				religion = animist
@@ -31833,7 +31833,7 @@
 		}
 	}
 	s:STATE_NEBRASKA = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = caddoan
 				religion = animist
@@ -35060,7 +35060,7 @@
 		}
 	}
 	s:STATE_NORTH_DAKOTA = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = dakota
 				religion = animist
@@ -35892,7 +35892,7 @@
 		}
 	}
 	s:STATE_OHIO = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = algonquian
 				religion = animist
@@ -45917,7 +45917,7 @@
 		}
 	}
 	s:STATE_SOUTH_DAKOTA = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = dakota
 				religion = animist
@@ -54683,7 +54683,7 @@
 		}
 	}
 	s:STATE_WISCONSIN = {
-		region_state:QUE = {
+		region_state:OLQ = {
 			create_pop = {
 				culture = siouan
 				religion = animist

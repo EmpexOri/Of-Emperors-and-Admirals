@@ -122,3 +122,47 @@ X78 = { # X78
 		}
 	}
 }
+
+OLQ = { # OLQ
+	flag_definition = {
+		coa = OLQ
+		allow_overlord_canton = no
+		subject_canton = OLQ
+		priority = 1
+	}
+}
+
+X91 = { # X91
+	flag_definition = {
+		coa = X91
+		allow_overlord_canton = no
+		subject_canton = X91
+		priority = 1
+	}
+}
+SLV = { # SLV
+	flag_definition = {
+		coa = SLV
+		allow_overlord_canton = no
+		subject_canton = SLV
+		priority = 1
+	}
+}
+
+PFK = { # PFK
+	flag_definition = {
+		coa = PFK
+		allow_overlord_canton = no
+		subject_canton = PFK
+		priority = 1
+	}
+}
+
+X77 = { # X77
+	flag_definition = {
+		coa = X77
+		allow_overlord_canton = no
+		subject_canton = X77
+		priority = 1
+	}
+}

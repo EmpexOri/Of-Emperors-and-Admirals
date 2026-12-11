@@ -428,6 +428,12 @@
 			type = dominion
 		}
 	}
+	c:QUE ?= {
+		create_diplomatic_pact = {
+			country = c:OLQ
+			type = colony
+		}
+	}
 	c:ABA ?= {
 		create_diplomatic_pact = {
 			country = c:NEN

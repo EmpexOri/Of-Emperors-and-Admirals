@@ -7803,6 +7803,17 @@ REPLACE_OR_CREATE:QUE ?= {
 	capital = STATE_QUEBEC
 }
 
+# The Ollannais Quarter: the subject of Ceanada covering its old United
+# States interior territories.
+REPLACE_OR_CREATE:OLQ ?= {
+	color = { 196 164 45 }
+	country_type = colonial
+	tier = principality
+	cultures = { neo-canada_colony-dynamic-irish-culture-num1 }
+	religion = protestant
+	capital = STATE_MISSOURI
+}
+
 REPLACE_OR_CREATE:QWR ?= {
 	color = { 112 169 199 }
 	country_type = unrecognized
