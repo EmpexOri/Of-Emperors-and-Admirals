@@ -1,4 +1,4 @@
-BUILDINGS = {
+﻿BUILDINGS = {
 	# 95_economic_rebalance.txt
 	s:STATE_ABU_DHABI = {
 		region_state:V20 = {
@@ -164,12 +164,12 @@ BUILDINGS = {
 		}
 	}
 	s:STATE_BOLIVAR = {
-		region_state:X26 = {
+		region_state:X36 = {
 			create_building = {
 				building = "building_trade_center"
 				add_ownership = {
 					country = {
-						country = c:X26
+						country = c:X36
 						levels = 1
 					}
 				}
@@ -2786,13 +2786,13 @@ BUILDINGS = {
 		}
 	}
 	s:STATE_BOLIVAR = {
-		region_state:X26 = {
+		region_state:X36 = {
 			create_building = {
 				building = "building_materials_works"
 				add_ownership = {
 					building = {
 						type = building_materials_works
-						country = c:X26
+						country = c:X36
 						levels = 1
 						region = STATE_BOLIVAR
 					}
@@ -16957,13 +16957,13 @@ BUILDINGS = {
 		}
 	}
 	s:STATE_BOLIVAR = {
-		region_state:X26 = {
+		region_state:X36 = {
 			
 			create_building = {
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:X26
+						country = c:X36
 						levels = 1
 					}
 				}
@@ -16975,7 +16975,7 @@ BUILDINGS = {
 				add_ownership = {
 					building = {
 						type = building_iron_mine
-						country = c:X26
+						country = c:X36
 						levels = 1
 						region = STATE_BOLIVAR
 					}
@@ -16988,7 +16988,7 @@ BUILDINGS = {
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:X26
+						country = c:X36
 						levels = 1
 						region = STATE_BOLIVAR
 					}
@@ -17000,7 +17000,7 @@ BUILDINGS = {
 				building = "building_government_administration"
 				add_ownership = {
 					country = {
-						country = c:X26
+						country = c:X36
 						levels = 2
 					}
 				}
@@ -17011,7 +17011,7 @@ BUILDINGS = {
 				building = "building_port"
 				add_ownership = {
 					country = {
-						country = c:X26
+						country = c:X36
 						levels = 1
 					}
 				}
@@ -28644,14 +28644,12 @@ BUILDINGS = {
 				reserves = 1
 				activate_production_methods = { }
 			}
-		}
-		region_state:LUS = {
 			
 			create_building = {
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:LUS
+						country = c:PFK
 						levels = 1
 					}
 				}
@@ -28663,7 +28661,7 @@ BUILDINGS = {
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:LUS
+						country = c:PFK
 						levels = 1
 						region = STATE_GUYENNE
 					}
@@ -28676,7 +28674,7 @@ BUILDINGS = {
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:LUS
+						country = c:PFK
 						levels = 2
 						region = STATE_GUYENNE
 					}
@@ -28689,7 +28687,7 @@ BUILDINGS = {
 				add_ownership = {
 					building = {
 						type = building_manor_house
-						country = c:LUS
+						country = c:PFK
 						levels = 1
 						region = STATE_GUYENNE
 					}

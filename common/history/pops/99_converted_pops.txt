@@ -1,4 +1,4 @@
-POPS = {
+﻿POPS = {
 	s:STATE_ABRUZZO = {
 		region_state:KOA = {
 			create_pop = {
@@ -6268,7 +6268,7 @@ POPS = {
 		}
 	}
 	s:STATE_BOLIVAR = {
-		region_state:X26 = {
+		region_state:X36 = {
 			create_pop = {
 				culture = cariban
 				religion = animist
@@ -6354,8 +6354,6 @@ POPS = {
 				religion = catholic
 				size = 19533
 			}
-		}
-		region_state:X36 = {
 			create_pop = {
 				culture = cariban
 				religion = animist
@@ -17846,8 +17844,6 @@ POPS = {
 				religion = catholic
 				size = 107114
 			}
-		}
-		region_state:LUS = {
 			create_pop = {
 				culture = occitan
 				religion = catholic
