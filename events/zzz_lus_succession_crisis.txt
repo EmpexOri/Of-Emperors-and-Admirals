@@ -157,6 +157,12 @@ lus_succession_crisis.4 = {
 				25 = { trigger_event = { id = oea_emmist_modernization.1 days = 150 popup = yes } }
 				25 = { trigger_event = { id = oea_emmist_modernization.1 days = 180 popup = yes } }
 			}
+			# The colonial crisis opens 4-5 years into Emma's reign.
+			random_list = {
+				33 = { trigger_event = { id = oea_colonial_crisis.1 days = 1460 popup = yes } }
+				34 = { trigger_event = { id = oea_colonial_crisis.1 days = 1642 popup = yes } }
+				33 = { trigger_event = { id = oea_colonial_crisis.1 days = 1825 popup = yes } }
+			}
 		}
 	}
 
@@ -177,6 +183,12 @@ lus_succession_crisis.5 = {
 
 	immediate = {
 		remove_variable = lus_admiralty_active
+		# The Demetrist consolidation is a royalist project: it collapses
+		# the moment the Republic is proclaimed.
+		if = {
+			limit = { has_variable = lus_consolidation_active }
+			lus_consolidation_failure_effect = yes
+		}
 		if = {
 			limit = { NOT = { has_law = law_type:law_presidential_republic } }
 			activate_law = law_type:law_presidential_republic
@@ -206,6 +218,9 @@ lus_succession_crisis.5 = {
 		}
 		ig:ig_trade_unions ?= { add_ruling_interest_group = yes }
 		lus_release_lacerda = yes
+		# The Republic of Lies journal and the anarchy appear only at the end
+		# of the Republic's first election (seven months after proclamation).
+		trigger_event = { id = oea_lacerdist_republic.1 days = 210 popup = yes }
 	}
 
 	option = {

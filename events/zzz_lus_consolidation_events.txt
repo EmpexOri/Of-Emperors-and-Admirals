@@ -9,6 +9,12 @@ lus_consolidation.0 = {
 	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 	event_image = { video = "unspecific_ruler_speaking_to_people" }
 
+	# The consolidation JEs are only added if the country is still a monarchy
+	# when the event fires (it is scheduled 45 days after the Demetrist victory).
+	trigger = {
+		has_law_or_variant = law_type:law_monarchy
+	}
+
 	immediate = {
 		add_journal_entry = { type = je_lus_consolidation_meta }
 		add_journal_entry = { type = je_lus_pennant }

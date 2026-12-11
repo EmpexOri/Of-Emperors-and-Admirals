@@ -12,6 +12,15 @@ je_lus_consolidation_meta = {
 
 	on_monthly_pulse = {
 		effect = {
+			# The consolidation is a Demetrist royal project: if the crown
+			# loses the monarchy, the whole effort collapses.
+			if = {
+				limit = {
+					NOT = { has_law_or_variant = law_type:law_monarchy }
+					NOT = { has_variable = lus_consolidation_failed }
+				}
+				lus_consolidation_failure_effect = yes
+			}
 			scope:journal_entry = {
 				set_bar_progress = {
 					name = lus_consolidation_progress_bar
@@ -50,6 +59,14 @@ je_lus_consolidation_meta = {
 			custom_tooltip = { text = je_lus_consolidation_voting_failed_tt lus_consolidation_disallowed_voting = yes }
 		}
 		effect = { lus_consolidation_failure_effect = yes }
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { custom_tooltip = { text = je_lus_consolidation_failed_tt has_variable = lus_consolidation_failed } }
 	}
 
 	outcome = {
@@ -129,6 +146,7 @@ je_lus_ascendancy = {
 		color = "gold_positive"
 		conclusion_desc = je_standard_completion_conclusion_desc
 		trigger = {
+			has_law_or_variant = law_type:law_monarchy
 			custom_tooltip = {
 				text = je_lus_ascendancy_government_tt
 				ig:ig_landowners ?= { is_in_government = yes }
@@ -181,6 +199,7 @@ je_lus_doctrine = {
 		color = "gold_positive"
 		conclusion_desc = je_standard_completion_conclusion_desc
 		trigger = {
+			has_law_or_variant = law_type:law_monarchy
 			OR = {
 				has_law_or_variant = law_type:law_traditionalism
 				has_law_or_variant = law_type:law_interventionism

@@ -2,6 +2,7 @@
 l_english:
  je_oea_colonial_crisis:0 "The Colonial Question"
  je_oea_colonial_crisis_reason:0 "The Empress's reforms have crossed the oceans. Over one year, the great colonies will table their demands: independence, or Dominion status. Every refusal will be remembered when the year is out."
+ je_oea_colonial_crisis_done_tt:0 "The year of negotiations has ended"
  oea_colonial_crisis.1.t:0 "The Winds of Liberty"
  oea_colonial_crisis.1.d:0 "Word of the Empress's reforms has crossed the oceans. In the viceregal courts of the Americas, ministers and planters alike have drawn the obvious conclusion: if the old order can be swept away in the capital, it can be swept away in the colonies too."
  oea_colonial_crisis.1.f:0 "For two hundred and fifty years the colonies paid their dues and kept their peace, governed by vice-kings in the Empress's name. Now the salons of Demetria Nova hum with talk of natural rights, the assemblies of Cabrália Setentrional and Arualdia draft petitions for self-rule, and even the loyal islands of Santa Emma watch and wait. Over the coming year the envoys will sail and the demands will be tabled, and Empress Emma must decide what kind of empire this is to be.\n\nThe colonies have been given their year. The crown will be given its answers."

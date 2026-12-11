@@ -4,13 +4,6 @@ je_oea_colonial_crisis = {
 	icon = "gfx/interface/icons/event_icons/event_protest.dds"
 	group = je_group_historical_content
 
-	activation_description = { always = yes }
-
-	is_shown_when_inactive = {
-		c:LUS ?= this
-		NOT = { has_variable = oea_colonial_crisis_done }
-	}
-
 	timeout = 365
 
 	outcome = {
@@ -19,7 +12,10 @@ je_oea_colonial_crisis = {
 		color = "gold_positive"
 		conclusion_desc = je_standard_completion_conclusion_desc
 		trigger = {
-			has_variable = oea_colonial_crisis_done
+			custom_tooltip = {
+				text = je_oea_colonial_crisis_done_tt
+				has_variable = oea_colonial_crisis_done
+			}
 		}
 	}
 

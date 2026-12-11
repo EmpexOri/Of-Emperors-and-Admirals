@@ -1,8 +1,8 @@
 namespace = oea_colonial_crisis
 
-# Starter event: fires 2-3 years after the Emmist modernization completes
-# (hooked in oea_emmist_modernization.2). Opens the one-year colonial crisis
-# journal and schedules the negotiation events across the year.
+# Starter event: fires 4-5 years into Emma's reign (hooked in
+# lus_succession_crisis.4). Opens the one-year colonial crisis journal
+# and schedules the negotiation events across the year.
 oea_colonial_crisis.1 = {
 	type = country_event
 	placement = ROOT
