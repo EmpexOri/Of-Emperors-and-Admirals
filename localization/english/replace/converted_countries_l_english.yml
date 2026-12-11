@@ -68,6 +68,15 @@
  QUE_ADJ: "Ceanada"
  QUE_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
 
+ OLQ: "The Ollannais Quarter"
+ dyn_c_olq_colony: "The Ollannais Quarter"
+ dyn_c_olq_monarchy: "Ollannais Crownland"
+ dyn_c_olq_republic: "Ollannais Republic"
+ dyn_c_olq_council: "Ollannais Communes"
+ dyn_c_olq_nationalist: "Ollannais State"
+ OLQ_ADJ: "Ollannais"
+ OLQ_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
+
  NEN: "New Albion"
  dyn_c_nen_colony: "Dominion of New Albion"
  dyn_c_nen_monarchy: "Kingdom of Albion"
@@ -102,8 +111,8 @@
  X36_ADJ: "Frederiksted"
  X36_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
 
- X26: "Portofrankia Colombia"
- X26_ADJ: "Portofrankia Colombian"
+ X26: "Guyane"
+ X26_ADJ: "Guyanese"
  X26_FLAVOR_TEXT: "$GENERIC_FLAVOR_TEXT$"
 
  CAL: "Shinsenkyo"

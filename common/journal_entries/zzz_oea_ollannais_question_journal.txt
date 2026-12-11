@@ -1,0 +1,74 @@
+# The Ollannais Question: Ceanada asks itself whether Alba's segregated
+# Dutch-American territory should finally be integrated into Ceanada.
+# Activates when Ceanada researches Empiricism or Mass Communication, and
+# completes when Ceanada looks modern and inclusive enough to be trusted
+# with the Quarter. Completion sends Ceanada's Request to Alba.
+je_oea_ollannais_question = {
+	icon = "gfx/interface/icons/event_icons/event_election.dds"
+	group = je_group_historical_content
+
+	is_shown_when_inactive = {
+		c:QUE ?= this
+		OR = {
+			has_technology_researched = empiricism
+			has_technology_researched = mass_communication
+		}
+	}
+
+	possible = {
+		c:QUE ?= this
+		OR = {
+			has_technology_researched = empiricism
+			has_technology_researched = mass_communication
+		}
+	}
+
+	# The question enters Parliament with a blast of pamphlets and speeches.
+	immediate = {
+		trigger_event = { id = oea_ollannais_question.2 popup = yes }
+	}
+
+	# If the Quarter is gone or has left Ceanada's grasp, the question is moot.
+	invalid = {
+		OR = {
+			NOT = { exists = c:OLQ }
+			NOT = { exists = c:ABA }
+			AND = {
+				exists = c:OLQ
+				c:OLQ ?= { NOT = { is_subject_of = c:QUE } }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			OR = {
+				NOT = { has_law_or_variant = law_type:law_national_supremacy }
+				NOT = { is_subject_of = c:ABA }
+			}
+			OR = {
+				has_law_or_variant = law_type:law_census_voting
+				has_law_or_variant = law_type:law_universal_suffrage
+			}
+			OR = {
+				has_law_or_variant = law_type:law_public_schools
+				has_law_or_variant = law_type:law_private_schools
+			}
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = oea_ollannais_question_done
+				c:ABA = {
+					trigger_event = { id = oea_ollannais_question.1 popup = yes }
+				}
+			}
+		}
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

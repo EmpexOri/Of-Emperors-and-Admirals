@@ -262,3 +262,86 @@ X77 = {
 		instance = { position = { 0.5 0.5 } scale = { 0.55 0.55 } }
 	}
 }
+
+CAL = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 1.000 0.502 0.251 }
+	color2 = rgb { 0.549 0.035 0.027 }
+	color3 = rgb { 1.000 1.000 1.000 }
+
+	textured_emblem = {
+		texture = "ff_CAL_added_ucdz56debbev.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 0.4 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_CAL_copy_1frag3c16zgq4h.tga"
+		instance = { position = { 0.35 0.5 } scale = { 0.7 0.7 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_CAL_added_2hu4esqrgcbk.tga"
+		instance = { position = { 0.35 0.5 } scale = { 0.6 0.6 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_CAL_custom_9ltr58yxwqc0.tga"
+		instance = { position = { 0.3505 0.5003 } scale = { 0.3455 0.5356 } }
+	}
+}
+
+X31 = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.678 0.078 0.094 }
+	color2 = rgb { 0.961 0.945 0.910 }
+	color3 = rgb { 0.776 0.639 0.361 }
+
+	textured_emblem = {
+		texture = "ff_X31_added_16okzpnm9sr3r.tga"
+		instance = { position = { 0.6 0.5 } scale = { 0.7 0.7 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_X31_custom_efbr0xsvc86r.tga"
+		instance = { position = { 0.6 0.5 } scale = { 0.2404 0.3743 } }
+	}
+}
+
+ALK = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.059 0.098 0.302 }
+	color2 = rgb { 1.000 1.000 1.000 }
+	color3 = rgb { 1.000 1.000 1.000 }
+
+	textured_emblem = {
+		texture = "ff_ALK_added_1rzu54wj9j8lm.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.65 0.65 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_ALK_added_16a7si11xspgo4.tga"
+		instance = { position = { 0.5 0.5 } scale = { 0.7 0.7 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_ALK_added_18xda7w2uuqae.tga"
+		instance = { position = { 0.5 0.25 } scale = { 1 1 } }
+	}
+}
+
+NEN = {
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 0.616 0.133 0.133 }
+	color2 = rgb { 0.549 0.035 0.027 }
+	color3 = rgb { 0.035 0.349 0.212 }
+
+	textured_emblem = {
+		texture = "ff_NEN_added_1ef1z51uefh3x.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+
+	textured_emblem = {
+		texture = "ff_NEN_added_c057ftrxyoat.tga"
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+}

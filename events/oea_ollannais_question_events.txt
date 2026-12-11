@@ -1,0 +1,167 @@
+namespace = oea_ollannais_question
+
+# The Ollannais Question: the question of the Quarter enters the Ceanadian
+# Parliament, and with it the whole history of the Dutch in Cabralia.
+oea_ollannais_question.2 = {
+	type = country_event
+	placement = ROOT
+	title = oea_ollannais_question.2.t
+	desc = oea_ollannais_question.2.d
+	flavor = oea_ollannais_question.2.f
+	icon = "gfx/interface/icons/event_icons/event_election.dds"
+	event_image = { video = "unspecific_politicians_arguing" }
+
+	fire_only_once = yes
+
+	trigger = {
+		exists = c:OLQ
+	}
+
+	option = {
+		name = oea_ollannais_question.2.a
+		default_option = yes
+	}
+}
+
+# Ceanada's Request: the Ceanadian Parliament has formally asked Alba to
+# integrate the Ollannais Quarter into Ceanada. Alba answers with one of
+# three verdicts.
+oea_ollannais_question.1 = {
+	type = country_event
+	placement = ROOT
+	title = oea_ollannais_question.1.t
+	desc = oea_ollannais_question.1.d
+	flavor = oea_ollannais_question.1.f
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
+	event_image = { video = "ep2_intellectual_writer" }
+
+	fire_only_once = yes
+
+	trigger = {
+		exists = c:OLQ
+		c:OLQ ?= { is_subject_of = c:QUE }
+	}
+
+	# Alba grants the request outright: the Quarter is annexed into Ceanada
+	# and its territory is incorporated.
+	option = {
+		name = oea_ollannais_question.1.a
+		default_option = yes
+		c:OLQ = {
+			every_scope_state = {
+				set_state_type = incorporated
+			}
+		}
+		c:QUE = {
+			set_variable = oea_olq_annexation_mandate
+			annex = c:OLQ
+			trigger_event = { id = oea_ollannais_question.3 popup = yes }
+		}
+	}
+
+	# Alba sells the Quarter: Ceanada gets it, but pays Alba 2500 per week
+	# for twenty-five years.
+	option = {
+		name = oea_ollannais_question.1.b
+		c:OLQ = {
+			every_scope_state = {
+				set_state_type = incorporated
+			}
+		}
+		c:QUE = {
+			set_variable = oea_olq_annexation_mandate
+			add_modifier = {
+				name = oea_olq_annexation_payments
+				days = 9125
+			}
+			annex = c:OLQ
+			trigger_event = { id = oea_ollannais_question.4 popup = yes }
+		}
+		c:ABA = {
+			add_modifier = {
+				name = oea_olq_annexation_income
+				days = 9125
+			}
+		}
+	}
+
+	# Alba refuses: the Quarter is taken out of Ceanada's hands entirely and
+	# reorganized as a dominion of Alba itself.
+	option = {
+		name = oea_ollannais_question.1.c
+		c:QUE = {
+			remove_diplomatic_pact = {
+				country = c:OLQ
+				type = colony
+			}
+		}
+		c:ABA = {
+			create_diplomatic_pact = {
+				country = c:OLQ
+				type = dominion
+			}
+		}
+		c:OLQ = {
+			change_relations = { country = c:QUE value = -25 }
+			change_relations = { country = c:ABA value = 10 }
+		}
+		c:QUE = {
+			trigger_event = { id = oea_ollannais_question.5 popup = yes }
+		}
+	}
+}
+
+# Alba has granted the request: the Quarter is Ceanadian, fences and all.
+oea_ollannais_question.3 = {
+	type = country_event
+	placement = ROOT
+	title = oea_ollannais_question.3.t
+	desc = oea_ollannais_question.3.d
+	flavor = oea_ollannais_question.3.f
+	icon = "gfx/interface/icons/event_icons/event_election.dds"
+	event_image = { video = "unspecific_politicians_arguing" }
+
+	fire_only_once = yes
+
+	option = {
+		name = oea_ollannais_question.3.a
+		default_option = yes
+	}
+}
+
+# Alba has sold the Quarter: the union is done, and the bill has begun.
+oea_ollannais_question.4 = {
+	type = country_event
+	placement = ROOT
+	title = oea_ollannais_question.4.t
+	desc = oea_ollannais_question.4.d
+	flavor = oea_ollannais_question.4.f
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
+	event_image = { video = "unspecific_signed_contract" }
+
+	fire_only_once = yes
+
+	option = {
+		name = oea_ollannais_question.4.a
+		default_option = yes
+	}
+}
+
+# Alba has refused: the Quarter is taken from Ceanada and given its own
+# dominion under the Alban crown.
+oea_ollannais_question.5 = {
+	type = country_event
+	placement = ROOT
+	title = oea_ollannais_question.5.t
+	desc = oea_ollannais_question.5.d
+	flavor = oea_ollannais_question.5.f
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+	event_image = { video = "unspecific_politicians_arguing" }
+
+	fire_only_once = yes
+
+	option = {
+		name = oea_ollannais_question.5.a
+		default_option = yes
+	}
+}

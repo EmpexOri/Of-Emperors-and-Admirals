@@ -154,7 +154,7 @@ PFK = { # PFK
 		coa = PFK
 		allow_overlord_canton = no
 		subject_canton = PFK
-		priority = 1
+		priority = 1000000
 	}
 }
 
@@ -164,5 +164,41 @@ X77 = { # X77
 		allow_overlord_canton = no
 		subject_canton = X77
 		priority = 1
+	}
+}
+
+CAL = { # CAL
+	flag_definition = {
+		coa = CAL
+		allow_overlord_canton = no
+		subject_canton = CAL
+		priority = 1
+	}
+}
+
+X31 = { # X31
+	flag_definition = {
+		coa = X31
+		allow_overlord_canton = yes
+		subject_canton = X31
+		priority = 1
+	}
+}
+
+ALK = { # ALK
+	flag_definition = {
+		coa = ALK
+		allow_overlord_canton = no
+		subject_canton = ALK
+		priority = 1000000
+	}
+}
+
+NEN = { # NEN
+	flag_definition = {
+		coa = NEN
+		allow_overlord_canton = no
+		subject_canton = NEN
+		priority = 1000000
 	}
 }
