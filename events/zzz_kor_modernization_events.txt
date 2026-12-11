@@ -1,0 +1,453 @@
+namespace = kor_modernization
+
+kor_modernization.0 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.0.t
+	desc = kor_modernization.0.d
+	flavor = kor_modernization.0.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+	fire_only_once = yes
+
+	option = {
+		name = kor_modernization.0.a
+		default_option = yes
+	}
+}
+
+# Army demands a secret stockpile of weapons
+kor_modernization.1 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.1.t
+	desc = kor_modernization.1.d
+	flavor = kor_modernization.1.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_variable = korea_cooldown_var }
+	}
+
+	hidden_effect = {
+		set_variable = {
+			name = korea_cooldown_var
+			days = 90
+		}
+	}
+
+	option = {
+		name = kor_modernization.1.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_add_2_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 2 name = kor_sovereignity_progress_bar }
+			}
+		}
+		custom_tooltip = {
+			text = kor_sub_1_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -1 name = kor_capitalism_progress_bar }
+			}
+		}
+		add_modifier = {
+			name = kor_secret_stockpile
+			days = normal_modifier_time
+		}
+	}
+
+	option = {
+		name = kor_modernization.1.b
+		custom_tooltip = {
+			text = kor_sub_1_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -1 name = kor_sovereignity_progress_bar }
+			}
+		}
+	}
+}
+
+# Tianlan offers investment rights
+kor_modernization.2 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.2.t
+	desc = kor_modernization.2.d
+	flavor = kor_modernization.2.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+	fire_only_once = yes
+
+	option = {
+		name = kor_modernization.2.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_sub_1_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -1 name = kor_sovereignity_progress_bar }
+			}
+		}
+		custom_tooltip = {
+			text = kor_add_2_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 1 name = kor_capitalism_progress_bar }
+			}
+		}
+	}
+}
+
+# Tianlan offers large subsidy
+kor_modernization.3 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.3.t
+	desc = kor_modernization.3.d
+	flavor = kor_modernization.3.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	option = {
+		name = kor_modernization.3.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_sub_1_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -1 name = kor_sovereignity_progress_bar }
+			}
+		}
+	}
+}
+
+# Tianlan lost a war
+kor_modernization.4 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.4.t
+	desc = kor_modernization.4.d
+	flavor = kor_modernization.4.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	option = {
+		name = kor_modernization.4.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_add_2_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 2 name = kor_sovereignity_progress_bar }
+			}
+		}
+	}
+}
+
+# Isolationism debate
+kor_modernization.5 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.5.t
+	desc = kor_modernization.5.d
+	flavor = kor_modernization.5.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_variable = korea_cooldown_var }
+	}
+
+	hidden_effect = {
+		set_variable = {
+			name = korea_cooldown_var
+			days = 90
+		}
+	}
+
+	option = {	# We need to get rid of insolationism
+		name = kor_modernization.5.a
+		add_journal_entry = { type = je_kor_modernization_isolationism_debate }
+		default_option = yes
+	}
+	option = {	# Strenghten integration in the Chinese market
+		name = kor_modernization.5.b
+		custom_tooltip = {
+			text = kor_sub_1_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -1 name = kor_sovereignity_progress_bar }
+			}
+		}
+		custom_tooltip = {
+			text = kor_add_1_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 1 name = kor_capitalism_progress_bar }
+			}
+		}
+	}
+	option = {	# No action
+		name = kor_modernization.5.c	
+	}
+	
+}
+
+# Isolationism reform successful
+kor_modernization.6 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.6.t
+	desc = kor_modernization.6.d
+	flavor = kor_modernization.6.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	fire_only_once = yes
+
+	option = {
+		name = kor_modernization.6.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_add_1_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 1 name = kor_sovereignity_progress_bar }
+			}
+		}
+		custom_tooltip = {
+			text = kor_add_1_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 1 name = kor_capitalism_progress_bar }
+			}
+		}
+	}
+}
+
+# Isolationism reform failed
+kor_modernization.7 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.7.t
+	desc = kor_modernization.7.d
+	flavor = kor_modernization.7.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+	fire_only_once = yes
+
+	option = {
+		name = kor_modernization.7.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_sub_1_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -1 name = kor_sovereignity_progress_bar }
+			}
+		}
+		custom_tooltip = {
+			text = kor_sub_1_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -1 name = kor_capitalism_progress_bar }
+			}
+		}
+	}
+}
+
+# First Chaebol
+kor_modernization.8 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.8.t
+	desc = kor_modernization.8.d
+	flavor = kor_modernization.8.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_variable = korea_cooldown_var }
+	}
+
+	hidden_effect = {
+		set_variable = {
+			name = korea_cooldown_var
+			days = 90
+		}
+		set_global_variable = kor_first_chaebol
+	}
+
+	option = {	# Use government funds to support it
+		name = kor_modernization.8.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_add_2_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 2 name = kor_capitalism_progress_bar }
+			}
+		}
+		add_modifier = {
+			name = kor_chaebol_experiments
+			days = long_modifier_time
+		}
+		add_company = company_type:company_shinsagae
+		company:company_shinsagae = {
+			set_company_establishment_date = 1825.1.1
+			set_company_state_region = s:STATE_BUSAN
+		}
+		random_scope_state = {
+			limit = {
+				state_region = s:STATE_BUSAN
+			}
+			create_building = {
+				building = building_food_industry
+				add_ownership = {
+					company = {
+						type = company_shinsagae
+						country = ROOT
+						levels = 5
+					}
+				}
+				reserves=1
+				activate_production_methods={ "pm_disabled_canning" "pm_sweeteners" "pm_manual_dough_processing" "pm_disabled_distillery"  }
+			}
+		}
+	}
+	option = {	# This is not in our interest
+		name = kor_modernization.8.b
+	}
+}
+
+# Economic centralization debate
+kor_modernization.9 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.9.t
+	desc = kor_modernization.9.d
+	flavor = kor_modernization.9.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_variable = korea_cooldown_var }
+	}
+
+	hidden_effect = {
+		set_variable = {
+			name = korea_cooldown_var
+			days = 90
+		}
+	}
+
+	option = {	# Market forces will lead the changes
+		name = kor_modernization.9.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_add_2_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 2 name = kor_capitalism_progress_bar }
+			}
+		}
+		activate_law = law_type:law_market_led_development
+	}
+	option = {	# Heavy industry is necessary for our sovereignity
+		name = kor_modernization.9.b
+		custom_tooltip = {
+			text = kor_add_2_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 2 name = kor_sovereignity_progress_bar }
+			}
+		}
+		activate_law = law_type:law_concentrated_industry
+	}
+	option = {	# Local power structures serve the people best
+		name = kor_modernization.9.c
+		custom_tooltip = {
+			text = kor_sub_2_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -2 name = kor_capitalism_progress_bar }
+			}
+		}
+		activate_law = law_type:law_dispersed_industry
+	}
+	option = {	# This is not in our interest
+		name = kor_modernization.9.d
+	}
+}
+
+# Education debate
+kor_modernization.10 = {
+	type = country_event
+	placement = ROOT
+	title = kor_modernization.10.t
+	desc = kor_modernization.10.d
+	flavor = kor_modernization.10.f
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_variable = korea_cooldown_var }
+	}
+
+	hidden_effect = {
+		set_variable = {
+			name = korea_cooldown_var
+			days = 90
+		}
+	}
+
+	option = {	# Confucian classics should be taught to all
+		name = kor_modernization.10.a
+		default_option = yes
+		custom_tooltip = {
+			text = kor_sub_2_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = -2 name = kor_capitalism_progress_bar }
+			}
+		}
+		activate_law = law_type:law_religious_schools
+	}
+	option = {	# Private schools offer the best possible education - for those who can pay
+		name = kor_modernization.10.b
+		custom_tooltip = {
+			text = kor_add_2_cap_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 2 name = kor_capitalism_progress_bar }
+			}
+		}
+		activate_law = law_type:law_private_schools
+	}
+	option = {	# Public education can foster national spirit
+		name = kor_modernization.10.c
+		custom_tooltip = {
+			text = kor_add_2_sov_tt
+			je:je_kor_modernization = {
+				add_progress = { value = 2 name = kor_sovereignity_progress_bar }
+			}
+		}
+		activate_law = law_type:law_public_schools
+	}
+	option = {	# This is not in our interest
+		name = kor_modernization.10.d
+	}
+}
+
+# # Fate of Jeju
+# kor_modernization.10 = {
+# 	type = country_event
+# 	placement = ROOT
+# 	title = kor_modernization.10.t
+# 	desc = kor_modernization.10.d
+# 	flavor = kor_modernization.10.f
+# 	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+# 	event_image = { video = "unspecific_ruler_speaking_to_people" }
+
+# 	option = {	# Petition China to negotiate on our behalf
+# 		name = kor_modernization.10.a
+# 		default_option = yes
+# 		je:je_kor_modernization = {
+# 			add_progress = { value = -1 name = kor_sovereignity_progress_bar }
+# 		}
+# 	}
+# 	option = {	# We will get it back by ourselves
+# 		name = kor_modernization.10.b
+# 	}
+# }

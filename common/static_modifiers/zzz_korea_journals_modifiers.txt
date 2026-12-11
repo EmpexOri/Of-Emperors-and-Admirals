@@ -1,0 +1,23 @@
+kor_secret_stockpile = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	unit_offense_mult = 0.1
+	unit_defense_mult = 0.1
+	country_military_goods_cost_mult = -0.25
+	building_group_bg_military_throughput_add = -0.25
+}
+
+kor_chaebol_experiments = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	country_max_companies_add = 1
+}
+
+# lus_succession_unrest_modifier = {
+# 	icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds
+# 	state_radicals_from_political_movements_mult = 0.25
+# }
+
+# lus_succession_riots_modifier = {
+# 	icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds
+# 	state_radicals_from_political_movements_mult = 0.5
+# 	state_lower_strata_standard_of_living_add = -1
+# }

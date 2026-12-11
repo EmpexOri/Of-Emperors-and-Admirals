@@ -1,0 +1,273 @@
+# Samsung
+company_samsung = {
+	icon = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_SEOUL }
+
+	building_types = {
+		building_electrics_industry
+		building_oil_rig
+		building_motor_industry
+	}
+
+	extension_building_types = {
+		building_shipyard
+		building_tooling_workshop
+	}
+
+	possible_prestige_goods = {
+		prestige_good_samsung_phone
+	}
+
+	potential = {
+		has_interest_marker_in_region = sr:region_northeast_asia
+	}
+
+	attainable = {
+		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+			any_scope_state = {
+				state_region = s:STATE_SEOUL
+			}
+		}
+	}
+
+	possible = {
+        has_technology_researched = telephone
+		has_building_levels_in_state_region = {
+			region = STATE_SEOUL
+			building = building_electrics_industry
+			levels >= 5
+			is_incorporated = yes
+		}
+	}
+
+	prosperity_modifier = {
+		interest_group_ig_industrialists_pol_str_mult = 0.1
+		country_production_tech_research_speed_mult = 0.05
+        building_electrics_industry_throughput_add = 0.1
+		state_trade_advantage_mult = 0.1
+        state_birth_rate_mult = -0.025
+	}
+
+	ai_will_do = {
+		any_scope_state = {
+			state_region = s:STATE_SEOUL
+			is_incorporated = yes
+		}
+	}
+
+	ai_construction_targets = {
+		building_electrics_industry = {
+			level = 5
+			state_trigger = {
+				state_region = s:STATE_SEOUL
+			}
+		}
+	}
+
+	ai_weight = {
+		value = 3 # Higher base value for flavored companies
+	}
+}
+
+# Hanwha
+company_hanhwa = {
+	icon = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_SEOUL }
+
+	building_types = {
+		building_explosives_factory
+		building_power_plant
+		building_artillery_foundry
+	}
+
+	extension_building_types = {
+		building_shipyard
+		building_munition_plant
+	}
+
+	possible_prestige_goods = {
+		prestige_good_jajugoksapo
+	}
+
+	potential = {
+		has_interest_marker_in_region = sr:region_northeast_asia
+	}
+
+	attainable = {
+		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+			any_scope_state = {
+				state_region = s:STATE_SEOUL
+			}
+		}
+	}
+
+	possible = {
+		has_building_levels_in_state_region = {
+			region = STATE_SEOUL
+			building = building_explosives_factory
+			levels >= 5
+			is_incorporated = yes
+		}
+	}
+
+	prosperity_modifier = {
+		interest_group_ig_industrialists_pol_str_mult = 0.1
+        unit_army_offense_mult = 0.1
+        building_group_bg_mining_throughput_add = 0.1
+        state_birth_rate_mult = -0.025
+	}
+
+	ai_will_do = {
+		any_scope_state = {
+			state_region = s:STATE_SEOUL
+			is_incorporated = yes
+		}
+	}
+
+	ai_construction_targets = {
+		building_explosives_factory = {
+			level = 5
+			state_trigger = {
+				state_region = s:STATE_SEOUL
+			}
+		}
+	}
+
+	ai_weight = {
+		value = 3 # Higher base value for flavored companies
+	}
+}
+
+# Hyundai
+company_hyundai = {
+	icon = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_SEOUL }
+
+	building_types = {
+		building_automotive_industry
+		building_shipyard
+		building_steel_mill
+	}
+
+	extension_building_types = {
+		building_port
+        building_tooling_workshop
+	}
+
+	possible_prestige_goods = {
+		prestige_good_korean_liners
+	}
+
+	potential = {
+		has_interest_marker_in_region = sr:region_northeast_asia
+	}
+
+	attainable = {
+		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+			any_scope_state = {
+				state_region = s:STATE_SEOUL
+			}
+		}
+	}
+
+	possible = {
+        has_technology_researched = steelworking
+		has_technology_researched = hydraulic_cranes
+		has_building_levels_in_state_region = {
+			region = STATE_SEOUL
+			building = building_shipyard
+			levels >= 5
+			is_incorporated = yes
+		}
+	}
+
+	prosperity_modifier = {
+		interest_group_ig_industrialists_pol_str_mult = 0.1
+        ship_hull_damage_mult = 0.1
+        building_automotive_industry_throughput_add = 0.1
+        building_shipyard_throughput_add = 0.1
+        state_birth_rate_mult = -0.025
+	}
+
+	ai_will_do = {
+		any_scope_state = {
+			state_region = s:STATE_SEOUL
+			is_incorporated = yes
+		}
+	}
+
+	ai_construction_targets = {
+		building_explosives_factory = {
+			level = 5
+			state_trigger = {
+				state_region = s:STATE_SEOUL
+			}
+		}
+	}
+
+	ai_weight = {
+		value = 3 # Higher base value for flavored companies
+	}
+}
+
+company_shinsagae = {
+	icon = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
+
+	flavored_company = yes
+
+	preferred_headquarters = { STATE_BUSAN }
+
+	building_types = {
+		building_food_industry
+		building_textile_mill
+		building_furniture_manufactory
+	}
+
+	extension_building_types = {
+		building_cotton_plantation
+	}
+
+	possible_prestige_goods = {
+		prestige_good_generic_clothes
+	}
+
+	potential = {
+		has_interest_marker_in_region = sr:region_northeast_asia
+	}
+
+	attainable = {
+		# hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+		# 	any_scope_state = {
+		# 		state_region = s:STATE_BUSAN
+		# 	}
+		# }
+	}
+
+	possible = {	# possible only through JE
+		has_global_variable = kor_first_chaebol
+	}
+
+	prosperity_modifier = {
+		interest_group_ig_industrialists_pol_str_mult = 0.1
+		custom_tooltip = {
+            text = TREATY_SHIP_IN_BATTLE
+        }
+	}
+
+	ai_weight = {
+		value = 3 # Higher base value for flavored companies
+	}
+}
