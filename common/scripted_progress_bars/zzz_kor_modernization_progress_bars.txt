@@ -1,0 +1,139 @@
+kor_sovereignity_progress_bar = {
+	name = "kor_sovereignity_progress_bar_name"
+	desc = "kor_sovereignity_progress_bar_desc"
+
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	background_texture = "gfx/interface/progressbar/progressbar_gold.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+	marker = yes
+	# left_icon = "gfx/interface/progressbar/tokugawa_marker.dds"
+	# right_icon = "gfx/interface/progressbar/qing_dynasty_marker.dds"
+
+	start_value = 0
+	min_value = -10
+	max_value = 10
+	monthly_progress = {
+		progress_condition = {
+			limit = { NOT = { c:KOR = { is_subject_of = c:X40 } } }
+			add = { desc = "kor_progress_chinese_overlordship" value = 0.2 }
+		}
+		# progress_condition = {
+		# 	limit = { has_law_or_variant = law_type:law_isolationism }
+		# 	add = { desc = "kor_progress_isolationism" value = 0.5 }
+		# }
+		# # Army compared to Tianlan
+		# progress_condition = {
+		# 	limit = { scope:c:X40 = { army_power_projection < root.army_power_projection * 3 } }
+		# 	add = { desc = "kor_progress_army_projection" value = 0.3 }
+		# }
+		# progress_condition = {
+		# 	limit = { scope:c:X40 = { army_power_projection < root.army_power_projection * 2 } }
+		# 	add = { desc = "kor_progress_army_projection" value = 0.5 }
+		# }
+		# progress_condition = {
+		# 	limit = { scope:c:X40 = { army_power_projection < root.army_power_projection } }
+		# 	add = { desc = "kor_progress_army_projection" value = 0.1 }
+		# }
+		# # Navy compared to Japan
+		# progress_condition = {
+		# 	limit = { scope:c:JAP = { navy_power_projection < root.navy_power_projection * 3 } }
+		# 	add = { desc = "kor_progress_navy_projection" value = 0.3 }
+		# }
+		# progress_condition = {
+		# 	limit = { scope:c:JAP = { navy_power_projection < root.navy_power_projection * 2 } }
+		# 	add = { desc = "kor_progress_navy_projection" value = 0.5 }
+		# }
+		# progress_condition = {
+		# 	limit = { scope:c:JAP = { navy_power_projection < root.navy_power_projection } }
+		# 	add = { desc = "kor_progress_navy_projection" value = 0.7 }
+		# }
+		# # Tianlan no longer exists
+		# progress_condition = {
+		# 	limit = { scope:c:X40 = { exists = no } }
+		# 	add = { desc = "kor_progress_china_broken" value = 2 }
+		# }
+		# # Armed forces related
+		# progress_condition = {
+		# 	limit = { has_ruling_interest_group = ig_armed_forces }
+		# 	add = { desc = "kor_progress_armed_forces_in_government" value = 1 }
+		# }
+		# progress_condition = {
+		# 	limit = { has_law_or_variant = law_type:law_peasant_levies }
+		# 	add = { desc = "kor_progress_peasant_levies" value = -0.5 }
+		# }
+		# progress_condition = {
+		# 	limit = { has_law_or_variant = law_type:law_national_militia }
+		# 	add = { desc = "kor_progress_national_militia" value = 0.5 }
+		# }
+		# progress_condition = {
+		# 	limit = { has_law_or_variant = law_type:law_mass_conscription }
+		# 	add = { desc = "kor_progress_mass_conscription" value = 1 }
+		# }
+	}
+}
+
+kor_capitalism_progress_bar = {
+	name = "kor_capitalism_progress_bar_name"
+	desc = "kor_capitalism_progress_bar_desc"
+	
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	background_texture = "gfx/interface/progressbar/progressbar_gold.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+	marker = yes
+	# left_icon = "gfx/interface/progressbar/tokugawa_marker.dds"
+	# right_icon = "gfx/interface/progressbar/qing_dynasty_marker.dds"
+
+	start_value = 0
+	min_value = -10
+	max_value = 10
+	monthly_progress = {
+		progress_condition = {
+			limit = { c:KOR = { has_law_or_variant = law_type:law_state_religion } }
+			add = { desc = "kor_progress_state_religion" value = -0.1 }
+		}
+		progress_condition = {
+			limit = { 
+				any_company = {
+					is_company_type = company_type:company_shinsagae
+					company_is_prosperous = yes
+				}
+			}
+			add = { desc = "kor_progress_shinsagae" value = 0.1 }
+		}
+	}
+}
+
+kor_sovereignity_progress_bar_x40 = {
+	name = "kor_sovereignity_progress_bar_name"
+	desc = "kor_sovereignity_progress_bar_desc"
+	
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	background_texture = "gfx/interface/progressbar/progressbar_gold.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+	marker = yes
+
+	start_value = 0
+	min_value = -10
+	max_value = 10
+
+	monthly_progress = {
+		progress_condition = {
+			limit = {
+				OR = {
+					exists = c:KOR
+				}
+				# "scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar_x40)" > "scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar)"
+			}
+			add = {
+				desc = "kor_progr_ikfjdfjdiifdj"
+				value = {
+					value = global_var:kor_sovereignity_val
+					subtract = "scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar_x40)"
+				}
+			}
+		}
+	}
+}

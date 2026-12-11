@@ -1,0 +1,30 @@
+﻿l_english:
+ je_kor_modernization:0 "Modernization Korea Temp name"
+ je_kor_modernization_reason:0 "The Kingdom of Daseon once enjoyed prosperity unrivaled by any nation. Our great capital with the imposing palaca of the Rat Dynasty is the reminder of those times. However, recently our industry, previously the envy of the world, has become less and less competitive, clinging to the old methods of production. We must embrace the change and transform our nation. But which path will we follow?"
+
+ kor_capitalism_progress_bar_name:0 "Capitalism Progress Bar"
+ kor_capitalism_progress_bar_desc:0 "Represents the competing influence of the Statist movement and the Capitalist movement."
+
+ kor_sovereignity_progress_bar_name:0 "Sovereignity Progress Bar"
+ kor_sovereignity_progress_bar_desc:0 "Represents the competing influence of the Tianlan loyalists and the Sovereignity movement."
+
+ kor_add_1_sov_tt:0 "This option will add 1 point to the Sovereignty Progress Bar."
+ kor_add_2_sov_tt:0 "This option will add 2 points to the Sovereignty Progress Bar."
+ kor_sub_1_sov_tt:0 "This option will subtract 1 point from the Sovereignty Progress Bar."
+ kor_sub_2_sov_tt:0 "This option will subtract 2 points from the Sovereignty Progress Bar."
+
+ kor_add_1_cap_tt:0 "This option will add 1 point to the Capitalism Progress Bar."
+ kor_add_2_cap_tt:0 "This option will add 2 points to the Capitalism Progress Bar."
+ kor_sub_1_cap_tt:0 "This option will subtract 1 point from the Capitalism Progress Bar."
+ kor_sub_2_cap_tt:0 "This option will subtract 2 points from the Capitalism Progress Bar."
+
+ kor_modernization.0.t:0 "Modernization of Daseon"
+ kor_modernization.0.d:0 "As Emperor [] takes power, he proclaims the start of a new age for Korea."
+ kor_modernization.0.t:0 "Our great state has fallen behind the times. Our industry, once the mightests in the world, is outmoded and failing. The new emperor's reforms are greatly needed, before we loose all that we worked for. But what path should we take? The confucian scholars opt for a centralised society, strictly controlled by the state bureaucracy. Meanwhile, the newly emerging capitalist class demands less restrictions on bussiness. At the same time, the ideological conflic between the traditional nobility, favoring the loyalty to the Tianlan court, and the army, wanting full independence, intensifies."
+ kor_modernization.0.a:0 "This is a time of great change, and of debates that will shape our fate!"
+
+ kor_modernization.1.t:0 "The army demands a secret stockpile of weapons"
+ kor_modernization.1.d:0 "The army demands a stockpile of weapons, kept secret from the Tianlan officials."
+ kor_modernization.1.t:0 "Proposed stockpile would aid us should we find ourselves involved in a conflict. However, it might hurt profitability of our arms factories, and demand increased government control over them."
+ kor_modernization.1.a:0 "Go ahead with the proposal."
+ kor_modernization.1.b:0 "This isn't within our interests."

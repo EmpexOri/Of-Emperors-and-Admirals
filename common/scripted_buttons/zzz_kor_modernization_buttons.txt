@@ -1,0 +1,65 @@
+kor_x40_give_investment_rights_button = {
+	name = kor_x40_give_investment_rights_button_name
+	desc = kor_x40_give_investment_rights_button_desc
+
+	visible = {
+		c:X40 ?= this
+	}
+
+	possible = {
+		c:KOR = {
+			is_subject_of = root
+		}
+	}
+
+	selected = {
+		has_variable = kor_x40_give_investment_rights_button_var
+	}
+
+	effect = {
+		set_variable = kor_x40_give_investment_rights_button_var
+		c:KOR = {
+			trigger_event = {
+				id = kor_modernization.2
+			}
+		}
+		custom_tooltip = kor_x40_give_investment_rights_button_effect_tt
+	}
+
+	ai_chance = {
+		value = 10 # If available, the AI should do this
+	}
+}
+
+kor_x40_fund_loyalists_button = {
+	name = kor_x40_fund_loyalists_button_name
+	desc = kor_x40_fund_loyalists_button_desc
+
+	visible = {
+		c:X40 ?= this
+	}
+
+	possible = {
+		c:KOR = {
+			is_subject_of = root
+		}
+	}
+
+	selected = {
+		has_variable = kor_x40_fund_loyalists_button_var
+	}
+
+	effect = {
+		set_variable = kor_x40_fund_loyalists_button_var
+		c:KOR = {
+			trigger_event = {
+				id = kor_modernization.3
+			}
+		}
+		custom_tooltip = kor_x40_fund_loyalists_button_effect_tt
+	}
+
+	ai_chance = {
+		value = 10 # If available, the AI should do this
+	}
+}
