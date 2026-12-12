@@ -1,5 +1,8 @@
-﻿# The Ollannais Question: Ceanada asks Alba for the Dutch-American Quarter.
+﻿# Of Emperors and Admirals: Ceanada (QUE) journal entries and events.
+
 l_english:
+
+# The Ollannais Question: Ceanada asks Alba for the Dutch-American Quarter.
  je_oea_ollannais_question:0 "The Ollannais Question"
  je_oea_ollannais_question_reason:0 "Alba keeps the Ollannais Quarter apart from us, a wound left open since the Dutch Revolt. If Ceanada can show itself modern and just, Parliament believes the Quarter should finally be ours."
  je_oea_ollannais_question_citizenship_tt:0 "Ceanada no longer holds National Supremacy as its law, or is no longer a subject of Alba"
@@ -34,3 +37,6 @@ l_english:
  oea_olq_annexation_payments_desc:0 "Ceanada bought the Ollannais Quarter from Alba on credit. Every week, 2500 leaves the Ceanadian treasury for the Alban court."
  oea_olq_annexation_income:0 "The Sale of the Quarter"
  oea_olq_annexation_income_desc:0 "Alba has sold the Ollannais Quarter to Ceanada. Every week, the sale brings 2500 into the Alban treasury."
+
+# ---- annex gate (diplomatic play tooltip) ----
+ oea_olq_annex_requires_mandate_tt:0 "Ceanada lacks the mandate to annex the Ollannais Quarter"

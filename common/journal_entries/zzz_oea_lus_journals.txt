@@ -1,0 +1,608 @@
+# Of Emperors and Admirals: all Lusitania (LUS) journal entries.
+
+
+# ---- zzz_lus_succession_journal.txt ----
+je_lus_succession = {
+	icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+	group = je_group_historical_content
+
+	activation_description = { always = yes }
+
+	scripted_progress_bar = lus_admiralty_progress_bar
+	scripted_progress_bar = lus_demetrist_progress_bar
+	scripted_progress_bar = lus_emmist_progress_bar
+	scripted_progress_bar = lus_lacerdist_progress_bar
+
+	scripted_button = lus_encourage_admiralty_button
+	scripted_button = lus_encourage_demetrist_button
+	scripted_button = lus_encourage_emmist_button
+	scripted_button = lus_encourage_lacerdist_button
+
+	immediate = {
+		set_variable = { name = lus_admiralty_months value = 0 }
+		set_variable = { name = lus_demetrist_months value = 0 }
+		set_variable = { name = lus_emmist_months value = 0 }
+		set_variable = { name = lus_lacerdist_months value = 0 }
+	}
+
+	on_monthly_pulse = {
+		effect = {
+			var:lus_lacerda_character ?= {
+				if = {
+					limit = { is_in_void = yes }
+					free_character_from_void = yes
+				}
+				if = {
+					limit = { NOT = { owner ?= ROOT } }
+					transfer_character = ROOT
+				}
+			}
+
+			if = {
+				limit = { scope:journal_entry = { "scripted_bar_progress(lus_admiralty_progress_bar)" >= 100 } }
+				change_variable = { name = lus_admiralty_months add = 1 }
+			}
+			else = { set_variable = { name = lus_admiralty_months value = 0 } }
+			if = {
+				limit = { scope:journal_entry = { "scripted_bar_progress(lus_demetrist_progress_bar)" >= 100 } }
+				change_variable = { name = lus_demetrist_months add = 1 }
+			}
+			else = { set_variable = { name = lus_demetrist_months value = 0 } }
+			if = {
+				limit = { scope:journal_entry = { "scripted_bar_progress(lus_emmist_progress_bar)" >= 100 } }
+				change_variable = { name = lus_emmist_months add = 1 }
+			}
+			else = { set_variable = { name = lus_emmist_months value = 0 } }
+			if = {
+				limit = { scope:journal_entry = { "scripted_bar_progress(lus_lacerdist_progress_bar)" >= 100 } }
+				change_variable = { name = lus_lacerdist_months add = 1 }
+			}
+			else = { set_variable = { name = lus_lacerdist_months value = 0 } }
+
+			# A bar's months counter is 1 only while it sits at 100, so the first bar to reach 100 wins.
+			# If several reach 100 in the same month, the one with the most supporting IG clout prevails.
+			set_variable = { name = lus_best_qualifying_clout value = -1 }
+			set_variable = { name = lus_golpist_current_clout value = lus_golpist_clout }
+			set_variable = { name = lus_demetrist_current_clout value = lus_demetrist_clout }
+			set_variable = { name = lus_emmist_current_clout value = lus_emmist_clout }
+			set_variable = { name = lus_lacerdist_current_clout value = lus_lacerdist_clout }
+			if = {
+				limit = {
+					var:lus_admiralty_months >= 1
+					var:lus_golpist_current_clout > var:lus_best_qualifying_clout
+				}
+				set_variable = { name = lus_best_qualifying_clout value = var:lus_golpist_current_clout }
+				set_variable = { name = lus_succession_winner value = 1 }
+			}
+			if = {
+				limit = {
+					var:lus_demetrist_months >= 1
+					var:lus_demetrist_current_clout > var:lus_best_qualifying_clout
+				}
+				set_variable = { name = lus_best_qualifying_clout value = var:lus_demetrist_current_clout }
+				set_variable = { name = lus_succession_winner value = 2 }
+			}
+			if = {
+				limit = {
+					var:lus_emmist_months >= 1
+					var:lus_emmist_current_clout > var:lus_best_qualifying_clout
+				}
+				set_variable = { name = lus_best_qualifying_clout value = var:lus_emmist_current_clout }
+				set_variable = { name = lus_succession_winner value = 3 }
+			}
+			if = {
+				limit = {
+					var:lus_lacerdist_months >= 1
+					var:lus_lacerdist_current_clout > var:lus_best_qualifying_clout
+				}
+				set_variable = { name = lus_best_qualifying_clout value = var:lus_lacerdist_current_clout }
+				set_variable = { name = lus_succession_winner value = 4 }
+			}
+			# Any bar reaching 50 starts the riots, once per succession crisis.
+			if = {
+				limit = {
+					NOT = { has_variable = lus_succession_heated }
+					OR = {
+						scope:journal_entry = { "scripted_bar_progress(lus_admiralty_progress_bar)" >= 50 }
+						scope:journal_entry = { "scripted_bar_progress(lus_demetrist_progress_bar)" >= 50 }
+						scope:journal_entry = { "scripted_bar_progress(lus_emmist_progress_bar)" >= 50 }
+						scope:journal_entry = { "scripted_bar_progress(lus_lacerdist_progress_bar)" >= 50 }
+					}
+				}
+				set_variable = { name = lus_succession_heated value = yes }
+				trigger_event = { id = lus_succession_crisis.7 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_lus_succession_completion_tt
+				has_variable = lus_succession_winner
+			}
+			custom_tooltip = {
+				text = je_lus_succession_no_revolution_tt
+				NOT = { has_variable = lus_succession_failed }
+			}
+		}
+		effect = {
+			set_variable = lus_succession_resolved
+			if = {
+				limit = { var:lus_succession_winner = 1 }
+				set_variable = lus_succession_admiralty_victory
+				trigger_event = { id = lus_succession_crisis.2 days = 1 popup = yes }
+			}
+			else_if = {
+				limit = { var:lus_succession_winner = 2 }
+				set_variable = lus_succession_demetrist_victory
+				trigger_event = { id = lus_succession_crisis.3 days = 1 popup = yes }
+			}
+			else_if = {
+				limit = { var:lus_succession_winner = 3 }
+				set_variable = lus_succession_emmist_victory
+				trigger_event = { id = lus_succession_crisis.4 days = 1 popup = yes }
+			}
+			else = {
+				set_variable = lus_succession_lacerdist_victory
+				trigger_event = { id = lus_succession_crisis.5 days = 1 popup = yes }
+			}
+			lus_clear_succession_progress = yes
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_lus_succession_failure_tt
+				has_variable = lus_succession_failed
+			}
+		}
+		effect = {
+			lus_clear_succession_progress = yes
+			trigger_event = { id = lus_succession_crisis.6 days = 1 popup = yes }
+		}
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+
+# ---- zzz_lus_demetrius_consolidation_journal.txt ----
+je_lus_consolidation_meta = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	scripted_progress_bar = lus_consolidation_progress_bar
+	timeout = 3650
+
+	immediate = {
+		set_variable = { name = lus_forest_bayonets_progress value = 0 }
+		set_variable = lus_consolidation_active
+	}
+
+	on_monthly_pulse = {
+		effect = {
+			# The consolidation is a Demetrist royal project: if the crown
+			# loses the monarchy, the whole effort collapses.
+			if = {
+				limit = {
+					NOT = { has_law_or_variant = law_type:law_monarchy }
+					NOT = { has_variable = lus_consolidation_failed }
+				}
+				lus_consolidation_failure_effect = yes
+			}
+			scope:journal_entry = {
+				set_bar_progress = {
+					name = lus_consolidation_progress_bar
+					value = root.lus_consolidation_completed_objectives
+				}
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = { text = je_lus_pennant_complete_tt has_variable = lus_pennant_success }
+			custom_tooltip = { text = je_lus_ascendancy_complete_tt has_variable = lus_ascendancy_success }
+			custom_tooltip = { text = je_lus_doctrine_complete_tt has_variable = lus_doctrine_success }
+			custom_tooltip = { text = je_lus_consolidation_voting_allowed_tt NOT = { lus_consolidation_disallowed_voting = yes } }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = lus_consolidation_succeeded
+				remove_variable = lus_consolidation_active
+				trigger_event = { id = lus_consolidation.5 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			custom_tooltip = { text = je_lus_consolidation_voting_failed_tt lus_consolidation_disallowed_voting = yes }
+		}
+		effect = { lus_consolidation_failure_effect = yes }
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { custom_tooltip = { text = je_lus_consolidation_failed_tt has_variable = lus_consolidation_failed } }
+	}
+
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+		effect = { lus_consolidation_failure_effect = yes }
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_lus_pennant = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	timeout = 3650
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			has_law_or_variant = law_type:law_monarchy
+			custom_tooltip = {
+				text = je_lus_pennant_military_tt
+				ig:ig_armed_forces ?= { is_in_government = no }
+			}
+			custom_tooltip = {
+				text = je_lus_pennant_military_powerful_tt
+				ig:ig_armed_forces ?= { is_powerful = no }
+			}
+			custom_tooltip = { text = je_lus_consolidation_voting_allowed_tt NOT = { lus_consolidation_disallowed_voting = yes } }
+			custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = lus_pennant_success
+				trigger_event = { id = lus_consolidation.2 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { custom_tooltip = { text = je_lus_consolidation_failed_tt has_variable = lus_consolidation_failed } }
+	}
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_lus_ascendancy = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	timeout = 3650
+	scripted_button = lus_privilege_latifundias_button
+	scripted_button = lus_privilege_regent_button
+	scripted_button = lus_privilege_taxes_button
+	scripted_button = lus_privilege_voting_button
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			has_law_or_variant = law_type:law_monarchy
+			custom_tooltip = {
+				text = je_lus_ascendancy_government_tt
+				ig:ig_landowners ?= { is_in_government = yes }
+			}
+			custom_tooltip = {
+				text = je_lus_ascendancy_clout_tt
+				ig:ig_landowners ?= { ig_clout > 0.20 }
+			}
+			custom_tooltip = {
+				text = je_lus_ascendancy_privileges_tt
+				lus_aristocratic_privileges_count >= 2
+			}
+			custom_tooltip = { text = je_lus_consolidation_voting_allowed_tt NOT = { lus_consolidation_disallowed_voting = yes } }
+			custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = lus_ascendancy_success
+				trigger_event = { id = lus_consolidation.3 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { custom_tooltip = { text = je_lus_consolidation_failed_tt has_variable = lus_consolidation_failed } }
+	}
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_lus_doctrine = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	timeout = 3650
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			has_law_or_variant = law_type:law_monarchy
+			OR = {
+				has_law_or_variant = law_type:law_traditionalism
+				has_law_or_variant = law_type:law_interventionism
+				has_law_or_variant = law_type:law_agrarianism
+			}
+			has_law_or_variant = law_type:law_appointed_bureaucrats
+			custom_tooltip = {
+				text = je_lus_doctrine_no_peonage_tt
+				NOT = { has_law_or_variant = law_type:law_peonage }
+			}
+			NOR = {
+				has_law_or_variant = law_type:law_serfdom
+				has_law_or_variant = law_type:law_homesteading
+				has_law_or_variant = law_type:law_commercialized_agriculture
+			}
+			custom_tooltip = { text = je_lus_consolidation_voting_allowed_tt NOT = { lus_consolidation_disallowed_voting = yes } }
+			custom_tooltip = { text = je_lus_consolidation_active_tt has_variable = lus_consolidation_active }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = lus_doctrine_success
+				trigger_event = { id = lus_consolidation.4 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { custom_tooltip = { text = je_lus_consolidation_failed_tt has_variable = lus_consolidation_failed } }
+	}
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_lus_forest_bayonets = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+	activation_description = { always = yes }
+	immediate = { set_variable = { name = lus_bayonets_active value = yes } }
+	on_monthly_pulse = { effect = { } }
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = { always = yes }
+		effect = { remove_variable = lus_bayonets_active }
+	}
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+
+# ---- zzz_oea_emmist_modernization_journal.txt ----
+# Emmist consolidation - Emma's purge of the old hardliners.
+# Started by oea_emmist_modernization.1 (fired 3-6 months after lus_succession_crisis.4).
+je_oea_emmist_modernization = {
+	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
+	group = je_group_historical_content
+
+	activation_description = { always = yes }
+	timeout = 3650
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			OR = {
+				AND = {
+					NOT = { has_law_or_variant = law_type:law_autocracy }
+					NOT = { has_law_or_variant = law_type:law_oligarchy }
+				}
+			}
+			OR = {
+				AND = {
+					NOT = { has_law_or_variant = law_type:law_traditionalism }
+					NOT = { has_law_or_variant = law_type:law_agrarianism }
+				}
+			}
+			ig:ig_armed_forces ?= { is_in_government = no }
+			add_modifier = { name = oea_emmist_modernization }
+		}
+		effect = {
+			hidden_effect = {
+				set_variable = oea_emmist_modernization_complete
+				trigger_event = { id = oea_emmist_modernization.2 days = 1 popup = yes }
+			}
+		}
+	}
+
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+
+# ---- zzz_oea_colonial_crisis_journal.txt ----
+# The colonial crisis: one year of negotiations after the Emmist modernization,
+# ending in independence or war for the great colonies.
+je_oea_colonial_crisis = {
+	icon = "gfx/interface/icons/event_icons/event_protest.dds"
+	group = je_group_historical_content
+
+	timeout = 365
+
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_oea_colonial_crisis_done_tt
+				has_variable = oea_colonial_crisis_done
+			}
+		}
+	}
+
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+
+# ---- zzz_oea_lacerdist_republic_journal.txt ----
+# The Lacerdist Republic: anarchy, the peoples' springtime, and the
+# colonies' rejection of the republic.
+je_oea_lacerdist_republic = {
+	icon = "gfx/interface/icons/event_icons/event_revolutionary_flag.dds"
+	group = je_group_historical_content
+
+	timeout = 1825
+
+	# The anarchy's penalties last exactly as long as the journal does.
+	modifiers_while_active = {
+		oea_lacerdist_anarchy
+	}
+
+	# A revolution against the Republic ends its claim on the colonies at once.
+	on_monthly_pulse = {
+		effect = {
+			if = {
+				limit = {
+					is_revolutionary = yes
+					NOT = { has_variable = oea_lacerdist_republic_colonies_departed }
+				}
+				set_variable = oea_lacerdist_republic_colonies_departed
+				trigger_event = { id = oea_lacerdist_republic.2 days = 1 popup = yes }
+			}
+		}
+	}
+
+	# The Republic restores order: either the crown returns, or the Republic
+	# earns real legitimacy through reform.
+	outcome = {
+		header = je_standard_completion_header
+		effect_header = je_standard_on_completion_header
+		color = "gold_positive"
+		conclusion_desc = je_standard_completion_conclusion_desc
+		trigger = {
+			OR = {
+				has_law_or_variant = law_type:law_autocracy
+				AND = {
+					has_law_or_variant = law_type:law_universal_suffrage
+					NOR = {
+						has_law_or_variant = law_type:law_serfdom
+						has_law_or_variant = law_type:law_tenant_farmers
+					}
+					NOT = { has_law_or_variant = law_type:law_no_social_security }
+					OR = {
+						has_law_or_variant = law_type:law_right_of_assembly
+						has_law_or_variant = law_type:law_protected_speech
+					}
+				}
+			}
+		}
+	}
+
+	# The Republic falls: the colonies have renounced it and the crown's
+	# loyalists carry the day.
+	outcome = {
+		header = je_standard_failure_header
+		effect_header = je_standard_on_failure_header
+		color = "blue_negative"
+		conclusion_desc = je_standard_failure_conclusion_desc
+		trigger = {
+			custom_tooltip = {
+				text = je_oea_lacerdist_republic_colonies_departed_tt
+				has_variable = oea_lacerdist_republic_colonies_departed
+			}
+		}
+	}
+
+	outcome = {
+		header = JOURNAL_ENTRY_TIMEOUT
+		effect_header = JOURNAL_ENTRY_ON_TIMEOUT
+		flags = { timeout }
+		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
+	}
+
+	weight = 1000
+	should_be_pinned_by_default_uninvolved_or_context = yes
+}

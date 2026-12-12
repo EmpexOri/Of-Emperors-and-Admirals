@@ -1,3 +1,5 @@
+# Of Emperors and Admirals: all Ceanada (QUE) journal entries.
+
 # The Ollannais Question: Ceanada asks itself whether Alba's segregated
 # Dutch-American territory should finally be integrated into Ceanada.
 # Activates when Ceanada researches Empiricism or Mass Communication, and
