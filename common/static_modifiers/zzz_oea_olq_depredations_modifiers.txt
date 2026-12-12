@@ -1,0 +1,33 @@
+# Depredations in the Ollannais Quarter: the proceeds Ceanada draws from
+# dispossession in its colony, and the mortality it leaves behind.
+oea_olq_levy_proceeds = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	country_tax_income_add = 1500
+}
+
+oea_olq_seized_lands = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	country_tax_income_add = 2500
+}
+
+oea_olq_tenancy_proceeds = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	country_tax_income_add = 3000
+}
+
+# Applied to every state of the Ollannais Quarter while its people are
+# pushed off land Ceanada wants.
+oea_olq_disposability = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
+	state_non_homeland_mortality_mult = 0.25
+	state_migration_pull_mult = -0.25
+	state_peasants_mortality_mult = 0.25
+}
+
+oea_olq_forced_march = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
+	state_mortality_mult = 0.25
+	state_non_homeland_mortality_mult = 0.25
+	state_migration_pull_mult = -0.50
+	state_peasants_mortality_mult = 0.25
+}

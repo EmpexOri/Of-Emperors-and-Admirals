@@ -147,7 +147,11 @@ je_lus_succession = {
 				set_variable = lus_succession_emmist_victory
 				trigger_event = { id = lus_succession_crisis.4 days = 1 popup = yes }
 			}
-			else = {
+			else_if = {
+				limit = {
+					has_variable = lus_succession_winner
+					var:lus_succession_winner = 4
+				}
 				set_variable = lus_succession_lacerdist_victory
 				trigger_event = { id = lus_succession_crisis.5 days = 1 popup = yes }
 			}

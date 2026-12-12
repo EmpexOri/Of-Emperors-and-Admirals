@@ -371,7 +371,7 @@ je_eaa_x40_twilight_army = {
 		color = "gold_positive"
 		conclusion_desc = je_standard_completion_conclusion_desc
 		trigger = {
-			NOT = { has_law_or_variant = law_type:law_banner_system }
+			NOT = { has_law_or_variant = law_type:law_peasant_levies }
 			army_size >= 200
 			AND = {
 				has_technology_researched = army_reserves

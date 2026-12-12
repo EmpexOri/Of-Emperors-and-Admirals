@@ -75,6 +75,13 @@ electoral_laws_force_non_electoral_defaults = {
 }
 
 electoral_laws_synchronize = {
+	# The law changes below re-fire on_law_activated and on_law_enactment_pass.
+	# Without this guard, synchronize re-enters itself once per forced
+	# activation, and the world's AI passing laws can stack-overflow the game.
+	set_variable = {
+		name = electoral_laws_sync_suppressed
+		value = 1
+	}
 	if = {
 		limit = {
 			electoral_laws_will_have_elections = yes
@@ -118,4 +125,5 @@ electoral_laws_synchronize = {
 	else = {
 		electoral_laws_set_non_electoral_defaults = yes
 	}
+	remove_variable = electoral_laws_sync_suppressed
 }

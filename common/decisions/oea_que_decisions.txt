@@ -1,0 +1,48 @@
+# Ceanadian decisions.
+
+# Convene on the Quarter: a manual kick for the depredations chain.
+# The journal entry's own drivers only run on activation and yearly
+# pulse, so an older save in which the chain never began can use this
+# to get the incidents started. Once the chain is running, the
+# decision disappears.
+oea_convene_on_the_quarter = {
+	is_shown = {
+		c:QUE ?= THIS
+		exists = c:OLQ
+		c:OLQ ?= { is_subject_of = c:QUE }
+	}
+
+	possible = {
+		NOT = { has_variable = oea_olq_depredations_started }
+		NOT = { has_variable = oea_olq_depredations_cooldown }
+	}
+
+	when_taken = {
+		# Same kick as the journal entry: one of the three frontier
+		# incidents within the next few months.
+		random_list = {
+			1 = {
+				trigger_event = {
+					id = oea_olq_depredations.1
+					days = 30
+				}
+			}
+			1 = {
+				trigger_event = {
+					id = oea_olq_depredations.2
+					days = 60
+				}
+			}
+			1 = {
+				trigger_event = {
+					id = oea_olq_depredations.3
+					days = 90
+				}
+			}
+		}
+	}
+
+	ai_chance = {
+		value = 5
+	}
+}

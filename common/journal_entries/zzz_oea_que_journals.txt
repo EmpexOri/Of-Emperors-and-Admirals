@@ -26,11 +26,41 @@ je_oea_ollannais_question = {
 	}
 
 	# The question enters Parliament with a blast of pamphlets and speeches.
+	# The same activation kicks off the depredations chain in the Quarter,
+	# roughly a year in. The incidents then schedule their own successors,
+	# so the chain keeps running on old saves even if the yearly pulse
+	# below is never consulted.
 	immediate = {
 		trigger_event = { id = oea_ollannais_question.2 popup = yes }
+		if = {
+			limit = {
+				NOT = { has_variable = oea_olq_depredations_started }
+			}
+			random_list = {
+				1 = {
+					trigger_event = {
+						id = oea_olq_depredations.1
+						days = 240
+					}
+				}
+				1 = {
+					trigger_event = {
+						id = oea_olq_depredations.2
+						days = 300
+					}
+				}
+				1 = {
+					trigger_event = {
+						id = oea_olq_depredations.3
+						days = 360
+					}
+				}
+			}
+		}
 	}
 
-	# If the Quarter is gone or has left Ceanada's grasp, the question is moot.
+	# If the Quarter is gone or has left Ceanada's grasp, the question is
+	# moot, and the depredations stop with it.
 	invalid = {
 		OR = {
 			NOT = { exists = c:OLQ }
@@ -39,6 +69,18 @@ je_oea_ollannais_question = {
 				exists = c:OLQ
 				c:OLQ ?= { NOT = { is_subject_of = c:QUE } }
 			}
+		}
+	}
+
+	# Backup driver for the depredations: roughly one incident every year
+	# or so. The events' shared cooldown keeps the total rate at about one
+	# per year no matter how many drivers fire.
+	on_yearly_pulse = {
+		random_events = {
+			25 = 0
+			25 = oea_olq_depredations.1
+			25 = oea_olq_depredations.2
+			25 = oea_olq_depredations.3
 		}
 	}
 
