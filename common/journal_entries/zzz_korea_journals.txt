@@ -32,7 +32,7 @@ je_kor_modernization = {
 			save_scope_as = korea_scope
 			set_global_variable = { name = kor_sovereignity_val value = "scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar)" }
 			set_global_variable = { name = kor_capitalism_val value = "scope:journal_entry.scripted_bar_progress(kor_capitalism_progress_bar)" }
-			trigger_event = { id = kor_modernization.5 popup = yes }
+			trigger_event = { id = kor_modernization.0 popup = yes }
 		}	
 	}
 
@@ -52,7 +52,7 @@ je_kor_modernization = {
 		effect = {
 			c:KOR ?= {
 				random_list = {
-					15 = { }
+					9 = { }
 					1 = { trigger_event = kor_modernization.1  }
 					1 = { trigger_event = kor_modernization.5  }
 					1 = { trigger_event = kor_modernization.8  }
@@ -187,7 +187,7 @@ je_kor_modernization_isolationism_debate = {
 		flags = { timeout }
 		conclusion_desc = JOURNAL_ENTRY_TIMEOUT_CONCLUSION_DESC
 		effect = {
-			trigger_event = { id = kor_modernization.6 popup = yes }
+			trigger_event = { id = kor_modernization.7 popup = yes }
 		}
 	}
 

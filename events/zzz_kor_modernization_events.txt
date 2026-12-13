@@ -212,6 +212,11 @@ kor_modernization.6 = {
 				add_progress = { value = 1 name = kor_capitalism_progress_bar }
 			}
 		}
+		add_modifier = {
+			name = modifier_successfully_met_petition_legitimacy
+			days = long_modifier_time
+			is_decaying = yes
+		}
 	}
 }
 
@@ -239,6 +244,13 @@ kor_modernization.7 = {
 			text = kor_sub_1_cap_tt
 			je:je_kor_modernization = {
 				add_progress = { value = -1 name = kor_capitalism_progress_bar }
+			}
+		}
+		ig:ig_industrialists = {
+			add_modifier = {
+				name = modifier_failed_to_meet_petition
+				days = long_modifier_time
+				is_decaying = yes
 			}
 		}
 	}
@@ -275,6 +287,9 @@ kor_modernization.8 = {
 			je:je_kor_modernization = {
 				add_progress = { value = 2 name = kor_capitalism_progress_bar }
 			}
+		}
+		add_treasury = {
+			value = -5000
 		}
 		add_modifier = {
 			name = kor_chaebol_experiments
