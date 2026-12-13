@@ -1,0 +1,105 @@
+kor_sovereignity_progress_bar = {
+	name = "kor_sovereignity_progress_bar_name"
+	desc = "kor_sovereignity_progress_bar_desc"
+	second_desc = "kor_sovereignity_progress_bar_desc_second"
+
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	background_texture = "gfx/interface/progressbar/progressbar_gold.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+	marker = yes
+	right_icon = "gfx/interface/icons/ideology_icons/loyalist.dds"
+	left_icon = "gfx/interface/icons/ideology_icons/jingoist.dds"
+
+	start_value = 1
+	min_value = -10
+	max_value = 10
+	monthly_progress = {
+		progress_condition = {
+			limit = { NOT = { c:KOR = { is_subject_of = c:X40 } } }
+			add = { desc = "kor_progress_chinese_overlordship" value = 0.2 }
+		}
+		progress_condition = {
+			limit = { c:KOR = {
+				any_scope_treaty = {
+					binds = root
+					is_enforced = no
+					any_scope_article = {
+						has_type = money_transfer
+						source_country = c:X40
+						target_country = root
+					}
+				}
+			} }
+			add = { desc = "kor_progress_tianlan_loyalist_funding" value = -0.1 }
+		}
+	}
+}
+
+kor_capitalism_progress_bar = {
+	name = "kor_capitalism_progress_bar_name"
+	desc = "kor_capitalism_progress_bar_desc"
+	second_desc = "kor_capitalism_progress_bar_desc_second"
+	
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	background_texture = "gfx/interface/progressbar/progressbar_gold.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+	marker = yes
+	right_icon = "gfx/interface/icons/ideology_icons/moralist.dds"
+	left_icon = "gfx/interface/icons/ideology_icons/laissez_faire.dds"
+
+	start_value = -1
+	min_value = -10
+	max_value = 10
+	monthly_progress = {
+		progress_condition = {
+			limit = { c:KOR = { has_law_or_variant = law_type:law_state_religion } }
+			add = { desc = "kor_progress_state_religion" value = -0.1 }
+		}
+		progress_condition = {
+			limit = { 
+				any_company = {
+					is_company_type = company_type:company_shinsagae
+					company_is_prosperous = yes
+				}
+			}
+			add = { desc = "kor_progress_shinsagae" value = 0.1 }
+		}
+	}
+}
+
+kor_sovereignity_progress_bar_x40 = {
+	name = "kor_sovereignity_progress_bar_name"
+	desc = "kor_sovereignity_progress_bar_desc"
+	second_desc = "kor_sovereignity_progress_bar_desc_second"
+	
+	progress_texture = "gfx/interface/progressbar/progressbar_bad.dds"
+	background_texture = "gfx/interface/progressbar/progressbar_gold.dds"
+	glow_texture = "gfx/interface/progressbar/progressbar_bad_glow.dds"
+	glow_line_texture = "gfx/interface/progressbar/progressbar_bad_glow_line.dds"
+	right_icon = "gfx/interface/icons/ideology_icons/loyalist.dds"
+	left_icon = "gfx/interface/icons/ideology_icons/jingoist.dds"
+	marker = yes
+
+	start_value = 0
+	min_value = -10
+	max_value = 10
+
+	monthly_progress = {
+		progress_condition = {
+			limit = {
+				OR = {
+					exists = c:KOR
+				}
+			}
+			add = {
+				desc = "kor_x40_feedback"
+				value = {
+					value = global_var:kor_sovereignity_val
+					subtract = "scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar_x40)"
+				}
+			}
+		}
+	}
+}

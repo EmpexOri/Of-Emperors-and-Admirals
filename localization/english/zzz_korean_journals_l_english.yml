@@ -1,0 +1,100 @@
+﻿l_english:
+ je_kor_modernization:0 "Modernization of Korea"
+ je_kor_modernization_reason:0 "The Kingdom of Daseon once enjoyed prosperity unrivaled by any nation. Our great capital with the imposing palaca of the Rat Dynasty is the reminder of those times. However, recently our industry, previously the envy of the world, has become less and less competitive, clinging to the old methods of production. We must embrace the change and transform our nation. But which path will we follow?"
+
+ je_kor_modernization_isolationism_debate:0 "The Isolationism Debate"
+ je_kor_modernization_isolationism_debate_reason:0 "We have promised to rid our laws of Isolationism to the petitioners. Failure to do so will have negative consequences."
+
+ kor_capitalism_progress_bar_name:0 "Economic Debate Influence - Confucian Legalists vs Capitalists"
+ kor_capitalism_progress_bar_desc:0 "Capitalists"
+ kor_capitalism_progress_bar_desc_second:0 "Confucian Legalists"
+
+ kor_sovereignity_progress_bar_name:0 "Sovereignity Debate - Tianlan Loyalitsts vs The Sovereignity Movement"
+ kor_sovereignity_progress_bar_desc:0 "The Sovereignity Movement"
+ kor_sovereignity_progress_bar_desc_second:0 "Tianlan Loyalitsts"
+
+ kor_add_1_sov_tt:0 "This option will increase the Sovereignity Movement influence by 1."
+ kor_add_2_sov_tt:0 "This option will increase the Sovereignity Movement influence by 2."
+ kor_sub_1_sov_tt:0 "This option will increase Tianlan Loyalists influence by 1."
+ kor_sub_2_sov_tt:0 "This option will increase Tianlan Loyalists influence by 2."
+
+ kor_add_1_cap_tt:0 "This option will increase Capitalists influence by 1."
+ kor_add_2_cap_tt:0 "This option will increase Capitalists influence by 1."
+ kor_sub_1_cap_tt:0 "This option will increase Confucian Legalists influence by 1."
+ kor_sub_2_cap_tt:0 "This option will increase Confucian Legalists influence by 1."
+
+ kor_progress_chinese_overlordship:0 "Korea is not any type of subject of Tianlan."
+ kor_progress_tianlan_loyalist_funding:0 "The Tianlan Imperial Gift treaty is binding."
+ kor_progress_state_religion:0 "Confucianism is enshrined as a State Religon."
+ kor_progress_shinsagae:0 "The Shinsagae company is prosperous."
+
+ kor_modernization.0.t:0 "Modernization of Daseon"
+ kor_modernization.0.d:0 "As Emperor [] takes power, he proclaims the start of a new age for Korea."
+ kor_modernization.0.f:0 "Our great state has fallen behind the times. Our industry, once the mightests in the world, is outmoded and failing. The new emperor's reforms are greatly needed, before we loose all that we worked for. But what path should we take? The confucian scholars opt for a centralised society, strictly controlled by the state bureaucracy. Meanwhile, the newly emerging capitalist class demands less restrictions on bussiness. At the same time, the ideological conflic between the traditional nobility, favoring the loyalty to the Tianlan court, and the army, wanting full independence, intensifies."
+ kor_modernization.0.a:0 "This is a time of great change, and of debates that will shape our fate!"
+
+ kor_modernization.1.t:0 "The army demands a secret stockpile of weapons"
+ kor_modernization.1.d:0 "The army demands a stockpile of weapons, kept secret from the Tianlan officials."
+ kor_modernization.1.f:0 "Proposed stockpile would aid us should we find ourselves involved in a conflict. However, it might hurt profitability of our arms factories, and demand increased government control over them."
+ kor_modernization.1.a:0 "Go ahead with the proposal."
+ kor_modernization.1.b:0 "This isn't within our interests."
+
+ kor_modernization.2.t:0 "Tianlan has offers Investment Rights"
+ kor_modernization.2.d:0 "Tianlan has offered our capitalists Investment Rights"
+ kor_modernization.2.f:0 "An official from Tianlan arrived, informing us of the decision by the Heavenly Court to bestow us with the privilige of investing directly in Tianhe Imperial Prefecrure. We cannot refuse this offer."
+ kor_modernization.2.a:0 "This will strengthen the loyalists."
+
+ kor_modernization.3.t:0 "Tianlan sends a subsidy"
+ kor_modernization.3.d:0 "Tianlan has informed us that as a loyal tributary the emperor has decided to bestow us with gifts. In practice, this means a sizeable subsidy."
+ kor_modernization.3.f:0 "It's clear they aim to strenghen the loyalists, yet this money will most certainly be useful for our purposes."
+ kor_modernization.3.a:0 "We humbly accept."
+
+ kor_modernization.4.t:0 "Tianlan has lost a war"
+ kor_modernization.4.d:0 "The Great Tianlan has been humbled in a war."
+ kor_modernization.4.f:0 "The recent loses on the battlefield by the armies of Tianlan has caused their supporters to lose confidence in the power of Tianlan."
+ kor_modernization.4.a:0 "This will srengthen the Sovereignity movement."
+
+ kor_modernization.5.t:0 "The Isolationism Debate"
+ kor_modernization.5.d:0 "Representatives of the most powerful capitalists have made a petition to the Emperor to get rid of Isolationism."
+ kor_modernization.5.f:0 "They argut that the inability to access markets beyond Tianlan sphere of influence negatively impacts our economy. Meanwhile, the Tianlan Loyalists argue for even deeper integration into the Tianlan market, with it's almost inexhaustible pool of consumers for our products."
+ kor_modernization.5.a:0 "We will get rid of Isolationism."
+ kor_modernization.5.b:0 "Send a message to Tianlan with our intention to deepen our integration into the common market."
+ kor_modernization.5.c:0 "No action is needed."
+
+ kor_modernization.6.t:0 "Isolationism Debate Success"
+ kor_modernization.6.d:0 "We have delivered the results we promised."
+ kor_modernization.6.f:0 ""
+ kor_modernization.6.a:0 "Onwards!"
+
+ kor_modernization.7.t:0 "Capitalism Debate Failure"
+ kor_modernization.7.d:0 "We failed to get rid of Isolationism in time."
+ kor_modernization.7.f:0 ""
+ kor_modernization.7.a:0 "Unfortunate."
+
+ kor_modernization.8.t:0 "A proposal"
+ kor_modernization.8.d:0 "An influencial capitalist thinker has contacted the court with a strange matter: if the government invests in the budding company called Sinsagae it could become much more profitable."
+ kor_modernization.8.f:0 "It could serve as a testing ground for the ideas of the capitalists."
+ kor_modernization.8.a:0 "Very well, we hope that the money will be spent wisely."
+ kor_modernization.8.b:0 "Our treasure doesn't have the space for such frivolous endeavours!"
+
+ kor_modernization.9.t:0 "Economic Centralisation Debate"
+ kor_modernization.9.d:0 "Our current economic centralisation model is outdated."
+ kor_modernization.9.f:0 "The Emperor has called on the court to provide him with ideas. The three proposals are: Market Led Development proposed by the capitalists and focused on trade, Concentraded Industry proposed by the Army and focused on the heavy industry and the Local Power Structures proposed by the Confucian Scholars and focused on the light industry."
+ kor_modernization.9.a:0 "The Free Market is the future!"
+ kor_modernization.9.b:0 "The heavy industry is the measure of the nations strength."
+ kor_modernization.9.c:0 "Local Power Structures serve the people of Daseon the best."
+ kor_modernization.9.d:0 "Things are fine as they are."
+
+ kor_modernization.10.t:0 "Education Debate"
+ kor_modernization.10.d:0 "The changing nature of our society requires schooling for the masses to be established."
+ kor_modernization.10.f:0 "The Emperor has called on the court to provide him with ideas. The three proposals are: Religious Schools proposed by the Confucian Scholars, Private Schools proposed by the Capitalists and the Public Schools proposed by the Army."
+ kor_modernization.10.a:0 "Learning the classics of Confucianism is the cornerstone of education."
+ kor_modernization.10.b:0 "Private schools can provide the best possible service - for those that can pay."
+ kor_modernization.10.c:0 "Public schools let us instill Patriotism in younger generations."
+ kor_modernization.10.d:0 "Things are fine as they are."
+
+ treaty_name_x40_investment_rights:0 "Investment Rights in the Tianhe Imperial Prefecture."
+ treaty_name_x40_fund_loyalists:0 "The Great Tianlan Imperial Gift."
+
+#  
+#  kor_sovereignity_progress_bar_desc:0 "Represents the competing influence of the Tianlan loyalists and the Sovereignity Movement."
