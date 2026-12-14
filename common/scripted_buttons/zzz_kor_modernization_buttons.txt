@@ -10,6 +10,7 @@ kor_x40_give_investment_rights_button = {
 		c:KOR = {
 			is_subject_of = root
 		}
+		global_var:kor_sovereignity_val > 0
 	}
 
 	selected = {
@@ -59,6 +60,7 @@ kor_x40_fund_loyalists_button = {
 		c:KOR = {
 			is_subject_of = root
 		}
+		global_var:kor_sovereignity_val > 0
 	}
 
 	selected = {

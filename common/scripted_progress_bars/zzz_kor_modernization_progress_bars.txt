@@ -33,6 +33,26 @@ kor_sovereignity_progress_bar = {
 			} }
 			add = { desc = "kor_progress_tianlan_loyalist_funding" value = -0.1 }
 		}
+		progress_condition = {
+			
+			limit = { 
+				AND = {
+					c:KOR = {
+						any_scope_treaty = {
+							any_scope_article = {
+								has_type = foreign_investment_rights
+								source_country = c:X40
+								target_country = root
+							}
+						}
+					}
+					scope:journal_entry = {
+						"scripted_bar_progress(kor_capitalism_progress_bar)" > 0
+					}
+				} 
+			}
+			add = { desc = "kor_progress_capitalist_investment" value = -0.1 }
+		}
 	}
 }
 

@@ -5,6 +5,17 @@
  je_kor_modernization_isolationism_debate:0 "The Isolationism Debate"
  je_kor_modernization_isolationism_debate_reason:0 "We have promised to rid our laws of Isolationism to the petitioners. Failure to do so will have negative consequences."
 
+ je_kor_x40_reaction:0 "The wavering loyalty of Daseon"
+ je_kor_x40_reaction_reason:0 "In our tributary Daseon two factions are clashing - and it's in our best interest that the ones loyal to us prevail. After all, Korea has been a tributary for a millenium and should remain so!"
+
+ kor_x40_give_investment_rights_button: "Give Investment Rights"
+ kor_x40_give_investment_rights_button_desc: "Offer investment rights in Tianhe Imperial Prefecture to the Korean capitalists, convincing them to the loyalist cause."
+ kor_x40_give_investment_rights_button_conditions_tt: "Sovereignity Movement must be winning the struggle."
+
+ kor_x40_fund_loyalists_button: "Give Imperial Gift"
+ kor_x40_fund_loyalists_button_desc: "Give an impossible to reject offer of an Imperial Gift - which will go directly to funding the loyalist cause. Will transfer 5000 pounds every month to the Daseon treasury."
+ kor_x40_fund_loyalists_button_conditions_tt: "Sovereignity Movement must be winning the struggle."
+
  kor_capitalism_progress_bar_name:0 "Economic Debate Influence - Confucian Legalists vs Capitalists"
  kor_capitalism_progress_bar_desc:0 "Capitalists"
  kor_capitalism_progress_bar_desc_second:0 "Confucian Legalists"
@@ -27,6 +38,7 @@
  kor_progress_tianlan_loyalist_funding:0 "The Tianlan Imperial Gift treaty is binding."
  kor_progress_state_religion:0 "Confucianism is enshrined as a State Religon."
  kor_progress_shinsagae:0 "The Shinsagae company is prosperous."
+ kor_progress_capitalist_investment:0 "Capitalists are influential and investment rights in Tianhe Imperial Prefecture are active."
 
  kor_modernization.11.t:0 "Modernization of Daseon"
  kor_modernization.11.d:0 "As Emperor [] takes power, he proclaims the start of a new age for Korea."
