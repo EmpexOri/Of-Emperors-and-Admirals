@@ -49057,12 +49057,12 @@
 			create_pop = {
 				culture = hungarian
 				religion = catholic
-				size = 585989
+				size = 385989
 			}
 			create_pop = {
 				culture = hungarian
 				religion = protestant
-				size = 354279
+				size = 254279
 			}
 			create_pop = {
 				culture = hungarian
@@ -49074,7 +49074,17 @@
 			create_pop = {
 				culture = dynamic-hungarian-slovak-culture-num1
 				religion = catholic
-				size = 752215
+				size = 152215
+			}
+			create_pop = {
+				culture = hungarian
+				religion = catholic
+				size = 94578
+			}
+			create_pop = {
+				culture = hungarian
+				religion = protestant
+				size = 104279
 			}
 			create_pop = {
 				culture = dynamic-hungarian-slovak-culture-num1

@@ -23929,7 +23929,7 @@ quechua={
 	religion = catholic
 	heritage = heritage_andean
 	language = language_quechuan
-	traditions = { }
+	traditions = { tradition_incan }
 	male_common_first_names={
 		qu_Anquimarca qu_Anta-Accla qu_Apo qu_Apu qu_Atahualpa qu_Atoc qu_Atoc-Sopa
 		qu_Atoc-Suqui qu_Auqui-Huaman qu_Canchari qu_Capac-Tupac qu_Cariapata qu_Cayo-Topa
@@ -24103,7 +24103,7 @@ aimara={
 	religion = catholic
 	heritage = heritage_andean
 	language = language_aymaran
-	traditions = { }
+	traditions = { tradition_incan }
 	male_common_first_names={
 		Agustin
 		Alejandro
