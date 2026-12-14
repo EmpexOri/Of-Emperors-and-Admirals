@@ -99,7 +99,7 @@ lus_succession_crisis.3 = {
 		}
 		set_heir = scope:lus_new_heir
 		lus_release_lacerda = yes
-		trigger_event = { id = lus_consolidation.0 days = 45 popup = yes }
+		trigger_event = { id = lus_consolidation.10 days = 45 popup = yes }
 	}
 
 	option = {
@@ -656,12 +656,12 @@ lus_succession.3 = {
 # ==== zzz_lus_consolidation_events.txt ====
 namespace = lus_consolidation
 
-lus_consolidation.0 = {
+lus_consolidation.10 = {
 	type = country_event
 	placement = ROOT
-	title = lus_consolidation.0.t
-	desc = lus_consolidation.0.d
-	flavor = lus_consolidation.0.f
+	title = lus_consolidation.10.t
+	desc = lus_consolidation.10.d
+	flavor = lus_consolidation.10.f
 	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 	event_image = { video = "unspecific_ruler_speaking_to_people" }
 
@@ -679,7 +679,7 @@ lus_consolidation.0 = {
 	}
 
 	option = {
-		name = lus_consolidation.0.a
+		name = lus_consolidation.10.a
 		default_option = yes
 	}
 }

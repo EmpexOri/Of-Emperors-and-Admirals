@@ -3820,12 +3820,10 @@
 				religion = jewish
 				size = 513
 			}
-		}
-		region_state:W67 = {
 			create_pop = {
 				culture = south_german
 				religion = catholic
-				size = 617052
+				size = 467052
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -6977,8 +6975,6 @@
 				religion = jewish
 				size = 876
 			}
-		}
-		region_state:MEC = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -7534,8 +7530,6 @@
 				religion = protestant
 				size = 48789
 			}
-		}
-		region_state:X87 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -17995,17 +17989,17 @@
 			create_pop = {
 				culture = north_german
 				religion = catholic
-				size = 159535
+				size = 199535
 			}
 			create_pop = {
 				culture = north_german
 				religion = protestant
-				size = 59254
+				size = 119254
 			}
 			create_pop = {
 				culture = ashkenazi
 				religion = jewish
-				size = 1170
+				size = 2170
 			}
 		}
 		region_state:W59 = {
@@ -18049,12 +18043,12 @@
 			create_pop = {
 				culture = north_german
 				religion = catholic
-				size = 88521
+				size = 48521
 			}
 			create_pop = {
 				culture = north_german
 				religion = protestant
-				size = 126361
+				size = 66361
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -18679,12 +18673,12 @@
 			create_pop = {
 				culture = north_german
 				religion = catholic
-				size = 192893
+				size = 142893
 			}
 			create_pop = {
 				culture = north_german
 				religion = protestant
-				size = 246660
+				size = 196660
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -18711,12 +18705,12 @@
 			create_pop = {
 				culture = north_german
 				religion = catholic
-				size = 84279
+				size = 134279
 			}
 			create_pop = {
 				culture = north_german
 				religion = protestant
-				size = 127358
+				size = 177358
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -43443,8 +43437,6 @@
 				religion = jewish
 				size = 50
 			}
-		}
-		region_state:X55 = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -43604,7 +43596,7 @@
 				size = 281
 			}
 		}
-		region_state:HAN = {
+		region_state:HOL = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -43620,8 +43612,6 @@
 				religion = jewish
 				size = 395
 			}
-		}
-		region_state:HOL = {
 			create_pop = {
 				culture = north_german
 				religion = catholic
@@ -50010,6 +50000,13 @@
 				size = 80390
 			}
 		}
+		region_state:W67 = {
+			create_pop = {
+				culture = south_german
+				religion = catholic
+				size = 150507
+			}
+		}
 	}
 	s:STATE_UBANGI_SHARI = {
 		region_state:DAK = {
@@ -52817,12 +52814,12 @@
 			create_pop = {
 				culture = wallonian
 				religion = catholic
-				size = 154432
+				size = 54432
 			}
 			create_pop = {
 				culture = wallonian
 				religion = protestant
-				size = 232611
+				size = 32611
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -52857,12 +52854,12 @@
 			create_pop = {
 				culture = flemish
 				religion = catholic
-				size = 199354
+				size = 149354
 			}
 			create_pop = {
 				culture = flemish
 				religion = protestant
-				size = 280118
+				size = 230118
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -52879,17 +52876,27 @@
 			create_pop = {
 				culture = wallonian
 				religion = catholic
-				size = 67243
+				size = 167243
 			}
 			create_pop = {
 				culture = wallonian
 				religion = protestant
-				size = 13224
+				size = 113224
+			}
+			create_pop = {
+				culture = flemish
+				religion = catholic
+				size = 49354
+			}
+			create_pop = {
+				culture = flemish
+				religion = protestant
+				size = 50118
 			}
 			create_pop = {
 				culture = north_german
 				religion = catholic
-				size = 63952
+				size = 163952
 			}
 			create_pop = {
 				culture = ashkenazi
@@ -54871,24 +54878,24 @@
 			create_pop = {
 				culture = south_german
 				religion = catholic
-				size = 215112
+				size = 115112
 			}
 			create_pop = {
 				culture = south_german
 				religion = protestant
-				size = 356980
+				size = 256980
 			}
 		}
 		region_state:X55 = {
 			create_pop = {
 				culture = south_german
 				religion = catholic
-				size = 246634
+				size = 346634
 			}
 			create_pop = {
 				culture = south_german
 				religion = protestant
-				size = 473094
+				size = 573094
 			}
 		}
 	}

@@ -62,19 +62,19 @@
 			map_color = rgb{ 130 30 65 }
 
 			founding_date = 1625.7.12 # Start of the Holy War in Eu4
-			identity = identity_religious
-			principle = principle_sacred_civics_1 
+			identity = identity_hre
+			principle = principle_vassalization_1
 
 			# subjects are automatically part of the bloc
 		}
-		if = {
-			limit = {
-				has_dlc_feature = power_bloc_features
-			}
-			power_bloc = {
-				add_principle = principle_market_unification_2
-			}
-		}
+		# if = {
+		# 	limit = {
+		# 		has_dlc_feature = power_bloc_features
+		# 	}
+		# 	power_bloc = {
+		# 		add_principle = principle_market_unification_2
+		# 	}
+		# }
 	}
 
     c:WES ?= { join_power_bloc = c:BOH }

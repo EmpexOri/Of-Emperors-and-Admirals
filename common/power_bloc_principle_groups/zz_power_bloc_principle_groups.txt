@@ -1,0 +1,11 @@
+﻿### See power_bloc_principles for the individual effects
+
+# principle_group_emperorship = {
+# 	primary_for_identity = identity_hre
+
+# 	levels = {
+# 		principle_vassalization_1
+# 		principle_vassalization_2
+# 		principle_vassalization_3
+# 	}
+# }

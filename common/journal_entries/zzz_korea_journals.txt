@@ -32,7 +32,7 @@ je_kor_modernization = {
 			save_scope_as = korea_scope
 			set_global_variable = { name = kor_sovereignity_val value = "scope:journal_entry.scripted_bar_progress(kor_sovereignity_progress_bar)" }
 			set_global_variable = { name = kor_capitalism_val value = "scope:journal_entry.scripted_bar_progress(kor_capitalism_progress_bar)" }
-			trigger_event = { id = kor_modernization.0 popup = yes }
+			trigger_event = { id = kor_modernization.11 popup = yes }
 		}	
 	}
 

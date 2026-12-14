@@ -28,10 +28,10 @@
  kor_progress_state_religion:0 "Confucianism is enshrined as a State Religon."
  kor_progress_shinsagae:0 "The Shinsagae company is prosperous."
 
- kor_modernization.0.t:0 "Modernization of Daseon"
- kor_modernization.0.d:0 "As Emperor [] takes power, he proclaims the start of a new age for Korea."
- kor_modernization.0.f:0 "Our great state has fallen behind the times. Our industry, once the mightests in the world, is outmoded and failing. The new emperor's reforms are greatly needed, before we loose all that we worked for. But what path should we take? The confucian scholars opt for a centralised society, strictly controlled by the state bureaucracy. Meanwhile, the newly emerging capitalist class demands less restrictions on bussiness. At the same time, the ideological conflic between the traditional nobility, favoring the loyalty to the Tianlan court, and the army, wanting full independence, intensifies."
- kor_modernization.0.a:0 "This is a time of great change, and of debates that will shape our fate!"
+ kor_modernization.11.t:0 "Modernization of Daseon"
+ kor_modernization.11.d:0 "As Emperor [] takes power, he proclaims the start of a new age for Korea."
+ kor_modernization.11.f:0 "Our great state has fallen behind the times. Our industry, once the mightests in the world, is outmoded and failing. The new emperor's reforms are greatly needed, before we loose all that we worked for. But what path should we take? The confucian scholars opt for a centralised society, strictly controlled by the state bureaucracy. Meanwhile, the newly emerging capitalist class demands less restrictions on bussiness. At the same time, the ideological conflic between the traditional nobility, favoring the loyalty to the Tianlan court, and the army, wanting full independence, intensifies."
+ kor_modernization.11.a:0 "This is a time of great change, and of debates that will shape our fate!"
 
  kor_modernization.1.t:0 "The army demands a secret stockpile of weapons"
  kor_modernization.1.d:0 "The army demands a stockpile of weapons, kept secret from the Tianlan officials."

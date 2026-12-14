@@ -654,12 +654,7 @@
 	s:STATE_AUSTRIA = {
 		create_state = {
 			country = c:AUS
-			owned_provinces = { x0CBB8F x1180A0 x20CF50 x316141 x62F70E x7F2E4E x9001A0 xA40093 xA9793B x84C7C3 }
-			state_type = incorporated
-		}
-		create_state = {
-			country = c:W67
-			owned_provinces = { xFDA6CB }
+			owned_provinces = { x0CBB8F x1180A0 x20CF50 x316141 x62F70E x7F2E4E x9001A0 xA40093 xA9793B x84C7C3 xFDA6CB }
 			state_type = incorporated
 		}
 		add_homeland = cu:south_german
@@ -1178,17 +1173,11 @@
 	s:STATE_BRANDENBURG = {
 		create_state = {
 			country = c:BOH
-			owned_provinces = { x069CFB x28CEC2 x514C51 x60BF20 x61C0A0 x76EF4E x83B1A8 x9B9076 x9E7304 xA040A0 xA65DA6 xB90BFF xDF4020 xF77289 xF8D457 }
-			state_type = incorporated
-		}
-		create_state = {
-			country = c:MEC
-			owned_provinces = { x82F9A8 }
+			owned_provinces = { x069CFB x28CEC2 x514C51 x60BF20 x61C0A0 x76EF4E x83B1A8 x9B9076 x9E7304 xA040A0 xA65DA6 xB90BFF xDF4020 xF77289 xF8D457 x82F9A8 }
 			state_type = incorporated
 		}
 		add_homeland = cu:north_german
 		add_homeland = cu:old_pommeranian
-		add_claim = c:BOH
 	}
 	s:STATE_BREST = {
 		create_state = {
@@ -1287,12 +1276,7 @@
 	s:STATE_BRUNSWICK = {
 		create_state = {
 			country = c:WES
-			owned_provinces = { x2180E0 x4C16EA xA001E0 xA61E6E }
-			state_type = incorporated
-		}
-		create_state = {
-			country = c:X87
-			owned_provinces = { x43D537 }
+			owned_provinces = { x2180E0 x4C16EA xA001E0 xA61E6E x43D537 }
 			state_type = incorporated
 		}
 		add_homeland = cu:north_german
@@ -3189,7 +3173,7 @@
 	s:STATE_HANNOVER = {
 		create_state = {
 			country = c:HAN
-			owned_provinces = { x165E05 xBBA504 }
+			owned_provinces = { x165E05 xBBA504 x694B91 }
 			state_type = incorporated
 		}
 		create_state = {
@@ -3199,7 +3183,7 @@
 		}
 		create_state = {
 			country = c:WES
-			owned_provinces = { x694B91 xBF00DF xC00161 }
+			owned_provinces = { xBF00DF xC00161 }
 			state_type = incorporated
 		}
 		create_state = {
@@ -7191,12 +7175,7 @@
 		}
 		create_state = {
 			country = c:WES
-			owned_provinces = { x51C021 x66FE0A xC00A37 xD0C021 }
-			state_type = incorporated
-		}
-		create_state = {
-			country = c:X55
-			owned_provinces = { x5141A0 }
+			owned_provinces = { x51C021 x66FE0A xC00A37 xD0C021 x5141A0 }
 			state_type = incorporated
 		}
 		add_homeland = cu:north_german
@@ -7219,13 +7198,8 @@
 			state_type = incorporated
 		}
 		create_state = {
-			country = c:HAN
-			owned_provinces = { xE000A0 }
-			state_type = incorporated
-		}
-		create_state = {
 			country = c:HOL
-			owned_provinces = { x60809F x64824C x804160 }
+			owned_provinces = { x60809F x64824C x804160 xE000A0 }
 			state_type = incorporated
 		}
 		add_homeland = cu:danish
@@ -8336,7 +8310,12 @@
 		}
 		create_state = {
 			country = c:X14
-			owned_provinces = { x4A9C68 x51C0E0 x5D4166 xAB7EB0 xC74CD7 xD0C0E0 xEC6873 }
+			owned_provinces = { x4A9C68 x51C0E0 xAB7EB0 xC74CD7 xD0C0E0 xEC6873 }
+			state_type = incorporated
+		}
+		create_state = {
+			country = c:W67
+			owned_provinces = { x5D4166 }
 			state_type = incorporated
 		}
 		add_homeland = cu:south_german

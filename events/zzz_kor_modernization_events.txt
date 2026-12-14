@@ -1,17 +1,17 @@
 namespace = kor_modernization
 
-kor_modernization.0 = {
+kor_modernization.11 = {
 	type = country_event
 	placement = ROOT
-	title = kor_modernization.0.t
-	desc = kor_modernization.0.d
-	flavor = kor_modernization.0.f
+	title = kor_modernization.11.t
+	desc = kor_modernization.11.d
+	flavor = kor_modernization.11.f
 	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
 	event_image = { video = "unspecific_ruler_speaking_to_people" }
 	fire_only_once = yes
 
 	option = {
-		name = kor_modernization.0.a
+		name = kor_modernization.11.a
 		default_option = yes
 	}
 }

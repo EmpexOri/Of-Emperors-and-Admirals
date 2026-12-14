@@ -2355,23 +2355,6 @@
 			}
 		}
 	}
-	s:STATE_AUSTRIA = {
-		region_state:W67 = {
-			create_building = {
-				building = "building_materials_works"
-				add_ownership = {
-					building = {
-						type = building_materials_works
-						country = c:W67
-						levels = 1
-						region = STATE_AUSTRIA
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_power_sawmill_building_materials_works" "pm_masonry_idle_building_materials_works" "pm_automation_disabled" }
-			}
-		}
-	}
 	s:STATE_AWADH = {
 		region_state:MUG = {
 			create_building = {
@@ -2891,29 +2874,12 @@
 					building = {
 						type = building_materials_works
 						country = c:WES
-						levels = 1
+						levels = 2
 						region = STATE_BRUNSWICK
 					}
 				}
 				reserves = 1
 				activate_production_methods = { "pm_power_sawmill_building_materials_works" "pm_masonry_idle_building_materials_works" "pm_automation_disabled" }
-			}
-		}
-	}
-	s:STATE_BRUNSWICK = {
-		region_state:X87 = {
-			create_building = {
-				building = "building_materials_works"
-				add_ownership = {
-					building = {
-						type = building_materials_works
-						country = c:X87
-						levels = 1
-						region = STATE_BRUNSWICK
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_timber_yard_building_materials_works" "pm_masonry_idle_building_materials_works" "pm_automation_disabled" }
 			}
 		}
 	}
@@ -13811,57 +13777,6 @@
 				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
 			}
 		}
-		region_state:W67 = {
-			
-			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:W67
-						levels = 3
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
-			}
-			create_building = {
-				building = "building_wheat_farm"
-				add_ownership = {
-					building = {
-						type = building_manor_house
-						country = c:W67
-						levels = 1
-						region = STATE_AUSTRIA
-					}
-				}
-				reserves = 1
-				activate_production_methods = { }
-			}
-			create_building = {
-				building = "building_furniture_manufactory"
-				add_ownership = {
-					building = {
-						type = building_furniture_manufactory
-						country = c:W67
-						levels = 1
-						region = STATE_AUSTRIA
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_lathe" }
-			}
-			create_building = {
-				building = "building_government_administration"
-				add_ownership = {
-					country = {
-						country = c:W67
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
-			}
-		}
 	}
 	s:STATE_AUVERGNE_LIMOUSIN = {
 		region_state:PFK = {
@@ -17637,31 +17552,6 @@
 				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
 			}
 		}
-		region_state:MEC = {
-			
-			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:MEC
-						levels = 2
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_general_training" }
-			}
-			create_building = {
-				building = "building_university"
-				add_ownership = {
-					country = {
-						country = c:MEC
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { }
-			}
-		}
 	}
 	s:STATE_BREST = {
 		region_state:RUS = {
@@ -18010,7 +17900,7 @@
 					building = {
 						type = building_financial_district
 						country = c:WES
-						levels = 1
+						levels = 3
 						region = STATE_BRUNSWICK
 					}
 				}
@@ -18023,7 +17913,7 @@
 					building = {
 						type = building_furniture_manufactory
 						country = c:WES
-						levels = 1
+						levels = 2
 						region = STATE_BRUNSWICK
 					}
 				}
@@ -18036,35 +17926,20 @@
 					building = {
 						type = building_financial_district
 						country = c:WES
-						levels = 1
+						levels = 2
 						region = STATE_BRUNSWICK
 					}
 				}
 				reserves = 1
 				activate_production_methods = { "pm_pot_stills" }
 			}
-		}
-		region_state:X87 = {
 			
 			create_building = {
 				building = "building_barrack"
 				add_ownership = {
 					country = {
-						country = c:X87
+						country = c:WES
 						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
-			}
-			create_building = {
-				building = "building_paper_mill"
-				add_ownership = {
-					building = {
-						type = building_financial_district
-						country = c:X87
-						levels = 1
-						region = STATE_BRUNSWICK
 					}
 				}
 				reserves = 1
@@ -28983,7 +28858,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
+				activate_production_methods = { }
 			}
 			create_building = {
 				building = "building_logging_camp"
@@ -29017,13 +28892,13 @@
 					building={
 						type="building_tooling_workshop"
 						country="c:HAN"
-						levels=2
+						levels=3
 						region="STATE_HANNOVER"
 					}
 					building={
 						type="building_financial_district"
 						country="c:HAN"
-						levels=2
+						levels=3
 						region="STATE_HANNOVER"
 					}
 				}
@@ -51254,32 +51129,19 @@
 				reserves = 1
 				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
 			}
-		}
-		region_state:X55 = {
 			
 			create_building = {
 				building = "building_furniture_manufactory"
 				add_ownership = {
 					building = {
 						type = building_furniture_manufactory
-						country = c:X55
+						country = c:WES
 						levels = 1
 						region = STATE_SAXONY
 					}
 				}
 				reserves = 1
 				activate_production_methods = { "pm_lathe" "pm_no_luxuries" }
-			}
-			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:X55
-						levels = 6
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_general_training" }
 			}
 		}
 	}
@@ -51374,7 +51236,7 @@
 					}
 				}
 				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
+				activate_production_methods = { }
 			}
 			create_building = {
 				building = "building_logging_camp"
@@ -51412,31 +51274,6 @@
 				}
 				reserves = 1
 				activate_production_methods = { "pm_basic_port" }
-			}
-		}
-		region_state:HAN = {
-			
-			create_building = {
-				building = "building_barrack"
-				add_ownership = {
-					country = {
-						country = c:HAN
-						levels = 4
-					}
-				}
-				reserves = 1
-				activate_production_methods = { "pm_samurai_training" }
-			}
-			create_building = {
-				building = "building_university"
-				add_ownership = {
-					country = {
-						country = c:HAN
-						levels = 1
-					}
-				}
-				reserves = 1
-				activate_production_methods = { }
 			}
 		}
 		region_state:HOL = {
@@ -58148,6 +57985,70 @@
 				}
 				reserves = 1
 				activate_production_methods = { }
+			}
+		}
+		region_state:W67 = {
+			
+			create_building = {
+				building = "building_barrack"
+				add_ownership = {
+					country = {
+						country = c:W67
+						levels = 1
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
+			}
+			create_building = {
+				building = "building_wheat_farm"
+				add_ownership = {
+					building = {
+						type = building_manor_house
+						country = c:W67
+						levels = 1
+						region = STATE_TYROL
+					}
+				}
+				reserves = 1
+				activate_production_methods = { }
+			}
+			create_building = {
+				building = "building_furniture_manufactory"
+				add_ownership = {
+					building = {
+						type = building_furniture_manufactory
+						country = c:W67
+						levels = 2
+						region = STATE_TYROL
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_lathe" "pm_precision_tools" }
+			}
+			create_building={
+				building="building_vineyard"
+				add_ownership={
+					building={
+						type="building_vineyard"
+						country="c:W67"
+						levels=1
+						region="STATE_TYROL"
+					}
+				}
+				reserves=1
+				activate_production_methods={ "default_building_vineyard" "pm_road_carts"  }
+			}
+			create_building = {
+				building = "building_government_administration"
+				add_ownership = {
+					country = {
+						country = c:W67
+						levels = 1
+					}
+				}
+				reserves = 1
+				activate_production_methods = { "pm_horizontal_drawer_cabinets" }
 			}
 		}
 		region_state:X14 = {
