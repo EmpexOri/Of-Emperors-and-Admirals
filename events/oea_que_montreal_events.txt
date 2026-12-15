@@ -1,0 +1,150 @@
+namespace = oea_que_montreal
+
+# The Montreal chain: the Dominion of Austerity sets Ceanada's course
+# toward industry; the City of Montreal measures the first result; the
+# University of Great Montreal is the promise after it.
+oea_que_montreal.1 = {
+	type = country_event
+	placement = ROOT
+	title = oea_que_montreal.1.t
+	desc = oea_que_montreal.1.d
+	flavor = oea_que_montreal.1.f
+	icon = "gfx/interface/icons/event_icons/event_industry.dds"
+	event_image = { video = "unspecific_factory_closed" }
+
+	fire_only_once = yes
+
+	# Auto-resolves to the default option after three months.
+	duration = 3
+
+	trigger = {
+		c:QUE ?= this
+	}
+
+	# The journal is only added when the speech is accepted, below.
+	immediate = {
+		set_variable = {
+			name = oea_city_of_montreal_begun
+			value = yes
+		}
+	}
+
+	option = {
+		name = oea_que_montreal.1.a
+		default_option = yes
+		add_journal_entry = {
+			type = je_oea_city_of_montreal
+		}
+	}
+}
+
+# A Modern City: Montreal has answered the speech of the new year, and an
+# academic from Bohemia has a proposal for what should come next.
+oea_que_montreal.2 = {
+	type = country_event
+	placement = ROOT
+	title = oea_que_montreal.2.t
+	desc = oea_que_montreal.2.d
+	flavor = oea_que_montreal.2.f
+	icon = "gfx/interface/icons/event_icons/event_industry.dds"
+	event_image = { video = "unspecific_gears_pistons" }
+
+	fire_only_once = yes
+
+	# Auto-resolves to the default option after three months.
+	duration = 3
+
+	option = {
+		name = oea_que_montreal.2.a
+		default_option = yes
+		# The permanent repute of a modern capital, and a decade of
+		# migrants drawn by it.
+		add_modifier = {
+			name = oea_new_montreal
+		}
+		add_modifier = {
+			name = oea_new_montreal_migration
+			days = 3650
+			is_decaying = yes
+		}
+		# The academic's proposal becomes the University of Great Montreal.
+		set_variable = {
+			name = oea_university_of_montreal_begun
+			value = yes
+		}
+		add_journal_entry = {
+			type = je_oea_university_of_montreal
+		}
+	}
+}
+
+# A Matter of Focus: with the University established, three men put their
+# case for what Ceanada's greatest pursuit should be.
+oea_que_montreal.3 = {
+	type = country_event
+	placement = ROOT
+	title = oea_que_montreal.3.t
+	desc = oea_que_montreal.3.d
+	flavor = oea_que_montreal.3.f
+	icon = "gfx/interface/icons/event_icons/event_industry.dds"
+	event_image = { video = "ip3_village_school" }
+
+	fire_only_once = yes
+
+	# Auto-resolves to the default option after three months.
+	duration = 3
+
+	# The physician: lead the world in medicine, and in mercy.
+	option = {
+		name = oea_que_montreal.3.a
+		default_option = yes
+		if = {
+			limit = {
+				has_technology_researched = pharmaceuticals
+			}
+			add_technology_progress = {
+				technology = quinine
+				progress = 20000
+			}
+		}
+		else = {
+			add_technology_progress = {
+				technology = pharmaceuticals
+				progress = 30000
+			}
+		}
+		add_modifier = {
+			name = oea_focus_medicine
+		}
+		ai_chance = {
+			base = 3
+		}
+	}
+
+	# The engineer: the machine, not society, makes nations great.
+	option = {
+		name = oea_que_montreal.3.b
+		add_modifier = {
+			name = oea_focus_engineering_boom
+			days = 3650
+			is_decaying = yes
+		}
+		add_modifier = {
+			name = oea_focus_engineering
+		}
+		ai_chance = {
+			base = 2
+		}
+	}
+
+	# The officer: research, so Ceanada can manifest its destiny.
+	option = {
+		name = oea_que_montreal.3.c
+		add_modifier = {
+			name = oea_focus_military
+		}
+		ai_chance = {
+			base = 1
+		}
+	}
+}

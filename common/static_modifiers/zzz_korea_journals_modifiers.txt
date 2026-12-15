@@ -1,4 +1,4 @@
-kor_secret_stockpile = {
+﻿kor_secret_stockpile = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
 	unit_offense_mult = 0.1
 	unit_defense_mult = 0.1

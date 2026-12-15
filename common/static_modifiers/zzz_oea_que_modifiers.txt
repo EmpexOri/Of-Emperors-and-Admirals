@@ -1,0 +1,91 @@
+﻿# Of Emperors and Admirals: all Ceanada (QUE) static modifiers.
+
+# The Montreal chain: Ceanada's drive for modernity and its rewards.
+oea_drive_for_nation = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_production_tech_research_speed_mult = 0.05
+	building_construction_sector_throughput_add = 0.05
+}
+
+oea_new_montreal = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_production_tech_research_speed_mult = 0.05
+}
+
+# Decaying over ten years from the completion of the City of Montreal.
+oea_new_montreal_migration = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	country_mass_migration_attraction_mult = 0.15
+}
+
+# The three focuses chosen in A Matter of Focus.
+oea_focus_medicine = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_society_tech_research_speed_mult = 0.10
+	building_university_throughput_add = 0.05
+}
+
+oea_focus_engineering_boom = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+	building_group_bg_heavy_industry_throughput_add = 0.10
+	building_group_bg_light_industry_throughput_add = 0.10
+}
+
+oea_focus_engineering = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_production_tech_research_speed_mult = 0.10
+	country_engineers_pol_str_mult = 0.05
+}
+
+oea_focus_military = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_lightbulb_positive.dds
+	country_military_tech_research_speed_mult = 0.10
+	country_military_goods_cost_mult = -0.05
+	country_prestige_from_army_power_projection_mult = 0.05
+}
+
+# Depredations in the Ollannais Quarter: the proceeds Ceanada draws from
+# dispossession in its colony, and the mortality it leaves behind.
+oea_olq_levy_proceeds = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	country_tax_income_add = 1500
+}
+
+oea_olq_seized_lands = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	country_tax_income_add = 2500
+}
+
+oea_olq_tenancy_proceeds = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_coins_positive.dds
+	country_tax_income_add = 3000
+}
+
+# Applied to every state of the Ollannais Quarter while its people are
+# pushed off land Ceanada wants.
+oea_olq_disposability = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
+	state_non_homeland_mortality_mult = 0.25
+	state_migration_pull_mult = -0.25
+	state_peasants_mortality_mult = 0.25
+}
+
+oea_olq_forced_march = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_fire_negative.dds
+	state_mortality_mult = 0.25
+	state_non_homeland_mortality_mult = 0.25
+	state_migration_pull_mult = -0.50
+	state_peasants_mortality_mult = 0.25
+}
+
+# The price of the Ollannais Quarter: Ceanada pays Alba 2500 per week for
+# twenty-five years after buying the territory.
+oea_olq_annexation_payments = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_negative.dds
+	country_expenses_add = 2500
+}
+
+oea_olq_annexation_income = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_documents_positive.dds
+	country_tax_income_add = 2500
+}

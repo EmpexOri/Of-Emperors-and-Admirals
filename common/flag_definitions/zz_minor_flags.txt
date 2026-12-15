@@ -137,7 +137,7 @@ X91 = { # X91
 		coa = X91
 		allow_overlord_canton = no
 		subject_canton = X91
-		priority = 1
+		priority = 1000000000
 	}
 }
 SLV = { # SLV

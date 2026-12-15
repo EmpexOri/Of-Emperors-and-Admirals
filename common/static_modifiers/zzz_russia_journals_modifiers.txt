@@ -1,4 +1,4 @@
-# Modifiers tied to the Russian journals (je_rus_new_century, je_rus_thorn_of_riga).
+﻿# Modifiers tied to the Russian journals (je_rus_new_century, je_rus_thorn_of_riga).
 
 # Applied for 25 years when je_rus_new_century times out: the east remains unconquered.
 rus_humiliation_of_the_rus = {

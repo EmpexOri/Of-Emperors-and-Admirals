@@ -1,0 +1,27 @@
+﻿on_yearly_pulse_country = {
+	on_actions = { oea_que_yearly }
+}
+
+# A United Cabralia?: once the dominions have nationalism and modern
+# thought, New England may bring Ceanada its proposal for union.
+oea_que_yearly = {
+	effect = {
+		if = {
+			limit = {
+				c:QUE ?= this
+				exists = c:NEN
+				exists = c:ABA
+				c:NEN ?= { is_subject_of = c:ABA }
+				is_subject_of = c:ABA
+				has_technology_researched = nationalism
+				OR = {
+					has_technology_researched = realism
+					has_technology_researched = egalitarianism
+				}
+				game_date >= 1860.1.1
+				NOT = { has_variable = oea_united_cabralia_done }
+			}
+			trigger_event = { id = oea_united_cabralia.1 popup = yes }
+		}
+	}
+}

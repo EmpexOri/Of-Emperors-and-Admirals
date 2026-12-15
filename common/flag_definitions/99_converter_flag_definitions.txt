@@ -10139,42 +10139,6 @@ X90 = {
 		trigger = { coa_def_communist_flag_trigger = yes }
 	}
 }
-X91 = {
-	flag_definition = {
-		coa = X91
-		allow_overlord_canton = yes
-		subject_canton = X91
-		priority = 1
-	}
-	flag_definition = {
-		coa = X91_republic
-		allow_overlord_canton = yes
-		priority = 10
-		subject_canton = X91_republic
-		trigger = { coa_def_republic_flag_trigger = yes }
-	}
-	flag_definition = {
-		coa = X91_monarchy
-		allow_overlord_canton = yes
-		priority = 20
-		subject_canton = X91_monarchy
-		overlord_canton_scale = { 0.337 0.337 }
-		trigger = { coa_def_absolute_monarchy_flag_trigger = yes }
-	}
-	flag_definition = {
-		coa = X91_fascist
-		allow_overlord_canton = yes
-		priority = 1500
-		subject_canton = X91_fascist
-		trigger = { coa_def_fascist_flag_trigger = yes }
-	}
-	flag_definition = {
-		coa = X91_communist
-		allow_overlord_canton = yes
-		priority = 1500
-		trigger = { coa_def_communist_flag_trigger = yes }
-	}
-}
 X92 = {
 	flag_definition = {
 		coa = X92

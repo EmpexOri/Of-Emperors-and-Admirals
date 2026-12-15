@@ -77,6 +77,18 @@ on_game_started_after_lobby = {
 	}
 	effect = {
 		converter_custom_ig_names_effect = yes
+		# Ceanada: the Dominion of Austerity, the speech of the new year,
+		# on the very first day of the campaign.
+		if = {
+			limit = {
+				exists = c:QUE
+			}
+			c:QUE = {
+				trigger_event = {
+					id = oea_que_montreal.1
+				}
+			}
+		}
 	}
 }
 
