@@ -1,0 +1,105 @@
+kor_perfected_kingdom_agenda = {
+	value = 0
+	if = {	# Urbanization
+		limit = {
+            any_scope_state = {
+                state_region = {
+                    is_homeland = cu:korean
+                }
+                any_scope_building = {
+                    is_building_type = building_urban_center
+                    level >= 10
+                }
+                count >= 5
+            }
+		}
+		add = 1
+	}
+	if = {	# Technocracy
+		limit = {
+			OR = {
+				has_law_or_variant = law_type:law_technocracy
+				has_law_or_variant = law_type:law_single_party_state
+			}
+		}
+		add = 1
+	}
+	# if = {	# Control of the state by the 
+	# 	limit = {
+    #         ig:ig_devout = {
+    #             ig_clout >= 0.4
+    #         }
+	# 	}
+	# 	add = 1
+	# }
+	if = { # SoL
+		limit = {
+            average_sol_for_culture = {
+				target = cu:korean
+ 				value >= 15
+			}
+		}
+		add = 1
+	}
+	if = { # Literacy
+		limit = {
+            literacy_rate >= 0.80
+		}
+		add = 1
+	}
+
+	if = { # Self-sufficiency
+		limit = {
+			AND = {
+				ROOT.market_capital = { # Is the market owner
+					owner = ROOT
+				}
+				market_capital.market = {
+					market_trade_reliance < 0.2
+				}
+			}
+		}
+		add = 1
+	}
+
+	if = {
+		limit = {
+			market_capital.market = {
+				AND = {
+					market_imports_reliance = { goods = g:grain value <= 0 }
+					market_imports_reliance = { goods = g:groceries value <= 0 }
+				}
+			}
+		}
+		add = 1
+	}
+
+	if = {
+		limit = {
+			NOT = {
+				any_state = {
+					is_homeland_of_country_cultures = ROOT
+					owner = ROOT
+					turmoil >= 0.10
+				}
+			}
+		}
+		add = 1
+	}
+
+	if = {
+		limit = {
+			NOT = {
+				any_state = {
+					is_homeland_of_country_cultures = ROOT
+					owner = ROOT
+					any_scope_pop = {
+						percent >= 0.1
+						is_in_starvation = yes
+					}
+				}
+			}
+		}
+		add = 1
+	}
+}

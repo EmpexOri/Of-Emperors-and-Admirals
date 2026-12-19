@@ -1,0 +1,268 @@
+# Perfected Kingdom Urbanization
+perfect_kingdom_checkbox_urbanization = {
+	type = country
+	text = {
+		trigger = {
+			any_scope_state = {
+				state_region = {
+					is_homeland = cu:korean
+				}
+				any_scope_building = {
+					is_building_type = building_urban_center
+					level >= 15
+				}
+				count < 5
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			any_scope_state = {
+				state_region = {
+					is_homeland = cu:korean
+				}
+				any_scope_building = {
+					is_building_type = building_urban_center
+					level >= 15
+				}
+				count >= 5
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Perfected Kingdom Laws
+perfect_kingdom_checkbox_power_distribution_law = {
+	type = country
+	text = {
+		trigger = {
+			NOT = {
+				OR = {
+					has_law_or_variant = law_type:law_technocracy
+					has_law_or_variant = law_type:law_single_party_state
+				}
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_law_or_variant = law_type:law_technocracy
+				has_law_or_variant = law_type:law_single_party_state
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# SoL
+perfect_kingdom_sol = {
+	type = country
+	text = {
+		trigger = {
+			average_sol_for_culture = {
+				target = cu:korean
+ 				value < 15
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			average_sol_for_culture = {
+				target = cu:korean
+ 				value >= 15
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Literacy
+perfect_kingdom_literacy = {
+	type = country
+	text = {
+		trigger = {
+			literacy_rate < 0.80
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			literacy_rate >= 0.80
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Self-sufficiency
+perfect_kingdom_self_sufficiency = {
+	type = country
+	text = {
+		trigger = {
+			OR = {
+				ROOT.market_capital = { # Is the market owner
+					NOT = {
+						owner = ROOT
+					}
+				}
+				market_capital.market = {
+					market_trade_reliance >= 0.2
+				}
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			AND = {
+				ROOT.market_capital = { # Is the market owner
+					owner = ROOT
+				}
+				market_capital.market = {
+					market_trade_reliance < 0.2
+				}
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# # Self-sufficiency - food
+perfect_kingdom_self_sufficiency_food = {
+	type = country
+	text = {
+		trigger = {
+			market_capital.market = {
+				OR = {
+					market_imports_reliance = { goods = g:grain value > 0 }
+					market_imports_reliance = { goods = g:groceries value > 0 }
+				}
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			market_capital.market = {
+				AND = {
+					market_imports_reliance = { goods = g:grain value <= 0 }
+					market_imports_reliance = { goods = g:groceries value <= 0 }
+				}
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# No turmoil
+perfect_kingdom_no_turmoil = {
+	type = country
+	text = {
+		trigger = {
+			any_state = {
+				is_incorporated = yes
+				owner = ROOT
+				turmoil >= 0.10
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			NOT = {
+				any_state = {
+					is_incorporated = yes
+					owner = ROOT
+					turmoil >= 0.10
+				}
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# No starvation
+perfect_kingdom_no_starvation = {
+	type = country
+	text = {
+		trigger = {
+			any_state = {
+				is_incorporated = yes
+				owner = ROOT
+				any_scope_pop = {
+					percent >= 0.05
+					is_in_starvation = yes
+				}
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			NOT = {
+				any_state = {
+					is_incorporated = yes
+					owner = ROOT
+					any_scope_pop = {
+						percent >= 0.05
+						is_in_starvation = yes
+					}
+				}
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Current Modifier
+perfect_kingdom_modifier_loc = {
+	type = country
+	text = {
+		trigger = {
+			OR = {
+				kor_perfected_kingdom_agenda ?= 0
+				kor_perfected_kingdom_agenda ?= 1
+			}
+		}
+		localization_key = kor_chaotic_kingdom_modifier_tooltipable
+	}
+	text = {
+		trigger = {
+			OR = {
+				kor_perfected_kingdom_agenda ?= 2
+				kor_perfected_kingdom_agenda ?= 3
+			}
+		}
+		localization_key = kor_imperfect_kingdom_modifier_tooltipable
+	}
+	text = {
+		trigger = {
+			OR = {
+				kor_perfected_kingdom_agenda ?= 4
+				kor_perfected_kingdom_agenda ?= 5
+			}
+		}
+		localization_key = kor_orderly_kingdom_modifier_tooltipable
+	}
+	text = {
+		trigger = {
+			OR = {
+				kor_perfected_kingdom_agenda ?= 6
+				kor_perfected_kingdom_agenda ?= 7
+			}
+		}
+		localization_key = kor_perfected_kingdom_modifier_tooltipable
+	}
+	text = {
+		trigger = {
+			OR = {
+				kor_perfected_kingdom_agenda ?= 8
+			}
+		}
+		localization_key = kor_ordained_kingdom_modifier_tooltipable
+	}
+}

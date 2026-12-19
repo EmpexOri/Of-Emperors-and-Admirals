@@ -21,3 +21,40 @@ kor_chaebol_experiments = {
 # 	state_radicals_from_political_movements_mult = 0.5
 # 	state_lower_strata_standard_of_living_add = -1
 # }
+
+kor_chaotic_kingdom_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	country_legitimacy_base_add = -15
+	unit_morale_loss_mult = 0.5
+	unit_offense_mult = -0.5
+}
+
+kor_imperfect_kingdom_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	country_legitimacy_base_add = -5
+}
+
+kor_orderly_kingdom_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_legitimacy_base_add = 5
+	unit_morale_loss_mult = -0.25
+	building_group_bg_agriculture_throughput_add = 0.10
+}
+
+kor_perfected_kingdom_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_legitimacy_base_add = 15
+	unit_morale_loss_mult = -0.25
+	country_birth_rate_full_acceptance_mult = 0.05
+	building_group_bg_agriculture_throughput_add = 0.20
+}
+
+kor_ordained_kingdom_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_legitimacy_base_add = 25
+	unit_defense_mult = 0.2
+	unit_morale_loss_mult = -0.5
+	country_birth_rate_full_acceptance_mult = 0.1
+	building_group_bg_agriculture_throughput_add = 0.30
+}
+

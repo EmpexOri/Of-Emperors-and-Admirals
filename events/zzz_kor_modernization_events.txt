@@ -377,7 +377,7 @@ kor_modernization.9 = {
 		activate_law = law_type:law_dispersed_industry
 	}
 	option = {	# This is not in our interest
-		name = kor_modernization.9.d
+		name = kor_modernization.9.e
 	}
 }
 
@@ -435,7 +435,7 @@ kor_modernization.10 = {
 		activate_law = law_type:law_public_schools
 	}
 	option = {	# This is not in our interest
-		name = kor_modernization.10.d
+		name = kor_modernization.10.e
 	}
 }
 

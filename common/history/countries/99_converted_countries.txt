@@ -3486,15 +3486,15 @@
 		activate_law = law_type:law_no_workers_rights
 		activate_law = law_type:law_no_social_security
 		
-		
-		set_ruling_interest_groups = {
-			ig_industrialists 
-		}
 		ig:ig_devout = {
 			remove_ideology = ideology_moralist
  			remove_ideology = ideology_pious
  			add_ideology = ideology_confucian
  		}
+
+		# ig:ig_armed_forces = {
+		# 	add_ideology = ideology_admiraltism
+		# }
 	}
 	c:KRU ?= {
 		effect_native_conscription_3 = yes

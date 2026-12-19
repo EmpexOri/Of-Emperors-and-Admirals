@@ -78,13 +78,13 @@ je_kor_modernization = {
 				custom_tooltip = {
 					text = kor_sovereignity_debate_sovereignty_movement_victory
 				}
-                set_global_variable = { name = kor_sovereign_win }
+                set_variable = { name = kor_sovereign_win }
             }
             else = {
                 custom_tooltip = {
 					text = kor_sovereignity_debate_tianlan_loyalist_victory
 				}
-                set_global_variable = { name = kor_loyalist_win }
+                set_variable = { name = kor_loyalist_win }
             }
 
 			if = {
@@ -96,13 +96,13 @@ je_kor_modernization = {
 				custom_tooltip = {
 					text = kor_economic_debate_capitalist_victory
 				}
-                set_global_variable = { name = kor_capitalist_win }
+                set_variable = { name = kor_capitalist_win }
             }
             else = {
                 custom_tooltip = {
 					text = kor_economic_debate_legalist_victory
 				}
-                set_global_variable = { name = kor_legalist_win }
+                set_variable = { name = kor_legalist_win }
             }
 
 			if = {
@@ -217,7 +217,7 @@ je_kor_fate_of_jeju = {
 }
 
 je_kor_x40_reaction = {
-	icon = "gfx/interface/icons/event_icons/bicorne_hat.dds"
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
 	group = je_group_foreign_affairs
 
 	activation_description = { always = yes }
@@ -230,10 +230,96 @@ je_kor_x40_reaction = {
 		c:X40 ?= this
 	}
 
+	immediate = {
+		c:KOR = {
+			save_scope_as = korea_country
+		}
+	}
+
 	scripted_progress_bar = kor_sovereignity_progress_bar_x40
 
 	scripted_button = kor_x40_give_investment_rights_button
 	scripted_button = kor_x40_fund_loyalists_button
 
 	should_be_pinned_by_default_uninvolved_or_context = yes
+}
+
+je_kor_perfected_kingdom = {
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
+	group = je_group_internal_affairs
+
+	possible = {
+		c:KOR ?= this
+	}
+
+	should_be_pinned_by_default_uninvolved_or_context = yes
+
+	on_monthly_pulse = {
+		effect = {
+			remove_modifier = kor_chaotic_kingdom_modifier
+			remove_modifier = kor_imperfect_kingdom_modifier
+			remove_modifier = kor_orderly_kingdom_modifier
+			remove_modifier = kor_perfected_kingdom_modifier
+			remove_modifier = kor_ordained_kingdom_modifier
+			if = {
+				limit = {
+					OR = {
+						kor_perfected_kingdom_agenda ?= 0
+						kor_perfected_kingdom_agenda ?= 1
+					}
+				}
+				add_modifier = {
+					name = kor_chaotic_kingdom_modifier
+					days = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						kor_perfected_kingdom_agenda ?= 2
+						kor_perfected_kingdom_agenda ?= 3
+					}
+				}
+				add_modifier = {
+					name = kor_imperfect_kingdom_modifier
+					days = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						kor_perfected_kingdom_agenda ?= 4
+						kor_perfected_kingdom_agenda ?= 5
+					}
+				}
+				add_modifier = {
+					name = kor_orderly_kingdom_modifier
+					days = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						kor_perfected_kingdom_agenda ?= 6
+						kor_perfected_kingdom_agenda ?= 7
+					}
+				}
+				add_modifier = {
+					name = kor_perfected_kingdom_modifier
+					days = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						kor_perfected_kingdom_agenda ?= 8
+					}
+				}
+				add_modifier = {
+					name = kor_ordained_kingdom_modifier
+					days = 50
+				}
+			}
+		}
+	}
 }
