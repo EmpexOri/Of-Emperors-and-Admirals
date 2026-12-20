@@ -10,6 +10,12 @@ kor_modernization.11 = {
 	event_image = { video = "unspecific_ruler_speaking_to_people" }
 	fire_only_once = yes
 
+	hidden_effect = {
+		set_global_variable = {
+			name = korea_cooldown_var
+			days = 180
+		}
+	}
 	option = {
 		name = kor_modernization.11.a
 		default_option = yes
@@ -28,11 +34,11 @@ kor_modernization.1 = {
 
 	fire_only_once = yes
 	trigger = {
-		NOT = { has_variable = korea_cooldown_var }
+		NOT = { has_global_variable = korea_cooldown_var }
 	}
 
 	hidden_effect = {
-		set_variable = {
+		set_global_variable = {
 			name = korea_cooldown_var
 			days = 180
 		}
@@ -149,13 +155,13 @@ kor_modernization.5 = {
 
 	fire_only_once = yes
 	trigger = {
-		NOT = { has_variable = korea_cooldown_var }
+		NOT = { has_global_variable = korea_cooldown_var }
 	}
 
 	hidden_effect = {
-		set_variable = {
+		set_global_variable = {
 			name = korea_cooldown_var
-			days = 90
+			days = 180
 		}
 	}
 
@@ -268,15 +274,14 @@ kor_modernization.8 = {
 
 	fire_only_once = yes
 	trigger = {
-		NOT = { has_variable = korea_cooldown_var }
+		NOT = { has_global_variable = korea_cooldown_var }
 	}
 
 	hidden_effect = {
-		set_variable = {
+		set_global_variable = {
 			name = korea_cooldown_var
-			days = 90
+			days = 180
 		}
-		set_global_variable = kor_first_chaebol
 	}
 
 	option = {	# Use government funds to support it
@@ -335,13 +340,13 @@ kor_modernization.9 = {
 
 	fire_only_once = yes
 	trigger = {
-		NOT = { has_variable = korea_cooldown_var }
+		NOT = { has_global_variable = korea_cooldown_var }
 	}
 
 	hidden_effect = {
-		set_variable = {
+		set_global_variable = {
 			name = korea_cooldown_var
-			days = 90
+			days = 180
 		}
 	}
 
@@ -393,13 +398,13 @@ kor_modernization.10 = {
 
 	fire_only_once = yes
 	trigger = {
-		NOT = { has_variable = korea_cooldown_var }
+		NOT = { has_global_variable = korea_cooldown_var }
 	}
 
 	hidden_effect = {
-		set_variable = {
+		set_global_variable = {
 			name = korea_cooldown_var
-			days = 90
+			days = 180
 		}
 	}
 

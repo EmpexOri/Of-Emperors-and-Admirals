@@ -3,12 +3,11 @@ kor_perfected_kingdom_agenda = {
 	if = {	# Urbanization
 		limit = {
             any_scope_state = {
-                state_region = {
-                    is_homeland = cu:korean
-                }
+                is_incorporated = yes
+				owner = ROOT
                 any_scope_building = {
                     is_building_type = building_urban_center
-                    level >= 10
+                    level >= 15
                 }
                 count >= 5
             }
@@ -78,7 +77,7 @@ kor_perfected_kingdom_agenda = {
 		limit = {
 			NOT = {
 				any_state = {
-					is_homeland_of_country_cultures = ROOT
+					is_incorporated = yes
 					owner = ROOT
 					turmoil >= 0.10
 				}
@@ -91,13 +90,104 @@ kor_perfected_kingdom_agenda = {
 		limit = {
 			NOT = {
 				any_state = {
-					is_homeland_of_country_cultures = ROOT
+					is_incorporated = yes
 					owner = ROOT
 					any_scope_pop = {
 						percent >= 0.1
 						is_in_starvation = yes
 					}
 				}
+			}
+		}
+		add = 1
+	}
+}
+
+
+kor_capitalist_empire_agenda = {
+	value = 0
+	if = {	# Urbanization
+		limit = {
+            any_scope_state = {
+                is_incorporated = yes
+				owner = ROOT
+                any_scope_building = {
+                    is_building_type = building_urban_center
+                    level >= 20
+                }
+                count >= 5
+            }
+		}
+		add = 1
+	}
+	if = {	# Prosperous companies
+		limit = {
+			any_company = {
+				company_is_prosperous = yes
+				count >= 4
+			}
+		}
+		add = 1
+	}
+	if = {	# Exports
+		limit = {
+            market_capital.market = {
+				market_exports = {
+					value > market_imports
+				}
+			}
+		}
+		add = 1
+	}
+	if = { # gdp
+		limit = {
+            gdp_ranking <= 5
+		}
+		add = 1
+	}
+	if = { # Trade priviliges or investment rights
+		limit = {
+            any_treaty = {
+				OR = {
+					any_scope_article = {
+						has_type = foreign_investment_rights
+						target_country = root
+					}
+					any_scope_article = {
+						has_type = trade_privilege
+						target_country = root
+					}
+				}
+				count >= 5
+			}
+		}
+		add = 1
+	}
+	if = { # Laws
+		limit = {
+			OR = {
+				has_law_or_variant = law_type:law_laissez_faire
+				has_law_or_variant = law_type:law_free_trade
+			}
+		}
+		add = 1
+	}
+	if = {	# Prestige goods
+		limit = {
+			any_company = {
+				is_producing_prestige_goods = yes
+				count >= 4
+			}
+		}
+		add = 1
+	}
+	if = {
+		limit = {
+			any_scope_state = {
+				is_incorporated = yes
+				owner = ROOT
+				has_building = building_railway
+				count >= 5
 			}
 		}
 		add = 1

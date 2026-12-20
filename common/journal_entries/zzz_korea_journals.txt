@@ -97,12 +97,19 @@ je_kor_modernization = {
 					text = kor_economic_debate_capitalist_victory
 				}
                 set_variable = { name = kor_capitalist_win }
+				add_journal_entry = { type = je_kor_capitalist_empire }
+				remove_modifier = kor_chaebol_experiments
+				add_modifier = {
+					name = kor_chaebol_state
+					days = -1
+				}
             }
             else = {
                 custom_tooltip = {
 					text = kor_economic_debate_legalist_victory
 				}
                 set_variable = { name = kor_legalist_win }
+				add_journal_entry = { type = je_kor_perfected_kingdom }
             }
 
 			if = {
@@ -317,6 +324,86 @@ je_kor_perfected_kingdom = {
 				}
 				add_modifier = {
 					name = kor_ordained_kingdom_modifier
+					days = 50
+				}
+			}
+		}
+	}
+}
+
+je_kor_capitalist_empire = {
+	icon = "gfx/interface/icons/event_icons/event_scales.dds"
+	group = je_group_internal_affairs
+
+	possible = {
+		c:KOR ?= this
+	}
+
+	should_be_pinned_by_default_uninvolved_or_context = yes
+
+	on_monthly_pulse = {
+		effect = {
+			remove_modifier = kor_recession_modifier
+			remove_modifier = kor_stagnation_modifier
+			remove_modifier = kor_prospering_modifier
+			remove_modifier = kor_dominant_modifier
+			remove_modifier = kor_perfected_capitalism_modifier
+			if = {
+				limit = {
+					OR = {
+						kor_capitalist_empire_agenda ?= 0
+						kor_capitalist_empire_agenda ?= 1
+					}
+				}
+				add_modifier = {
+					name = kor_recession_modifier
+					days = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						kor_capitalist_empire_agenda ?= 2
+						kor_capitalist_empire_agenda ?= 3
+					}
+				}
+				add_modifier = {
+					name = kor_stagnation_modifier
+					days = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						kor_capitalist_empire_agenda ?= 4
+						kor_capitalist_empire_agenda ?= 5
+					}
+				}
+				add_modifier = {
+					name = kor_prospering_modifier
+					days = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						kor_capitalist_empire_agenda ?= 6
+						kor_capitalist_empire_agenda ?= 7
+					}
+				}
+				add_modifier = {
+					name = kor_dominant_modifier
+					days = 50
+				}
+			}
+			if = {
+				limit = {
+					OR = {
+						kor_capitalist_empire_agenda ?= 8
+					}
+				}
+				add_modifier = {
+					name = kor_perfected_capitalism_modifier
 					days = 50
 				}
 			}

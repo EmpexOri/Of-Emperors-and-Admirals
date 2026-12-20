@@ -1,5 +1,5 @@
 ﻿l_english:
- je_kor_modernization:0 "Modernization of [ROOT.GetCountry.GetNameNoFlag]"
+ je_kor_modernization:0 "Modernization of Daeseon"
  je_kor_modernization_reason:0 "The Kingdom of [ROOT.GetCountry.GetNameNoFlag] once enjoyed prosperity unrivaled by any nation. Our great capital with the imposing palaca of the Rat Dynasty is the reminder of those times. However, recently our industry, previously the envy of the world, has become less and less competitive, clinging to the old methods of production. We must embrace the change and transform our nation. But which path will we follow?"
 
  je_kor_modernization_isolationism_debate:0 "The Isolationism Debate"
@@ -40,7 +40,7 @@
  kor_progress_shinsagae:0 "The Shinsagae company is prosperous."
  kor_progress_capitalist_investment:0 "Capitalists are influential and investment rights in Tianhe Imperial Prefecture are active."
 
- kor_modernization.11.t:0 "Modernization of Daseon"
+ kor_modernization.11.t:0 "Modernization of Daeseon"
  kor_modernization.11.d:0 "As Emperor nothing takes power, he proclaims the start of a new age for Korea."
  kor_modernization.11.f:0 "Our great state has fallen behind the times. Our industry, once the mightests in the world, is outmoded and failing. The new emperor's reforms are greatly needed, before we loose all that we worked for. But what path should we take? The confucian scholars opt for a centralised society, strictly controlled by the state bureaucracy. Meanwhile, the newly emerging capitalist class demands less restrictions on bussiness. At the same time, the ideological conflic between the traditional nobility, favoring the loyalty to the Tianlan court, and the army, wanting full independence, intensifies."
  kor_modernization.11.a:0 "This is a time of great change, and of debates that will shape our fate!"
@@ -105,30 +105,53 @@
  kor_modernization.10.c:0 "Public schools let us instill Patriotism in younger generations."
  kor_modernization.10.e:0 "Things are fine as they are."
 
- treaty_name_x40_investment_rights:0 "Investment Rights in the Tianhe Imperial Prefecture."
- treaty_name_x40_fund_loyalists:0 "The Great Tianlan Imperial Gift."
+ treaty_name_x40_investment_rights:0 "Investment Rights in the Tianhe Imperial Prefecture"
+ treaty_name_x40_fund_loyalists:0 "The Great Tianlan Imperial Gift"
  
  kor_chaotic_kingdom_modifier: "Chaotic Kingdom"
  kor_chaotic_kingdom_modifier_tt: "[GetStaticModifier('kor_chaotic_kingdom_modifier').GetName|v]\n[GetStaticModifier('kor_chaotic_kingdom_modifier').GetDesc]"
  kor_chaotic_kingdom_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_chaotic_kingdom_modifier_tt $kor_chaotic_kingdom_modifier$#!"
+
  kor_imperfect_kingdom_modifier: "Imperfect Kingdom"
  kor_imperfect_kingdom_modifier_tt: "[GetStaticModifier('kor_imperfect_kingdom_modifier').GetName|v]\n[GetStaticModifier('kor_imperfect_kingdom_modifier').GetDesc]"
  kor_imperfect_kingdom_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_imperfect_kingdom_modifier_tt $kor_imperfect_kingdom_modifier$#!"
+
  kor_orderly_kingdom_modifier: "Orderly Kingdom"
  kor_orderly_kingdom_modifier_tt: "[GetStaticModifier('kor_orderly_kingdom_modifier').GetName|v]\n[GetStaticModifier('kor_orderly_kingdom_modifier').GetDesc]"
  kor_orderly_kingdom_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_orderly_kingdom_modifier_tt $kor_orderly_kingdom_modifier$#!"
+
  kor_perfected_kingdom_modifier: "Perfected Kingdom"
  kor_perfected_kingdom_modifier_tt: "[GetStaticModifier('kor_perfected_kingdom_modifier').GetName|v]\n[GetStaticModifier('kor_perfected_kingdom_modifier').GetDesc]"
  kor_perfected_kingdom_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_perfected_kingdom_modifier_tt $kor_perfected_kingdom_modifier$#!"
+
  kor_ordained_kingdom_modifier: "Heavenly Ordained Kingdom"
  kor_ordained_kingdom_modifier_tt: "[GetStaticModifier('kor_ordained_kingdom_modifier').GetName|v]\n[GetStaticModifier('kor_ordained_kingdom_modifier').GetDesc]"
  kor_ordained_kingdom_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_ordained_kingdom_modifier_tt $kor_ordained_kingdom_modifier$#!"
 
+ kor_recession_modifier: "Recession"
+ kor_recession_modifier_tt: "[GetStaticModifier('kor_recession_modifier').GetName|v]\n[GetStaticModifier('kor_recession_modifier').GetDesc]"
+ kor_recession_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_recession_modifier_tt $kor_recession_modifier$#!"
+
+ kor_stagnation_modifier: "Stagnation"
+ kor_stagnation_modifier_tt: "[GetStaticModifier('kor_stagnation_modifier').GetName|v]\n[GetStaticModifier('kor_stagnation_modifier').GetDesc]"
+ kor_stagnation_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_stagnation_modifier_tt $kor_stagnation_modifier$#!"
+
+ kor_prospering_modifier: "Prospering Companies"
+ kor_prospering_modifier_tt: "[GetStaticModifier('kor_prospering_modifier').GetName|v]\n[GetStaticModifier('kor_prospering_modifier').GetDesc]"
+ kor_prospering_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_prospering_modifier_tt $kor_prospering_modifier$#!"
+
+ kor_dominant_modifier: "Dominant Companies"
+ kor_dominant_modifier_tt: "[GetStaticModifier('kor_dominant_modifier').GetName|v]\n[GetStaticModifier('kor_dominant_modifier').GetDesc]"
+ kor_dominant_modifier_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_dominant_modifier_tt $kor_dominant_modifier$#!"
+
+ kor_perfected_capitalism_modifier: "Perfected Capitalism"
+ kor_perfected_capitalism_modifier_tt: "[GetStaticModifier('kor_perfected_capitalism_modifier').GetName|v]\n[GetStaticModifier('kor_perfected_capitalism_modifier').GetDesc]"
+ kor_perfected_capitalism_tooltipable: "#tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_perfected_capitalism_modifier_tt $kor_perfected_capitalism_modifier$#!"
+
 je_kor_perfected_kingdom: "Perfected Kingdom"
 je_kor_perfected_kingdom_reason: "The Confucian Scholars, victorious in the palace power struggle, now aim to transform [ROOT.GetCountry.GetNameNoFlag] into a perfect state. \n\n#b The Perfected Kingdom Agenda#!:\n• [SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_checkbox_power_distribution_law')] [ROOT.GetCountry.GetNameNoFlag] has enacted [GetLawType('law_technocracy').GetName] or [GetLawType('law_single_party_state').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_checkbox_urbanization')] [ROOT.GetCountry.GetNameNoFlag] has #v 5#! [Concept('concept_state', '$concept_states|q$')] with a level #v 15#! [GetBuildingType('building_urban_center').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_sol')] The average [concept_sol] for the Korean population is #v 15#! or above\n• [SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_literacy')] The [concept_literacy] is above #v 80%#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_self_sufficiency')] [ROOT.GetCountry.GetNameNoFlag] is the [concept_market] owner and our reliance on [concept_trade] is below #v 20%#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_self_sufficiency_food')] Our [concept_market] does not import [GetGoods('grain').GetName] nor [GetGoods('groceries').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_no_turmoil')] No [concept_incorporated_state] in [ROOT.GetCountry.GetNameNoFlag] has [concept_turmoil] above #v 10%#!\n• [SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_no_turmoil')] No [concept_incorporated_state] in [ROOT.GetCountry.GetNameNoFlag] has [concept_starvation] above #v 5%#!\n\n#b Current Agenda Effects#!:\n[SCOPE.GetRootScope.GetCountry.GetCustom('perfect_kingdom_modifier_loc')]\n\n#b Possible Agenda effects based on the number of Agendas fulfilled#!:\n• #v 0#!-#v 1#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_chaotic_kingdom_modifier_tt $kor_chaotic_kingdom_modifier$#!\n• #v 2#!-#v 3#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_imperfect_kingdom_modifier_tt $kor_imperfect_kingdom_modifier$#!\n• #v 4#!-#v 5#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_orderly_kingdom_modifier_tt $kor_orderly_kingdom_modifier$#!\n• #v 6#!-#v 7#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_perfected_kingdom_modifier_tt $kor_perfected_kingdom_modifier$#!\n• #v 8#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_ordained_kingdom_modifier_tt $kor_ordained_kingdom_modifier$#!"
-je_kor_perfected_kingdom_complete_header: "Will conclude in a successful Tenpō reform if:\n"
-je_kor_perfected_kingdom_complete_conclusion_desc: "The $concept_journal_entry$ concluded with a #b successful#! Tenpō reform"
-je_kor_perfected_kingdom_failure_header: "Will conclude in a failed Tenpō reform if:\n"
-je_kor_perfected_kingdom_success_tt: "We have completed at least #v 8#! agenda goals"
+
+je_kor_capitalist_empire: "The Capitalist Empire"
+je_kor_capitalist_empire_reason: "The Capitalist Movement, victorious in the palace power struggle, now aim to transform [ROOT.GetCountry.GetNameNoFlag] economy into a well oiled machine. \n\n#b The Capitalist Aims#!:\n• [SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_laws')] [ROOT.GetCountry.GetNameNoFlag] has enacted [GetLawType('law_laissez_faire').GetName] or [GetLawType('law_free_trade').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_urbanization')] [ROOT.GetCountry.GetNameNoFlag] has #v 5#! [Concept('concept_state', '$concept_states|q$')] with a level #v 20#! [GetBuildingType('building_urban_center').GetName]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_gdp')] The [concept_gdp] ranking of [ROOT.GetCountry.GetNameNoFlag] in in the top #v 5#! globally\n• [SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_prosperous_companies')] At least four [concept_company] have achieved [concept_prosperity]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_treaties')] At least #v 5#! [concept_treaty] that give us Investment Rights or Trade Priviliges in another country\n• [SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_exports')] The exports value is higher than the imports\n• [SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_prestige_goods')] At least four [concept_company] are producing [concept_prestige_good]\n• [SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_railways')] Every [concept_incorporated_state] has a railway.\n\n#b Current Effects#!:\n[SCOPE.GetRootScope.GetCountry.GetCustom('capitalist_empire_modifier_loc')]\n\n#b Possible Effects based on the number of Aims fulfilled#!:\n• #v 0#!-#v 1#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_recession_modifier_tt $kor_recession_modifier$#!\n• #v 2#!-#v 3#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_stagnation_modifier_tt $kor_stagnation_modifier$#!\n• #v 4#!-#v 5#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_prospering_modifier_tt $kor_prospering_modifier$#!\n• #v 6#!-#v 7#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_dominant_modifier_tt $kor_dominant_modifier$#!\n• #v 8#!: #tooltippable;tooltip:[GetPlayer.GetTooltipTag],kor_perfected_capitalism_modifier_tt $kor_perfected_capitalism_modifier$#!"
 
 

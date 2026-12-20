@@ -1,5 +1,5 @@
 ﻿kor_secret_stockpile = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
 	unit_offense_mult = 0.1
 	unit_defense_mult = 0.1
 	country_military_goods_cost_mult = -0.25
@@ -7,20 +7,16 @@
 }
 
 kor_chaebol_experiments = {
-	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
 	country_max_companies_add = 1
 }
 
-# lus_succession_unrest_modifier = {
-# 	icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds
-# 	state_radicals_from_political_movements_mult = 0.25
-# }
-
-# lus_succession_riots_modifier = {
-# 	icon = gfx/interface/icons/timed_modifier_icons/modifier_fist_negative.dds
-# 	state_radicals_from_political_movements_mult = 0.5
-# 	state_lower_strata_standard_of_living_add = -1
-# }
+kor_chaebol_state = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_max_companies_add = 1
+	country_company_throughput_bonus_add = 0.05
+	state_radicals_and_loyalists_from_sol_change_mult = 0.15
+}
 
 kor_chaotic_kingdom_modifier = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
@@ -54,7 +50,39 @@ kor_ordained_kingdom_modifier = {
 	country_legitimacy_base_add = 25
 	unit_defense_mult = 0.2
 	unit_morale_loss_mult = -0.5
-	country_birth_rate_full_acceptance_mult = 0.1
+	country_birth_rate_full_acceptance_mult = 0.15
 	building_group_bg_agriculture_throughput_add = 0.30
 }
 
+
+kor_recession_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	country_legitimacy_base_add = -5
+	unit_morale_loss_mult = 0.25
+	building_group_bg_manufacturing_throughput_add = -0.1
+}
+
+kor_stagnation_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_negative.dds
+	country_legitimacy_base_add = -1
+}
+
+kor_prospering_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_legitimacy_base_add = 5
+	country_company_throughput_bonus_add = 0.10
+}
+
+kor_dominant_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_legitimacy_base_add = 10
+	country_company_construction_efficiency_bonus_add = 0.2
+	country_company_throughput_bonus_add = 0.15
+}
+
+kor_perfected_capitalism_modifier = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_statue_positive.dds
+	country_legitimacy_base_add = 15
+	country_company_construction_efficiency_bonus_add = 0.4
+	country_company_throughput_bonus_add = 0.2
+}

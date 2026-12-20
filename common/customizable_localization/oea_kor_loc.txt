@@ -218,7 +218,7 @@ perfect_kingdom_no_starvation = {
 	}
 }
 
-# Current Modifier
+# Current Modifier Perfected Kingdom
 perfect_kingdom_modifier_loc = {
 	type = country
 	text = {
@@ -264,5 +264,272 @@ perfect_kingdom_modifier_loc = {
 			}
 		}
 		localization_key = kor_ordained_kingdom_modifier_tooltipable
+	}
+}
+
+# Capitalist empire Laws
+capitalist_empire_laws = {
+	type = country
+	text = {
+		trigger = {
+			NOT = {
+				OR = {
+					has_law_or_variant = law_type:law_laissez_faire
+					has_law_or_variant = law_type:law_free_trade
+				}
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			OR = {
+				has_law_or_variant = law_type:law_laissez_faire
+				has_law_or_variant = law_type:law_free_trade
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Urbanization - capitalist
+capitalist_empire_urbanization = {
+	type = country
+	text = {
+		trigger = {
+			any_scope_state = {
+				state_region = {
+					is_homeland = cu:korean
+				}
+				any_scope_building = {
+					is_building_type = building_urban_center
+					level >= 20
+				}
+				count < 5
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			any_scope_state = {
+				state_region = {
+					is_homeland = cu:korean
+				}
+				any_scope_building = {
+					is_building_type = building_urban_center
+					level >= 20
+				}
+				count >= 5
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Capitalist - gdp
+capitalist_empire_gdp = {
+	type = country
+	text = {
+		trigger = {
+			gdp_ranking > 5
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			gdp_ranking <= 5
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Capitalist - comapnies
+capitalist_empire_prosperous_companies = {
+	type = country
+	text = {
+		trigger = {
+			any_company = {
+				company_is_prosperous = yes
+				count < 4
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			any_company = {
+				company_is_prosperous = yes
+				count >= 4
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Capitalist - exports
+capitalist_empire_exports = {
+	type = country
+	text = {
+		trigger = {
+			market_capital.market = {
+				market_exports = {
+					value <= market_imports
+				}
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			market_capital.market = {
+				market_exports = {
+					value > market_imports
+				}
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Capitalist - prestige goods
+capitalist_empire_prestige_goods = {
+	type = country
+	text = {
+		trigger = {
+			any_company = {
+				is_producing_prestige_goods = yes
+				count < 4
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			any_company = {
+				is_producing_prestige_goods = yes
+				count >= 4
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Capitalist - railways
+capitalist_empire_railways = {
+	type = country
+	text = {
+		trigger = {
+			any_scope_state = {
+				is_incorporated = yes
+				owner = ROOT
+				has_building = building_railway
+				count < 5
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			any_scope_state = {
+				is_incorporated = yes
+				owner = ROOT
+				has_building = building_railway
+				count >= 5
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+# Capitalist - treaties
+capitalist_empire_treaties = {
+	type = country
+	text = {
+		trigger = {
+			any_treaty = {
+				OR = {
+					any_scope_article = {
+						has_type = foreign_investment_rights
+						target_country = root
+					}
+					any_scope_article = {
+						has_type = trade_privilege
+						target_country = root
+					}
+				}
+				count < 5
+			}
+		}
+		localization_key = je_checkbox_unticked
+	}
+	text = {
+		trigger = {
+			any_treaty = {
+				OR = {
+					any_scope_article = {
+						has_type = foreign_investment_rights
+						target_country = root
+					}
+					any_scope_article = {
+						has_type = trade_privilege
+						target_country = root
+					}
+				}
+				count >= 5
+			}
+		}
+		localization_key = je_checkbox_ticked
+	}
+}
+
+
+
+# Current Modifier Capitalism
+capitalist_empire_modifier_loc = {
+	type = country
+	text = {
+		trigger = {
+			OR = {
+				kor_capitalist_empire_agenda ?= 0
+				kor_capitalist_empire_agenda ?= 1
+			}
+		}
+		localization_key = kor_recession_modifier_tooltipable
+	}
+	text = {
+		trigger = {
+			OR = {
+				kor_capitalist_empire_agenda ?= 2
+				kor_capitalist_empire_agenda ?= 3
+			}
+		}
+		localization_key = kor_stagnation_modifier_tooltipable
+	}
+	text = {
+		trigger = {
+			OR = {
+				kor_capitalist_empire_agenda ?= 4
+				kor_capitalist_empire_agenda ?= 5
+			}
+		}
+		localization_key = kor_prospering_modifier_tooltipable
+	}
+	text = {
+		trigger = {
+			OR = {
+				kor_capitalist_empire_agenda ?= 6
+				kor_capitalist_empire_agenda ?= 7
+			}
+		}
+		localization_key = kor_dominant_modifier_tooltipable
+	}
+	text = {
+		trigger = {
+			OR = {
+				kor_capitalist_empire_agenda ?= 8
+			}
+		}
+		localization_key = kor_perfected_capitalism_tooltipable
 	}
 }

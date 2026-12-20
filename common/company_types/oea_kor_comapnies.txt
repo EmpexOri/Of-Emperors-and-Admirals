@@ -1,6 +1,6 @@
 # Samsung
 company_samsung = {
-	icon = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	icon = "gfx/interface/icons/company_icons/basic_electrics.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
@@ -42,6 +42,7 @@ company_samsung = {
 			levels >= 5
 			is_incorporated = yes
 		}
+		has_variable = kor_capitalist_win
 	}
 
 	prosperity_modifier = {
@@ -49,7 +50,7 @@ company_samsung = {
 		country_production_tech_research_speed_mult = 0.05
         building_electrics_industry_throughput_add = 0.1
 		state_trade_advantage_mult = 0.1
-        state_birth_rate_mult = -0.025
+        state_birth_rate_mult = -0.02
 	}
 
 	ai_will_do = {
@@ -75,7 +76,7 @@ company_samsung = {
 
 # Hanwha
 company_hanhwa = {
-	icon = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	icon = "gfx/interface/icons/company_icons/basic_munitions.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
@@ -116,13 +117,14 @@ company_hanhwa = {
 			levels >= 5
 			is_incorporated = yes
 		}
+		has_variable = kor_capitalist_win
 	}
 
 	prosperity_modifier = {
 		interest_group_ig_industrialists_pol_str_mult = 0.1
         unit_army_offense_mult = 0.1
         building_group_bg_mining_throughput_add = 0.1
-        state_birth_rate_mult = -0.025
+        state_birth_rate_mult = -0.02
 	}
 
 	ai_will_do = {
@@ -148,7 +150,7 @@ company_hanhwa = {
 
 # Hyundai
 company_hyundai = {
-	icon = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	icon = "gfx/interface/icons/company_icons/basic_motors.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
@@ -191,6 +193,7 @@ company_hyundai = {
 			levels >= 5
 			is_incorporated = yes
 		}
+		has_variable = kor_capitalist_win
 	}
 
 	prosperity_modifier = {
@@ -198,7 +201,7 @@ company_hyundai = {
         ship_hull_damage_mult = 0.1
         building_automotive_industry_throughput_add = 0.1
         building_shipyard_throughput_add = 0.1
-        state_birth_rate_mult = -0.025
+        state_birth_rate_mult = -0.02
 	}
 
 	ai_will_do = {
@@ -222,8 +225,9 @@ company_hyundai = {
 	}
 }
 
+# Shinsagae
 company_shinsagae = {
-	icon = "gfx/interface/icons/company_icons/historical_company_icons/japanese_mitsui.dds"
+	icon = "gfx/interface/icons/company_icons/basic_textiles.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
@@ -257,13 +261,14 @@ company_shinsagae = {
 	}
 
 	possible = {	# possible only through JE
-		has_global_variable = kor_first_chaebol
+		has_variable = kor_first_chaebol
 	}
 
 	prosperity_modifier = {
 		interest_group_ig_industrialists_pol_str_mult = 0.1
+		state_loyalists_from_political_movements_mult = 0.25
 		custom_tooltip = {
-            text = TREATY_SHIP_IN_BATTLE
+            text = shinsagae_prosperity_tooltip
         }
 	}
 

@@ -11,6 +11,9 @@ kor_x40_give_investment_rights_button = {
 			is_subject_of = root
 		}
 		global_var:kor_sovereignity_val > 0
+		hidden_trigger = {
+			NOT = { has_variable = kor_x40_give_investment_rights_button_var }
+		}
 	}
 
 	selected = {
@@ -61,6 +64,9 @@ kor_x40_fund_loyalists_button = {
 			is_subject_of = root
 		}
 		global_var:kor_sovereignity_val > 0
+		hidden_trigger = {
+			NOT = { has_variable = kor_x40_fund_loyalists_button_var }
+		}
 	}
 
 	selected = {
